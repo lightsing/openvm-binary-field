@@ -1,0 +1,37 @@
+# N128 CUDA segmentation model replay
+
+All 543 segment instruction lengths matched the original RTX 3090 timing files in order. OpenVM's estimated proving memory exceeded the 2 GiB limit at every threshold-triggered boundary. Each run ended with one segment created by normal program termination. The replay ran on an Apple M3 Pro CPU under macOS arm64 and performed no preflight or proving.
+
+| N128 case | VM instructions | Matched segments | Memory triggers | Height triggers | Interaction triggers | Termination |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Direct leanSPHINCS | 29,453,231 | 51 | 50 | 0 | 0 | 1 |
+| Binary aggregate | 116,020,461 | 111 | 110 | 0 | 0 | 1 |
+| Frozen baseline aggregate | 550,293,849 | 381 | 380 | 0 | 0 | 1 |
+
+All threshold-triggered segments closed at the preceding safe checkpoint. The replay observed zero post-initialization overshoots and generated no fallback boundaries at the current check. Each public output matched the frozen case and its CUDA receipt. The original timing files record segment instruction lengths. The trace heights in the replay receipts come from the CPU interpreter using the pinned CUDA model. [Direct CUDA timing](../rtx3090-20261208/raw/gpu-n128/n128-baseline-direct/timing.json) · [Binary CUDA timing](../rtx3090-20261208/raw/gpu-n128/n128-binary-2/timing.json) · [Baseline aggregate CUDA timing](../rtx3090-20261208/raw/gpu-n128/n128-baseline-1/timing.json)
+
+The 2 GiB cap applies to the proving-memory estimate. These checks provide no GPU allocation or VRAM measurements. The highest padded variable trace in the accepted segments was 262,144 rows for direct leanSPHINCS and 1,048,576 rows for each aggregate, below the 16,777,216-row limit. Changing the memory cap could change the number of segments and the number of times initialization runs. This replay supplies no timing estimate for such a change, including its effect on the binary aggregate's previously measured 19.692 s median for initial memory transfer and Merkle tree construction. [RTX 3090 proving report](../rtx3090-20261208/REPORT.md)
+
+## Model audit
+
+OpenVM is pinned to `15a7ab6baed03d75050dbef2bbad4b4e98fb8dba` and stark-backend to `16d60de724c21dcadfde7d8315a1db507e5832d7`. The runner passes the proving keys' 100-bit App protocol parameters and an explicit `ProvingMemoryConfig` to `VmExecutor::build_metered_ctx`. The default GPU prover leaves `cache_rs_code_matrix` false. The default CPU engine uses true. The replay uses a 4-byte base field, extension degree 4, `l_skip = 4`, `log_blowup = 1`, and constraint degree 3. Checks run every 1,000 instructions with a memory limit of 2,147,483,648 bytes, a padded trace-height limit of `2^24`, and an interaction limit of 2,013,265,921. [VM context construction](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/arch/vm.rs#L854-L921) · [GPU prover defaults](https://github.com/openvm-org/stark-backend/blob/16d60de724c21dcadfde7d8315a1db507e5832d7/crates/cuda-backend/src/device.rs#L25-L56) · [CPU engine default](https://github.com/openvm-org/stark-backend/blob/16d60de724c21dcadfde7d8315a1db507e5832d7/crates/stark-backend/src/engine.rs#L63-L70)
+
+The replay reads AIR names, total widths, symbolic interaction counts, and rotation flags from the frozen keys in verifying-key order. The pinned CPU and GPU system builders consume the shared AIR inventory, and both SDK builders add the applicable extensions in the same order. The CPU chip inventory supplies the executor-to-AIR mapping and cross-checks the independently reconstructed CUDA chip heights at every AIR index. The GPU key transporter preserves preprocessed heights by taking the height of unstacked matrix zero. The runner follows the upstream precedence for program, connector, preprocessed data, and chip constants. [Shared AIR order](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/arch/extensions.rs#L465-L474) · [CPU system builder](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/system/mod.rs#L385-L425) · [CUDA system builder](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/system/cuda/extensions.rs#L66-L122) · [SDK builders](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/sdk-config/src/lib.rs#L360-L492) · [GPU key transport](https://github.com/openvm-org/stark-backend/blob/16d60de724c21dcadfde7d8315a1db507e5832d7/crates/cuda-backend/src/data_transporter.rs#L140-L222)
+
+| Constant AIR | Pinned CUDA derivation | Replay rows |
+| --- | --- | ---: |
+| Program | Defined instructions in the frozen executable | 137,690 baseline / 97,738 binary |
+| VM connector | Fixed connector height | 2 |
+| Variable range checker | Hybrid device count uses CPU count length, `2^(17+1)` | 262,144 |
+| Byte bitwise lookup | `2^(2×8)`, equal to the CPU table's 256 × 256 | 65,536 |
+| Range tuple checker | Product of configured dimensions, 256 × 2,048, also the CPU AIR height | 524,288 |
+
+[Variable range chip and CUDA wrapper](https://github.com/openvm-org/openvm/tree/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/circuits/primitives/src/var_range) · [Bitwise lookup chip and CUDA wrapper](https://github.com/openvm-org/openvm/tree/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/circuits/primitives/src/bitwise_op_lookup) · [Range tuple chip and CUDA wrapper](https://github.com/openvm-org/openvm/tree/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/circuits/primitives/src/range_tuple)
+
+The scoped tracing subscriber captures the upstream overshoot, segment, and warning messages in order. Both the boundary check and the post-initialization check can log an overshoot. An accepted segment event binds the preceding probe to that segment. A post-initialization warning records a probe for the next segment without closing it. The upstream trigger metric is emitted only by the boundary check. The terminal segment is emitted directly by the termination hook. [Metered check](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/arch/execution_mode/metered/ctx.rs#L110-L157) · [Termination hook](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/arch/execution_mode/metered/ctx.rs#L221-L230) · [Trigger and segment creation](https://github.com/openvm-org/openvm/blob/15a7ab6baed03d75050dbef2bbad4b4e98fb8dba/crates/vm/src/arch/execution_mode/metered/segment_ctx.rs#L343-L571)
+
+## Reproduce and verify
+
+Use the [CPU replay commands](../../README.md#replay-the-cuda-segmentation-model-on-a-cpu) with Rust 1.96.1 and the frozen App and input files. The recorded runs used the existing CPU release target. The runner checks the required CUDA timing file against the input hash, executable receipt, key and executable hashes, and proving settings before execution. It then checks each instruction count and the final public values.
+
+The raw receipts include the upstream messages, classified triggers, every segment's instruction start and unpadded metered heights, the per-AIR model, and the original timing file hash. Verify the archived receipts and their reference files with `shasum -a 256 -c SHA256SUMS` from this directory. [Direct replay](raw/direct.json) · [Binary replay](raw/binary.json) · [Baseline aggregate replay](raw/baseline-aggregate.json)

@@ -103,6 +103,45 @@ is checked at transpilation.
   --expected-exe "$frozen" --batch 128 --out work/baseline-meter-n128.json
 ```
 
+## Replay the CUDA segmentation model on a CPU
+
+From `bench/leanvm`, build the CPU runner and use the frozen artifacts and the
+original CUDA timing receipts. Each replay runs a single segmented interpreter
+pass and checks its public output and every segment's instruction count. A
+boundary mismatch produces a JSON report with the differences and a nonzero
+exit status. Use a fresh output path for each run.
+
+```sh
+cargo build --release --locked -j 6
+runner="$PWD/target/release/leanvm-benchmark"
+original=/absolute/path/to/openvm-leanSPHINCS/v2-bench
+frozen="$PWD/work/source/v2-bench/results/freeze-v2/expected-exe.json"
+binary="$PWD/work/binary-app"
+reference="$PWD/results/rtx3090-20261208/raw/gpu-n128"
+out="$PWD/work/gpu-segmentation-replay"
+mkdir -p "$out"
+
+replay_baseline() {
+  "$runner" gpu-model-meter --kind baseline --pk "$original/openvm/app.pk" \
+    --vk "$original/openvm/app.vk" \
+    --exe "$original/target/openvm/release/v2-comparison-guest.vmexe" \
+    --expected-exe "$frozen" --batch 128 --case "$1" \
+    --reference-timing "$reference/$2/timing.json" --out "$out/$3.json"
+}
+
+replay_baseline direct n128-baseline-direct direct
+"$runner" gpu-model-meter --kind binary --pk "$binary/app.pk" --vk "$binary/app.vk" \
+  --exe "$binary/guest.vmexe" --expected-exe "$binary/expected-exe.json" \
+  --batch 128 --case aggregate-native --reference-timing "$reference/n128-binary-2/timing.json" \
+  --out "$out/binary.json"
+replay_baseline aggregate-native n128-baseline-1 baseline-aggregate
+```
+
+The JSON includes frozen artifact hashes, the protocol and per-AIR model
+parameters, segment starts and trace heights, and raw upstream events. The
+[N128 replay report](results/gpu-segmentation-replay/REPORT.md) documents the
+observed triggers, source audit, and checksummed run receipts.
+
 ## CUDA comparison
 
 Build on the CUDA host and use the same runner binary for both arms. The

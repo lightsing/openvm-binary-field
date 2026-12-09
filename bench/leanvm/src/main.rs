@@ -1,4 +1,5 @@
 mod config;
+mod gpu_model_meter;
 mod input;
 mod measure;
 
@@ -83,6 +84,17 @@ enum Command {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Replay CUDA's segmentation model on the CPU and validate it against a CUDA timing file.
+    GpuModelMeter {
+        #[command(flatten)]
+        app: AppFiles,
+        #[command(flatten)]
+        case: input::Selection,
+        #[arg(long)]
+        reference_timing: PathBuf,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Prove and verify a frozen input and save raw timing and proof artifacts.
     Prove {
         #[command(flatten)]
@@ -96,7 +108,7 @@ enum Command {
     },
 }
 
-#[derive(Clone, Copy, Debug, Eq, PartialEq, Serialize, ValueEnum)]
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize, ValueEnum)]
 #[serde(rename_all = "lowercase")]
 enum Kind {
     Baseline,
@@ -125,7 +137,7 @@ struct AppFiles {
     expected_exe: PathBuf,
 }
 
-#[derive(Deserialize, Serialize)]
+#[derive(Deserialize, PartialEq, Serialize)]
 struct FrozenExe {
     schema: String,
     openvm_rev: String,
@@ -408,6 +420,12 @@ fn main() -> Result<()> {
             Kind::Baseline => meter(SdkVmCpuBuilder, app, case, &out),
             Kind::Binary => meter(LeanCpuBuilder, app, case, &out),
         },
+        Command::GpuModelMeter {
+            app,
+            case,
+            reference_timing,
+            out,
+        } => gpu_model_meter::run(app, case, &reference_timing, &out),
         Command::Prove {
             app,
             case,

@@ -12,8 +12,6 @@ cuda = [
     "openvm-sdk/cuda",
     "dep:openvm-cuda-common",
     "dep:openvm-cuda-backend",
-    "dep:tracing",
-    "dep:tracing-subscriber",
 ]
 
 [dependencies]
@@ -27,8 +25,8 @@ rayon = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"
-tracing = { version = "0.1", optional = true }
-tracing-subscriber = { version = "0.3", optional = true }
+tracing = "0.1"
+tracing-subscriber = "0.3"
 
 openvm-circuit = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
 openvm-circuit-derive = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }

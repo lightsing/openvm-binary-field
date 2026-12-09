@@ -1,0 +1,3444 @@
+{
+  "actual_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+  "batch": 128,
+  "case": "direct",
+  "diagnostics": {
+    "accepted_threshold_counts": {
+      "height": 0,
+      "interactions": 0,
+      "memory": 50
+    },
+    "post_initialize_overshoot_counts": {
+      "height": 0,
+      "interactions": 0,
+      "memory": 0
+    },
+    "post_initialize_overshoots": [],
+    "segment_ends": [
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 2000,
+          "raw_event_index": 0,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 3000,
+          "raw_event_index": 2,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 597000,
+          "raw_event_index": 4,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 1204000,
+          "raw_event_index": 6,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 1802000,
+          "raw_event_index": 8,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 2405000,
+          "raw_event_index": 10,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 3010000,
+          "raw_event_index": 12,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 3608000,
+          "raw_event_index": 14,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 4213000,
+          "raw_event_index": 16,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 4814000,
+          "raw_event_index": 18,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 5413000,
+          "raw_event_index": 20,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 6021000,
+          "raw_event_index": 22,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 6622000,
+          "raw_event_index": 24,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 7221000,
+          "raw_event_index": 26,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 7829000,
+          "raw_event_index": 28,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 8429000,
+          "raw_event_index": 30,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 9030000,
+          "raw_event_index": 32,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 9635000,
+          "raw_event_index": 34,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 10235000,
+          "raw_event_index": 36,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 10837000,
+          "raw_event_index": 38,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 11443000,
+          "raw_event_index": 40,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 12041000,
+          "raw_event_index": 42,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 12645000,
+          "raw_event_index": 44,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 13249000,
+          "raw_event_index": 46,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 13845000,
+          "raw_event_index": 48,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 14453000,
+          "raw_event_index": 50,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 15055000,
+          "raw_event_index": 52,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 15653000,
+          "raw_event_index": 54,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 16261000,
+          "raw_event_index": 56,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 16861000,
+          "raw_event_index": 58,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 17461000,
+          "raw_event_index": 60,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 18069000,
+          "raw_event_index": 62,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 18668000,
+          "raw_event_index": 64,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 19269000,
+          "raw_event_index": 66,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 19876000,
+          "raw_event_index": 68,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 20474000,
+          "raw_event_index": 70,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 21077000,
+          "raw_event_index": 72,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 21682000,
+          "raw_event_index": 74,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 22277000,
+          "raw_event_index": 76,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 22885000,
+          "raw_event_index": 78,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 23488000,
+          "raw_event_index": 80,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 24085000,
+          "raw_event_index": 82,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 24693000,
+          "raw_event_index": 84,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 25293000,
+          "raw_event_index": 86,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 25893000,
+          "raw_event_index": 88,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 26501000,
+          "raw_event_index": 90,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 27097000,
+          "raw_event_index": 92,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 27701000,
+          "raw_event_index": 94,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 28309000,
+          "raw_event_index": 96,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "threshold",
+        "overshoot": {
+          "probe_instret": 28907000,
+          "raw_event_index": 98,
+          "reason": "memory"
+        },
+        "used_safe_checkpoint": true
+      },
+      {
+        "kind": "program_termination"
+      }
+    ]
+  },
+  "execution": "cpu_replay_of_cuda_segmentation_model",
+  "expected_exe_receipt_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+  "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+  "host_arch": "aarch64",
+  "host_os": "macos",
+  "input_sha256": "769e1ecaa7484748d305a5dbf81d8fb474d6fa916ee64d20a571775eaa4ed3ac",
+  "kind": "baseline",
+  "known_executable": {
+    "app_exe_commit": [
+      1621306418,
+      1054196406,
+      618305974,
+      1124203657,
+      1479808715,
+      821637296,
+      1402359682,
+      1109992256
+    ],
+    "app_pk_sha256": "56a609b14339129f1c8b193a64734123875d4b58f058ec2f3b347a16310e73f9",
+    "app_vk_sha256": "0e1797556255146f2fee32a3949b661e98ec63d9d62b2e7fa5140183f48faef5",
+    "exe_sha256": "20a84dc2e6b58c9afa1fbc09a91c36c81e7fd211715b9189e064a13d3a6b5b79",
+    "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+    "schema": "openvm-v2-app-exe-only/v1"
+  },
+  "model": {
+    "airs": [
+      {
+        "air_id": 0,
+        "constant_height_source": "program",
+        "constant_trace_height": 137690,
+        "interactions": 1,
+        "name": "ProgramAir",
+        "need_rot": false,
+        "width": 10
+      },
+      {
+        "air_id": 1,
+        "constant_height_source": "connector",
+        "constant_trace_height": 2,
+        "interactions": 5,
+        "name": "VmConnectorAir",
+        "need_rot": true,
+        "width": 6
+      },
+      {
+        "air_id": 2,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 4,
+        "name": "PersistentBoundaryAir<8>",
+        "need_rot": false,
+        "width": 21
+      },
+      {
+        "air_id": 3,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 4,
+        "name": "MemoryMerkleAir<8>",
+        "need_rot": true,
+        "width": 33
+      },
+      {
+        "air_id": 4,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 527,
+        "name": "VmAirWrapper<Rv32VecHeapAdapterAir<1, 16, 16, 4, 4>, FieldExpressionCoreAir>",
+        "need_rot": false,
+        "width": 631
+      },
+      {
+        "air_id": 5,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 596,
+        "name": "VmAirWrapper<Rv32VecHeapAdapterAir<2, 16, 16, 4, 4>, FieldExpressionCoreAir>",
+        "need_rot": false,
+        "width": 751
+      },
+      {
+        "air_id": 6,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 81,
+        "name": "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>",
+        "need_rot": false,
+        "width": 208
+      },
+      {
+        "air_id": 7,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 242,
+        "name": "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>",
+        "need_rot": false,
+        "width": 326
+      },
+      {
+        "air_id": 8,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 178,
+        "name": "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>",
+        "need_rot": false,
+        "width": 262
+      },
+      {
+        "air_id": 9,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 81,
+        "name": "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>",
+        "need_rot": false,
+        "width": 208
+      },
+      {
+        "air_id": 10,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 242,
+        "name": "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>",
+        "need_rot": false,
+        "width": 326
+      },
+      {
+        "air_id": 11,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 178,
+        "name": "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>",
+        "need_rot": false,
+        "width": 262
+      },
+      {
+        "air_id": 12,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 25,
+        "name": "VmAirWrapper<Rv32MultAdapterAir, DivRemCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 59
+      },
+      {
+        "air_id": 13,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 24,
+        "name": "VmAirWrapper<Rv32MultAdapterAir, MulHCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 39
+      },
+      {
+        "air_id": 14,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 19,
+        "name": "VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 31
+      },
+      {
+        "air_id": 15,
+        "constant_height_source": "cuda_range_tuple_table",
+        "constant_trace_height": 524288,
+        "interactions": 1,
+        "name": "RangeTupleCheckerAir<2>",
+        "need_rot": true,
+        "width": 3
+      },
+      {
+        "air_id": 16,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 310,
+        "name": "KeccakfOpAir",
+        "need_rot": false,
+        "width": 561
+      },
+      {
+        "air_id": 17,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 2,
+        "name": "KeccakfPermAir",
+        "need_rot": true,
+        "width": 2634
+      },
+      {
+        "air_id": 18,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 561,
+        "name": "XorinVmAir",
+        "need_rot": false,
+        "width": 914
+      },
+      {
+        "air_id": 19,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 18,
+        "name": "Rv32HintStoreAir",
+        "need_rot": true,
+        "width": 32
+      },
+      {
+        "air_id": 20,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 12,
+        "name": "VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir>",
+        "need_rot": false,
+        "width": 20
+      },
+      {
+        "air_id": 21,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 16,
+        "name": "VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir>",
+        "need_rot": false,
+        "width": 28
+      },
+      {
+        "air_id": 22,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 10,
+        "name": "VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir>",
+        "need_rot": false,
+        "width": 18
+      },
+      {
+        "air_id": 23,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 13,
+        "name": "VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 32
+      },
+      {
+        "air_id": 24,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 11,
+        "name": "VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4>",
+        "need_rot": false,
+        "width": 26
+      },
+      {
+        "air_id": 25,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 18,
+        "name": "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 36
+      },
+      {
+        "air_id": 26,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 17,
+        "name": "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4>",
+        "need_rot": false,
+        "width": 41
+      },
+      {
+        "air_id": 27,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 24,
+        "name": "VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 53
+      },
+      {
+        "air_id": 28,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 18,
+        "name": "VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 37
+      },
+      {
+        "air_id": 29,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 20,
+        "name": "VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>",
+        "need_rot": false,
+        "width": 36
+      },
+      {
+        "air_id": 30,
+        "constant_height_source": "cuda_byte_bitwise_table",
+        "constant_trace_height": 65536,
+        "interactions": 2,
+        "name": "BitwiseOperationLookupAir<8>",
+        "need_rot": true,
+        "width": 18
+      },
+      {
+        "air_id": 31,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 3,
+        "name": "PhantomAir",
+        "need_rot": false,
+        "width": 6
+      },
+      {
+        "air_id": 32,
+        "constant_height_source": null,
+        "constant_trace_height": null,
+        "interactions": 1,
+        "name": "Poseidon2PeripheryAir<BabyBearParameters>, 1>",
+        "need_rot": false,
+        "width": 300
+      },
+      {
+        "air_id": 33,
+        "constant_height_source": "cuda_variable_range_table",
+        "constant_trace_height": 262144,
+        "interactions": 1,
+        "name": "VariableRangeCheckerAir",
+        "need_rot": true,
+        "width": 4
+      }
+    ],
+    "executor_idx_to_air_idx": [
+      31,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      16,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4
+    ],
+    "max_interactions": 2013265921,
+    "max_memory_bytes": 2147483648,
+    "max_trace_height": 16777216,
+    "max_trace_height_bits": 24,
+    "protocol_params": {
+      "l_skip": 4,
+      "log_blowup": 1,
+      "logup": {
+        "log_max_message_length": 7,
+        "max_interaction_count": 2013265921,
+        "pow_bits": 18
+      },
+      "max_constraint_degree": 3,
+      "n_stack": 20,
+      "w_stack": 2048,
+      "whir": {
+        "folding_pow_bits": 5,
+        "k": 4,
+        "mu_pow_bits": 15,
+        "proximity": "UniqueDecoding",
+        "query_phase_pow_bits": 20,
+        "rounds": [
+          {
+            "num_queries": 193
+          },
+          {
+            "num_queries": 88
+          },
+          {
+            "num_queries": 81
+          },
+          {
+            "num_queries": 81
+          }
+        ]
+      }
+    },
+    "proving_memory_config": {
+      "base_field_size": 4,
+      "cache_rs_code_matrix": false,
+      "extension_degree": 4,
+      "l_skip": 4,
+      "log_blowup": 1,
+      "max_constraint_degree": 3
+    },
+    "segment_check_insns": 1000
+  },
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "public_values_match": true,
+  "raw_events": [
+    {
+      "level": "INFO",
+      "message": "overshoot: instret       2000 | total memory (2.1 GiB) > max (2.0 GiB) | main (710.8 MiB) | interaction (297.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   0 | instret          0 |     1000 instructions | 1.1 GiB memory (367.6 MiB, 170.3 MiB) |    3812966 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 82.25% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret       3000 | total memory (2.1 GiB) > max (2.0 GiB) | main (710.8 MiB) | interaction (297.9 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   1 | instret       1000 |     1000 instructions | 1.1 GiB memory (384.1 MiB, 188.4 MiB) |    4115519 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 86.76% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret     597000 | total memory (2.3 GiB) > max (2.0 GiB) | main (799.4 MiB) | interaction (610.2 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   2 | instret       2000 |   594000 instructions | 1.9 GiB memory (634.7 MiB, 609.1 MiB) |   13720232 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 74.36% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    1204000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   3 | instret     596000 |   607000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13081282 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.06% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    1802000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   4 | instret    1203000 |   598000 instructions | 1.4 GiB memory (491.0 MiB, 557.4 MiB) |   12902225 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 94.07% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    2405000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   5 | instret    1801000 |   603000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13000952 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.79% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    3010000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   6 | instret    2404000 |   605000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13042436 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.05% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    3608000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   7 | instret    3009000 |   598000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12900867 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.70% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    4213000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   8 | instret    3607000 |   605000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13040962 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.93% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    4814000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment   9 | instret    4212000 |   601000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12966016 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.88% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    5413000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  10 | instret    4813000 |   599000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12920856 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.78% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    6021000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  11 | instret    5412000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13096787 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.02% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    6622000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  12 | instret    6020000 |   601000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12963843 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.87% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    7221000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  13 | instret    6621000 |   599000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12923084 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.78% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    7829000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  14 | instret    7220000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13097687 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.07% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    8429000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  15 | instret    7828000 |   600000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12942950 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.89% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    9030000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  16 | instret    8428000 |   601000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12963720 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.85% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret    9635000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  17 | instret    9029000 |   605000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13043300 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.93% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   10235000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  18 | instret    9634000 |   600000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12937895 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.83% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   10837000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  19 | instret   10234000 |   602000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12982863 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.83% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   11443000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  20 | instret   10836000 |   606000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13059866 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.00% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   12041000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  21 | instret   11442000 |   598000 instructions | 1.4 GiB memory (491.0 MiB, 557.4 MiB) |   12902278 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 94.07% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   12645000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  22 | instret   12040000 |   604000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13022056 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.90% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   13249000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  23 | instret   12644000 |   604000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13019424 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.89% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   13845000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  24 | instret   13248000 |   596000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12866365 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.71% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   14453000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  25 | instret   13844000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13097447 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.07% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   15055000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  26 | instret   14452000 |   602000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12980368 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.80% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   15653000 | total memory (2.5 GiB) > max (2.0 GiB) | main (845.6 MiB) | interaction (587.4 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  27 | instret   15054000 |   598000 instructions | 1.5 GiB memory (516.3 MiB, 585.1 MiB) |   12906904 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 89.48% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   16261000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  28 | instret   15652000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13095655 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.99% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   16861000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  29 | instret   16260000 |   600000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12942774 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.84% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   17461000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  30 | instret   16860000 |   600000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12944873 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.84% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   18069000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  31 | instret   17460000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13095967 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.99% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   18668000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  32 | instret   18068000 |   599000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12922252 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.85% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   19269000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  33 | instret   18667000 |   601000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12965863 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.88% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   19876000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  34 | instret   19268000 |   607000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13078844 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.04% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   20474000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  35 | instret   19875000 |   598000 instructions | 1.4 GiB memory (491.0 MiB, 557.4 MiB) |   12899880 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.95% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   21077000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  36 | instret   20473000 |   603000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13003090 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.91% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   21682000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  37 | instret   21076000 |   605000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13040133 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.00% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   22277000 | total memory (2.4 GiB) > max (2.0 GiB) | main (820.2 MiB) | interaction (559.6 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  38 | instret   21681000 |   595000 instructions | 1.4 GiB memory (491.0 MiB, 557.4 MiB) |   12845835 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.90% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   22885000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  39 | instret   22276000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13098829 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.14% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   23488000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  40 | instret   22884000 |   603000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13000709 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.91% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   24085000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  41 | instret   23487000 |   597000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12885862 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.75% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   24693000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  42 | instret   24084000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13097326 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.07% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   25293000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  43 | instret   24692000 |   600000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12943038 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.81% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   25893000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  44 | instret   25292000 |   600000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12941864 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.76% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   26501000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  45 | instret   25892000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13098653 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.14% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   27097000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  46 | instret   26500000 |   596000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12866985 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.64% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   27701000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  47 | instret   27096000 |   604000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13018097 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.94% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   28309000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  48 | instret   27700000 |   608000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   13099206 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 93.14% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "overshoot: instret   28907000 | total memory (2.4 GiB) > max (2.0 GiB) | main (826.8 MiB) | interaction (586.8 MiB)",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  49 | instret   28308000 |   598000 instructions | 1.5 GiB memory (497.6 MiB, 584.6 MiB) |   12902961 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 92.82% memory util",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    },
+    {
+      "level": "INFO",
+      "message": "Segment  50 | instret   28906000 |   547231 instructions | 1.4 GiB memory (485.2 MiB, 534.7 MiB) |   11901607 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 86.68% memory util [TERMINATED]",
+      "target": "openvm_circuit::arch::execution_mode::metered::segment_ctx"
+    }
+  ],
+  "reference": {
+    "all_segment_instruction_counts_match": true,
+    "mismatches": [],
+    "path": "results/rtx3090-20261208/raw/gpu-n128/n128-baseline-direct/timing.json",
+    "runner_sha256": "791e5e1610133ae53d8ec91666ad62bad3a9c58bc4e90e46f8002af8ba13ac0a",
+    "segment_count": 51,
+    "timing_sha256": "256e2b9b400fe56f094cc9e3f8f15be5fbef5a202fe2774b1384a38bf637cdbf"
+  },
+  "schema": "openvm-gpu-segmentation-replay/v1",
+  "segment_count": 51,
+  "segmented_meter_ns": 160795834,
+  "segments": [
+    {
+      "instret_start": 0,
+      "num_insns": 1000,
+      "trace_heights": [
+        137690,
+        2,
+        92544,
+        124356,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        524288,
+        0,
+        0,
+        0,
+        92071,
+        6,
+        4,
+        105,
+        95,
+        97,
+        0,
+        24,
+        93,
+        4,
+        480,
+        65536,
+        1,
+        216900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 1000,
+      "num_insns": 1000,
+      "trace_heights": [
+        137690,
+        2,
+        102656,
+        137944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        524288,
+        0,
+        0,
+        0,
+        102300,
+        0,
+        0,
+        100,
+        100,
+        100,
+        0,
+        0,
+        100,
+        0,
+        500,
+        65536,
+        0,
+        240600,
+        262144
+      ]
+    },
+    {
+      "instret_start": 2000,
+      "num_insns": 594000,
+      "trace_heights": [
+        137690,
+        2,
+        66432,
+        89268,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        667,
+        524288,
+        682,
+        16368,
+        682,
+        55362,
+        7090,
+        13816,
+        4912,
+        32631,
+        67090,
+        91,
+        216910,
+        17411,
+        7109,
+        224853,
+        65536,
+        0,
+        155700,
+        262144
+      ]
+    },
+    {
+      "instret_start": 596000,
+      "num_insns": 607000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1312,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7905,
+        15806,
+        8658,
+        33885,
+        36814,
+        181,
+        244951,
+        35018,
+        8464,
+        211278,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 1203000,
+      "num_insns": 598000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1320,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7953,
+        15900,
+        8659,
+        34052,
+        36791,
+        174,
+        241177,
+        32725,
+        8644,
+        207875,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 1801000,
+      "num_insns": 603000,
+      "trace_heights": [
+        137690,
+        2,
+        6656,
+        8944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1309,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7892,
+        15778,
+        8655,
+        33868,
+        36680,
+        189,
+        243509,
+        34221,
+        8477,
+        209694,
+        65536,
+        0,
+        15600,
+        262144
+      ]
+    },
+    {
+      "instret_start": 2404000,
+      "num_insns": 605000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1313,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7906,
+        15808,
+        8677,
+        33912,
+        36770,
+        181,
+        244208,
+        34541,
+        8487,
+        210467,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 3009000,
+      "num_insns": 598000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1364,
+        32736,
+        1365,
+        0,
+        7950,
+        15893,
+        8696,
+        34037,
+        36779,
+        174,
+        241089,
+        32804,
+        8642,
+        207888,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 3607000,
+      "num_insns": 605000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1309,
+        524288,
+        1364,
+        32736,
+        1363,
+        0,
+        7892,
+        15779,
+        8650,
+        33851,
+        36729,
+        189,
+        244316,
+        34645,
+        8451,
+        210462,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 4212000,
+      "num_insns": 601000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1311,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7907,
+        15809,
+        8669,
+        33837,
+        36697,
+        166,
+        242321,
+        33935,
+        8517,
+        209103,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 4813000,
+      "num_insns": 599000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1322,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7961,
+        15916,
+        8690,
+        34007,
+        36841,
+        174,
+        241371,
+        33045,
+        8640,
+        208303,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 5412000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7884,
+        15763,
+        8645,
+        33968,
+        36758,
+        204,
+        245987,
+        34943,
+        8433,
+        211379,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 6020000,
+      "num_insns": 601000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1318,
+        524288,
+        1364,
+        32736,
+        1365,
+        0,
+        7938,
+        15872,
+        8655,
+        33929,
+        36805,
+        166,
+        242196,
+        33688,
+        8576,
+        209128,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 6621000,
+      "num_insns": 599000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1316,
+        524288,
+        1365,
+        32760,
+        1364,
+        0,
+        7929,
+        15853,
+        8672,
+        33924,
+        36730,
+        174,
+        241544,
+        33267,
+        8577,
+        208285,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 7220000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7887,
+        15766,
+        8631,
+        33967,
+        36770,
+        204,
+        245955,
+        34924,
+        8434,
+        211424,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 7828000,
+      "num_insns": 600000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7947,
+        15892,
+        8666,
+        33999,
+        36825,
+        166,
+        241788,
+        33330,
+        8621,
+        208717,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 8428000,
+      "num_insns": 601000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1316,
+        524288,
+        1365,
+        32760,
+        1366,
+        0,
+        7932,
+        15856,
+        8689,
+        33897,
+        36763,
+        174,
+        242262,
+        33758,
+        8548,
+        209074,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 9029000,
+      "num_insns": 605000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1305,
+        524288,
+        1364,
+        32736,
+        1363,
+        0,
+        7867,
+        15732,
+        8617,
+        33791,
+        36651,
+        181,
+        244410,
+        34816,
+        8413,
+        210490,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 9634000,
+      "num_insns": 600000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1326,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7983,
+        15959,
+        8725,
+        34109,
+        36926,
+        174,
+        241766,
+        33011,
+        8680,
+        208613,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 10234000,
+      "num_insns": 602000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1309,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7890,
+        15773,
+        8636,
+        33865,
+        36665,
+        189,
+        243168,
+        33974,
+        8480,
+        209323,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 10836000,
+      "num_insns": 606000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1313,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7912,
+        15820,
+        8639,
+        33936,
+        36824,
+        181,
+        244610,
+        34671,
+        8494,
+        210870,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 11442000,
+      "num_insns": 598000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1320,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7953,
+        15901,
+        8667,
+        34047,
+        36781,
+        174,
+        241193,
+        32739,
+        8642,
+        207853,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 12040000,
+      "num_insns": 604000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7890,
+        15773,
+        8650,
+        33843,
+        36704,
+        189,
+        243953,
+        34433,
+        8456,
+        210073,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 12644000,
+      "num_insns": 604000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1313,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7910,
+        15818,
+        8666,
+        33956,
+        36789,
+        181,
+        243822,
+        34221,
+        8522,
+        210074,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 13248000,
+      "num_insns": 596000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1321,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7956,
+        15905,
+        8721,
+        33891,
+        36740,
+        159,
+        239887,
+        32769,
+        8633,
+        207290,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 13844000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7885,
+        15765,
+        8644,
+        33970,
+        36763,
+        204,
+        246003,
+        34915,
+        8430,
+        211383,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 14452000,
+      "num_insns": 602000,
+      "trace_heights": [
+        137690,
+        2,
+        6656,
+        8944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7942,
+        15879,
+        8665,
+        33939,
+        36830,
+        166,
+        242579,
+        33885,
+        8574,
+        209492,
+        65536,
+        0,
+        15600,
+        262144
+      ]
+    },
+    {
+      "instret_start": 15054000,
+      "num_insns": 598000,
+      "trace_heights": [
+        137690,
+        2,
+        7040,
+        9460,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1314,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7926,
+        15845,
+        8659,
+        33905,
+        36708,
+        174,
+        241103,
+        33099,
+        8583,
+        207956,
+        65536,
+        0,
+        16500,
+        262144
+      ]
+    },
+    {
+      "instret_start": 15652000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6656,
+        8944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7887,
+        15768,
+        8646,
+        33975,
+        36771,
+        204,
+        246016,
+        34893,
+        8435,
+        211367,
+        65536,
+        0,
+        15600,
+        262144
+      ]
+    },
+    {
+      "instret_start": 16260000,
+      "num_insns": 600000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7940,
+        15878,
+        8678,
+        33967,
+        36798,
+        166,
+        241818,
+        33404,
+        8602,
+        208702,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 16860000,
+      "num_insns": 600000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1315,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7925,
+        15843,
+        8685,
+        33879,
+        36725,
+        174,
+        241892,
+        33596,
+        8551,
+        208687,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 17460000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6656,
+        8944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7887,
+        15768,
+        8654,
+        33969,
+        36772,
+        204,
+        245949,
+        34933,
+        8436,
+        211390,
+        65536,
+        0,
+        15600,
+        262144
+      ]
+    },
+    {
+      "instret_start": 18068000,
+      "num_insns": 599000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1325,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7977,
+        15950,
+        8708,
+        34019,
+        36879,
+        151,
+        241142,
+        33065,
+        8662,
+        208392,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 18667000,
+      "num_insns": 601000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7890,
+        15773,
+        8663,
+        33826,
+        36656,
+        189,
+        242585,
+        33896,
+        8491,
+        208995,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 19268000,
+      "num_insns": 607000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1314,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7915,
+        15828,
+        8662,
+        33946,
+        36855,
+        181,
+        244994,
+        34860,
+        8489,
+        211226,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 19875000,
+      "num_insns": 598000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7952,
+        15897,
+        8683,
+        34045,
+        36792,
+        174,
+        241142,
+        32754,
+        8648,
+        207866,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 20473000,
+      "num_insns": 603000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1310,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7890,
+        15773,
+        8627,
+        33851,
+        36672,
+        189,
+        243690,
+        34159,
+        8455,
+        209654,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 21076000,
+      "num_insns": 605000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1312,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7915,
+        15827,
+        8659,
+        33963,
+        36832,
+        181,
+        244178,
+        34402,
+        8525,
+        210478,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 21681000,
+      "num_insns": 595000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1322,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7956,
+        15906,
+        8681,
+        33901,
+        36720,
+        159,
+        239631,
+        32475,
+        8636,
+        206883,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 22276000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7886,
+        15766,
+        8649,
+        33973,
+        36764,
+        204,
+        246009,
+        34915,
+        8434,
+        211362,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 22884000,
+      "num_insns": 603000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7945,
+        15886,
+        8661,
+        33953,
+        36868,
+        166,
+        243006,
+        34026,
+        8569,
+        209871,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 23487000,
+      "num_insns": 597000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1315,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7924,
+        15842,
+        8670,
+        33904,
+        36676,
+        174,
+        240751,
+        32899,
+        8588,
+        207529,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 24084000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7886,
+        15767,
+        8640,
+        33972,
+        36768,
+        204,
+        246011,
+        34901,
+        8433,
+        211380,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 24692000,
+      "num_insns": 600000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1318,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7936,
+        15866,
+        8676,
+        33925,
+        36772,
+        166,
+        241844,
+        33477,
+        8581,
+        208709,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 25292000,
+      "num_insns": 600000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1316,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7933,
+        15862,
+        8672,
+        33933,
+        36772,
+        174,
+        241913,
+        33450,
+        8576,
+        208671,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 25892000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1308,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7888,
+        15769,
+        8641,
+        33975,
+        36771,
+        204,
+        246022,
+        34888,
+        8436,
+        211368,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 26500000,
+      "num_insns": 596000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1316,
+        524288,
+        1364,
+        32736,
+        1364,
+        0,
+        7933,
+        15861,
+        8680,
+        33839,
+        36687,
+        151,
+        239933,
+        32911,
+        8604,
+        207357,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 27096000,
+      "num_insns": 604000,
+      "trace_heights": [
+        137690,
+        2,
+        6784,
+        9116,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1318,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7935,
+        15866,
+        8668,
+        34014,
+        36855,
+        189,
+        243803,
+        34028,
+        8551,
+        210043,
+        65536,
+        0,
+        15900,
+        262144
+      ]
+    },
+    {
+      "instret_start": 27700000,
+      "num_insns": 608000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1313,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7914,
+        15823,
+        8671,
+        33963,
+        36858,
+        181,
+        245509,
+        35008,
+        8478,
+        211552,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 28308000,
+      "num_insns": 598000,
+      "trace_heights": [
+        137690,
+        2,
+        6912,
+        9288,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1319,
+        524288,
+        1365,
+        32760,
+        1365,
+        0,
+        7957,
+        15907,
+        8688,
+        34019,
+        36825,
+        174,
+        240933,
+        32837,
+        8654,
+        207957,
+        65536,
+        0,
+        16200,
+        262144
+      ]
+    },
+    {
+      "instret_start": 28906000,
+      "num_insns": 547231,
+      "trace_heights": [
+        137690,
+        2,
+        6272,
+        8428,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1178,
+        524288,
+        1234,
+        29616,
+        1234,
+        0,
+        7102,
+        14205,
+        7803,
+        30515,
+        33116,
+        169,
+        221222,
+        31548,
+        7574,
+        190330,
+        65536,
+        0,
+        14700,
+        262144
+      ]
+    }
+  ],
+  "stark_backend_rev": "16d60de724c21dcadfde7d8315a1db507e5832d7",
+  "threads": 6
+}
