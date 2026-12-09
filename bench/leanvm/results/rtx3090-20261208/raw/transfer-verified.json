@@ -1,0 +1,22 @@
+{
+  "baseline-source.tar.gz": {
+    "sha256": "2010c1b80db02d5ad2a1bcd1e8461c7cf765c551079461c4474b2134756d7244",
+    "bytes": 45350970
+  },
+  "frozen-artifacts.tar.gz": {
+    "sha256": "84169ba1a871c645da5392f8fc3a3578bb54e31b80ae506cdcc1c0e5603ab1e1",
+    "bytes": 32116450
+  },
+  "extension-source.tar.gz": {
+    "sha256": "aa1ba8d2d479a20325bc39f23d5ab33f143696d0d89e69026a1fbea0cb04c557",
+    "bytes": 200159
+  },
+  "leanvm-binary-app.tar.gz": {
+    "sha256": "b3bc74081f1b71d7a902d5b82678966e9d8c2d6ae1f14b10f56dabf60aedaf7f",
+    "bytes": 18526027
+  },
+  "baseline-generated-inputs.tar.gz": {
+    "sha256": "f0a43ff4b68846c5b91b8f46b61bb5bdc7d60bc20aaaee9f2175aa73e41d7bae",
+    "bytes": 20501917
+  }
+}

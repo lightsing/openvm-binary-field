@@ -1,0 +1,3327 @@
+{
+  "actual_public_values": "9fd57da500a2d0f328eda7b430071806b1931f9e5f64ccc948651a4d99036f9d",
+  "app_security_bits": 100,
+  "artifact_and_input_load_ns": 562721615,
+  "batch": 1,
+  "case": "aggregate-native",
+  "cpu_verify_and_bind_ns": 12100806828,
+  "device": "cuda",
+  "execution_and_proving": {
+    "binary_opcode_rows": {},
+    "hybrid_chip_samples": [],
+    "meter_ns": 3445882616,
+    "proving_wall_ns": 201449999197,
+    "reset_ns": 23507663,
+    "segment_count": 364,
+    "segments": [
+      {
+        "full_trace_generation_ns": 24134848,
+        "initial_memory_upload_ns": 365177788,
+        "instructions": 1082000,
+        "preflight_ns": 43444040,
+        "remaining_trace_generation_ns": 24134848,
+        "segment": 0,
+        "stark_prove_ns": 276680020
+      },
+      {
+        "full_trace_generation_ns": 18673698,
+        "initial_memory_upload_ns": 172369731,
+        "instructions": 1377000,
+        "preflight_ns": 48882408,
+        "remaining_trace_generation_ns": 18673698,
+        "segment": 1,
+        "stark_prove_ns": 300186401
+      },
+      {
+        "full_trace_generation_ns": 20134116,
+        "initial_memory_upload_ns": 171955043,
+        "instructions": 1377000,
+        "preflight_ns": 48472279,
+        "remaining_trace_generation_ns": 20134116,
+        "segment": 2,
+        "stark_prove_ns": 299782143
+      },
+      {
+        "full_trace_generation_ns": 19497011,
+        "initial_memory_upload_ns": 172410427,
+        "instructions": 1377000,
+        "preflight_ns": 47461333,
+        "remaining_trace_generation_ns": 19497011,
+        "segment": 3,
+        "stark_prove_ns": 300243849
+      },
+      {
+        "full_trace_generation_ns": 16760780,
+        "initial_memory_upload_ns": 172634968,
+        "instructions": 1377000,
+        "preflight_ns": 49204973,
+        "remaining_trace_generation_ns": 16760780,
+        "segment": 4,
+        "stark_prove_ns": 300671703
+      },
+      {
+        "full_trace_generation_ns": 17119254,
+        "initial_memory_upload_ns": 173236164,
+        "instructions": 1376000,
+        "preflight_ns": 48189438,
+        "remaining_trace_generation_ns": 17119254,
+        "segment": 5,
+        "stark_prove_ns": 301305840
+      },
+      {
+        "full_trace_generation_ns": 17747040,
+        "initial_memory_upload_ns": 173177936,
+        "instructions": 1376000,
+        "preflight_ns": 47421779,
+        "remaining_trace_generation_ns": 17747040,
+        "segment": 6,
+        "stark_prove_ns": 291672506
+      },
+      {
+        "full_trace_generation_ns": 18775729,
+        "initial_memory_upload_ns": 171784143,
+        "instructions": 1376000,
+        "preflight_ns": 47569236,
+        "remaining_trace_generation_ns": 18775729,
+        "segment": 7,
+        "stark_prove_ns": 294839614
+      },
+      {
+        "full_trace_generation_ns": 24004265,
+        "initial_memory_upload_ns": 174906679,
+        "instructions": 1486000,
+        "preflight_ns": 54481387,
+        "remaining_trace_generation_ns": 24004265,
+        "segment": 8,
+        "stark_prove_ns": 301929349
+      },
+      {
+        "full_trace_generation_ns": 19560871,
+        "initial_memory_upload_ns": 172943196,
+        "instructions": 1380000,
+        "preflight_ns": 49970328,
+        "remaining_trace_generation_ns": 19560871,
+        "segment": 9,
+        "stark_prove_ns": 272825643
+      },
+      {
+        "full_trace_generation_ns": 17902842,
+        "initial_memory_upload_ns": 173151798,
+        "instructions": 1306000,
+        "preflight_ns": 47046325,
+        "remaining_trace_generation_ns": 17902842,
+        "segment": 10,
+        "stark_prove_ns": 275580940
+      },
+      {
+        "full_trace_generation_ns": 17146694,
+        "initial_memory_upload_ns": 172350786,
+        "instructions": 1293000,
+        "preflight_ns": 45526435,
+        "remaining_trace_generation_ns": 17146694,
+        "segment": 11,
+        "stark_prove_ns": 303022721
+      },
+      {
+        "full_trace_generation_ns": 18915963,
+        "initial_memory_upload_ns": 172042105,
+        "instructions": 1346000,
+        "preflight_ns": 48142340,
+        "remaining_trace_generation_ns": 18915963,
+        "segment": 12,
+        "stark_prove_ns": 273628789
+      },
+      {
+        "full_trace_generation_ns": 21042209,
+        "initial_memory_upload_ns": 173133261,
+        "instructions": 1453000,
+        "preflight_ns": 53197962,
+        "remaining_trace_generation_ns": 21042209,
+        "segment": 13,
+        "stark_prove_ns": 313072297
+      },
+      {
+        "full_trace_generation_ns": 19345658,
+        "initial_memory_upload_ns": 173514918,
+        "instructions": 1342000,
+        "preflight_ns": 48201901,
+        "remaining_trace_generation_ns": 19345658,
+        "segment": 14,
+        "stark_prove_ns": 275341772
+      },
+      {
+        "full_trace_generation_ns": 18634003,
+        "initial_memory_upload_ns": 173882157,
+        "instructions": 1309000,
+        "preflight_ns": 46831722,
+        "remaining_trace_generation_ns": 18634003,
+        "segment": 15,
+        "stark_prove_ns": 258732505
+      },
+      {
+        "full_trace_generation_ns": 17090378,
+        "initial_memory_upload_ns": 173105010,
+        "instructions": 1268000,
+        "preflight_ns": 44679436,
+        "remaining_trace_generation_ns": 17090378,
+        "segment": 16,
+        "stark_prove_ns": 261188781
+      },
+      {
+        "full_trace_generation_ns": 18736796,
+        "initial_memory_upload_ns": 172719817,
+        "instructions": 1376000,
+        "preflight_ns": 47385821,
+        "remaining_trace_generation_ns": 18736796,
+        "segment": 17,
+        "stark_prove_ns": 295236149
+      },
+      {
+        "full_trace_generation_ns": 18844980,
+        "initial_memory_upload_ns": 173538802,
+        "instructions": 1376000,
+        "preflight_ns": 47332181,
+        "remaining_trace_generation_ns": 18844980,
+        "segment": 18,
+        "stark_prove_ns": 295906555
+      },
+      {
+        "full_trace_generation_ns": 19960693,
+        "initial_memory_upload_ns": 173849116,
+        "instructions": 1360000,
+        "preflight_ns": 47145841,
+        "remaining_trace_generation_ns": 19960693,
+        "segment": 19,
+        "stark_prove_ns": 265171359
+      },
+      {
+        "full_trace_generation_ns": 23885360,
+        "initial_memory_upload_ns": 173594527,
+        "instructions": 1446000,
+        "preflight_ns": 51992491,
+        "remaining_trace_generation_ns": 23885360,
+        "segment": 20,
+        "stark_prove_ns": 304792210
+      },
+      {
+        "full_trace_generation_ns": 21677862,
+        "initial_memory_upload_ns": 174376634,
+        "instructions": 1431000,
+        "preflight_ns": 52267996,
+        "remaining_trace_generation_ns": 21677862,
+        "segment": 21,
+        "stark_prove_ns": 277491504
+      },
+      {
+        "full_trace_generation_ns": 18435571,
+        "initial_memory_upload_ns": 173708792,
+        "instructions": 1297000,
+        "preflight_ns": 45505436,
+        "remaining_trace_generation_ns": 18435571,
+        "segment": 22,
+        "stark_prove_ns": 264073441
+      },
+      {
+        "full_trace_generation_ns": 19032861,
+        "initial_memory_upload_ns": 173694074,
+        "instructions": 1306000,
+        "preflight_ns": 46397158,
+        "remaining_trace_generation_ns": 19032861,
+        "segment": 23,
+        "stark_prove_ns": 263365483
+      },
+      {
+        "full_trace_generation_ns": 19320463,
+        "initial_memory_upload_ns": 173205879,
+        "instructions": 1334000,
+        "preflight_ns": 47467084,
+        "remaining_trace_generation_ns": 19320463,
+        "segment": 24,
+        "stark_prove_ns": 276408261
+      },
+      {
+        "full_trace_generation_ns": 21585830,
+        "initial_memory_upload_ns": 173342565,
+        "instructions": 1441000,
+        "preflight_ns": 52011265,
+        "remaining_trace_generation_ns": 21585830,
+        "segment": 25,
+        "stark_prove_ns": 316333212
+      },
+      {
+        "full_trace_generation_ns": 19117931,
+        "initial_memory_upload_ns": 173998996,
+        "instructions": 1336000,
+        "preflight_ns": 47676326,
+        "remaining_trace_generation_ns": 19117931,
+        "segment": 26,
+        "stark_prove_ns": 277742465
+      },
+      {
+        "full_trace_generation_ns": 19093645,
+        "initial_memory_upload_ns": 173853994,
+        "instructions": 1311000,
+        "preflight_ns": 47843830,
+        "remaining_trace_generation_ns": 19093645,
+        "segment": 27,
+        "stark_prove_ns": 278278479
+      },
+      {
+        "full_trace_generation_ns": 18895022,
+        "initial_memory_upload_ns": 173607552,
+        "instructions": 1335000,
+        "preflight_ns": 47479537,
+        "remaining_trace_generation_ns": 18895022,
+        "segment": 28,
+        "stark_prove_ns": 277228058
+      },
+      {
+        "full_trace_generation_ns": 20931522,
+        "initial_memory_upload_ns": 175768234,
+        "instructions": 1401000,
+        "preflight_ns": 51243356,
+        "remaining_trace_generation_ns": 20931522,
+        "segment": 29,
+        "stark_prove_ns": 275948540
+      },
+      {
+        "full_trace_generation_ns": 19392446,
+        "initial_memory_upload_ns": 174186147,
+        "instructions": 1334000,
+        "preflight_ns": 47698338,
+        "remaining_trace_generation_ns": 19392446,
+        "segment": 30,
+        "stark_prove_ns": 275052889
+      },
+      {
+        "full_trace_generation_ns": 19143069,
+        "initial_memory_upload_ns": 174033972,
+        "instructions": 1303000,
+        "preflight_ns": 46653618,
+        "remaining_trace_generation_ns": 19143069,
+        "segment": 31,
+        "stark_prove_ns": 262977846
+      },
+      {
+        "full_trace_generation_ns": 19827092,
+        "initial_memory_upload_ns": 173811895,
+        "instructions": 1381000,
+        "preflight_ns": 50034649,
+        "remaining_trace_generation_ns": 19827092,
+        "segment": 32,
+        "stark_prove_ns": 275748314
+      },
+      {
+        "full_trace_generation_ns": 22981226,
+        "initial_memory_upload_ns": 174045493,
+        "instructions": 1487000,
+        "preflight_ns": 54483733,
+        "remaining_trace_generation_ns": 22981226,
+        "segment": 33,
+        "stark_prove_ns": 316642613
+      },
+      {
+        "full_trace_generation_ns": 18836673,
+        "initial_memory_upload_ns": 175224975,
+        "instructions": 1317000,
+        "preflight_ns": 46181623,
+        "remaining_trace_generation_ns": 18836673,
+        "segment": 34,
+        "stark_prove_ns": 275609145
+      },
+      {
+        "full_trace_generation_ns": 18176325,
+        "initial_memory_upload_ns": 175068172,
+        "instructions": 1274000,
+        "preflight_ns": 44568488,
+        "remaining_trace_generation_ns": 18176325,
+        "segment": 35,
+        "stark_prove_ns": 263767317
+      },
+      {
+        "full_trace_generation_ns": 18228773,
+        "initial_memory_upload_ns": 174948838,
+        "instructions": 1275000,
+        "preflight_ns": 44528413,
+        "remaining_trace_generation_ns": 18228773,
+        "segment": 36,
+        "stark_prove_ns": 264326675
+      },
+      {
+        "full_trace_generation_ns": 18153081,
+        "initial_memory_upload_ns": 175078141,
+        "instructions": 1293000,
+        "preflight_ns": 45587951,
+        "remaining_trace_generation_ns": 18153081,
+        "segment": 37,
+        "stark_prove_ns": 260674817
+      },
+      {
+        "full_trace_generation_ns": 17567313,
+        "initial_memory_upload_ns": 175020452,
+        "instructions": 1262000,
+        "preflight_ns": 45109925,
+        "remaining_trace_generation_ns": 17567313,
+        "segment": 38,
+        "stark_prove_ns": 262572737
+      },
+      {
+        "full_trace_generation_ns": 17946285,
+        "initial_memory_upload_ns": 174746708,
+        "instructions": 1277000,
+        "preflight_ns": 44756000,
+        "remaining_trace_generation_ns": 17946285,
+        "segment": 39,
+        "stark_prove_ns": 262649390
+      },
+      {
+        "full_trace_generation_ns": 17778741,
+        "initial_memory_upload_ns": 175269228,
+        "instructions": 1279000,
+        "preflight_ns": 44650132,
+        "remaining_trace_generation_ns": 17778741,
+        "segment": 40,
+        "stark_prove_ns": 262943982
+      },
+      {
+        "full_trace_generation_ns": 18384145,
+        "initial_memory_upload_ns": 175529797,
+        "instructions": 1297000,
+        "preflight_ns": 45974626,
+        "remaining_trace_generation_ns": 18384145,
+        "segment": 41,
+        "stark_prove_ns": 262035589
+      },
+      {
+        "full_trace_generation_ns": 18645836,
+        "initial_memory_upload_ns": 173696149,
+        "instructions": 1324000,
+        "preflight_ns": 48053525,
+        "remaining_trace_generation_ns": 18645836,
+        "segment": 42,
+        "stark_prove_ns": 308392622
+      },
+      {
+        "full_trace_generation_ns": 6894710,
+        "initial_memory_upload_ns": 174369341,
+        "instructions": 197000,
+        "preflight_ns": 10768193,
+        "remaining_trace_generation_ns": 6894710,
+        "segment": 43,
+        "stark_prove_ns": 190164712
+      },
+      {
+        "full_trace_generation_ns": 17467177,
+        "initial_memory_upload_ns": 174329536,
+        "instructions": 1468000,
+        "preflight_ns": 53534121,
+        "remaining_trace_generation_ns": 17467177,
+        "segment": 44,
+        "stark_prove_ns": 338357905
+      },
+      {
+        "full_trace_generation_ns": 16572858,
+        "initial_memory_upload_ns": 175328369,
+        "instructions": 1451000,
+        "preflight_ns": 52978300,
+        "remaining_trace_generation_ns": 16572858,
+        "segment": 45,
+        "stark_prove_ns": 329750033
+      },
+      {
+        "full_trace_generation_ns": 16272545,
+        "initial_memory_upload_ns": 174280153,
+        "instructions": 1547000,
+        "preflight_ns": 55566854,
+        "remaining_trace_generation_ns": 16272545,
+        "segment": 46,
+        "stark_prove_ns": 292331533
+      },
+      {
+        "full_trace_generation_ns": 15894516,
+        "initial_memory_upload_ns": 174082834,
+        "instructions": 1472000,
+        "preflight_ns": 53405681,
+        "remaining_trace_generation_ns": 15894516,
+        "segment": 47,
+        "stark_prove_ns": 291290972
+      },
+      {
+        "full_trace_generation_ns": 15875541,
+        "initial_memory_upload_ns": 173908477,
+        "instructions": 1458000,
+        "preflight_ns": 54059777,
+        "remaining_trace_generation_ns": 15875541,
+        "segment": 48,
+        "stark_prove_ns": 280897270
+      },
+      {
+        "full_trace_generation_ns": 15714870,
+        "initial_memory_upload_ns": 174315161,
+        "instructions": 1451000,
+        "preflight_ns": 51961872,
+        "remaining_trace_generation_ns": 15714870,
+        "segment": 49,
+        "stark_prove_ns": 281069614
+      },
+      {
+        "full_trace_generation_ns": 16748419,
+        "initial_memory_upload_ns": 174091741,
+        "instructions": 1549000,
+        "preflight_ns": 55744937,
+        "remaining_trace_generation_ns": 16748419,
+        "segment": 50,
+        "stark_prove_ns": 290155903
+      },
+      {
+        "full_trace_generation_ns": 15798237,
+        "initial_memory_upload_ns": 174187139,
+        "instructions": 1490000,
+        "preflight_ns": 53692800,
+        "remaining_trace_generation_ns": 15798237,
+        "segment": 51,
+        "stark_prove_ns": 292713108
+      },
+      {
+        "full_trace_generation_ns": 15809807,
+        "initial_memory_upload_ns": 173918947,
+        "instructions": 1460000,
+        "preflight_ns": 52838206,
+        "remaining_trace_generation_ns": 15809807,
+        "segment": 52,
+        "stark_prove_ns": 283023408
+      },
+      {
+        "full_trace_generation_ns": 15372938,
+        "initial_memory_upload_ns": 174034324,
+        "instructions": 1463000,
+        "preflight_ns": 52310988,
+        "remaining_trace_generation_ns": 15372938,
+        "segment": 53,
+        "stark_prove_ns": 282547276
+      },
+      {
+        "full_trace_generation_ns": 16460659,
+        "initial_memory_upload_ns": 176635501,
+        "instructions": 1516000,
+        "preflight_ns": 54434890,
+        "remaining_trace_generation_ns": 16460659,
+        "segment": 54,
+        "stark_prove_ns": 292227207
+      },
+      {
+        "full_trace_generation_ns": 15828051,
+        "initial_memory_upload_ns": 175585763,
+        "instructions": 1538000,
+        "preflight_ns": 55436418,
+        "remaining_trace_generation_ns": 15828051,
+        "segment": 55,
+        "stark_prove_ns": 290663537
+      },
+      {
+        "full_trace_generation_ns": 16264309,
+        "initial_memory_upload_ns": 175448233,
+        "instructions": 1495000,
+        "preflight_ns": 54277176,
+        "remaining_trace_generation_ns": 16264309,
+        "segment": 56,
+        "stark_prove_ns": 328541267
+      },
+      {
+        "full_trace_generation_ns": 17978055,
+        "initial_memory_upload_ns": 174217507,
+        "instructions": 1657000,
+        "preflight_ns": 60813631,
+        "remaining_trace_generation_ns": 17978055,
+        "segment": 57,
+        "stark_prove_ns": 325734984
+      },
+      {
+        "full_trace_generation_ns": 16839809,
+        "initial_memory_upload_ns": 174605434,
+        "instructions": 1442000,
+        "preflight_ns": 53910296,
+        "remaining_trace_generation_ns": 16839809,
+        "segment": 58,
+        "stark_prove_ns": 329801241
+      },
+      {
+        "full_trace_generation_ns": 16911934,
+        "initial_memory_upload_ns": 174287097,
+        "instructions": 1596000,
+        "preflight_ns": 57449885,
+        "remaining_trace_generation_ns": 16911934,
+        "segment": 59,
+        "stark_prove_ns": 292628432
+      },
+      {
+        "full_trace_generation_ns": 16998897,
+        "initial_memory_upload_ns": 174428331,
+        "instructions": 1521000,
+        "preflight_ns": 55446889,
+        "remaining_trace_generation_ns": 16998897,
+        "segment": 60,
+        "stark_prove_ns": 331180537
+      },
+      {
+        "full_trace_generation_ns": 16233381,
+        "initial_memory_upload_ns": 173953020,
+        "instructions": 1562000,
+        "preflight_ns": 55631836,
+        "remaining_trace_generation_ns": 16233381,
+        "segment": 61,
+        "stark_prove_ns": 291281555
+      },
+      {
+        "full_trace_generation_ns": 16328410,
+        "initial_memory_upload_ns": 173975823,
+        "instructions": 1561000,
+        "preflight_ns": 55395242,
+        "remaining_trace_generation_ns": 16328410,
+        "segment": 62,
+        "stark_prove_ns": 326174308
+      },
+      {
+        "full_trace_generation_ns": 15759134,
+        "initial_memory_upload_ns": 173090474,
+        "instructions": 1566000,
+        "preflight_ns": 56139727,
+        "remaining_trace_generation_ns": 15759134,
+        "segment": 63,
+        "stark_prove_ns": 286217017
+      },
+      {
+        "full_trace_generation_ns": 16023099,
+        "initial_memory_upload_ns": 172709119,
+        "instructions": 1566000,
+        "preflight_ns": 55783990,
+        "remaining_trace_generation_ns": 16023099,
+        "segment": 64,
+        "stark_prove_ns": 287680922
+      },
+      {
+        "full_trace_generation_ns": 17394811,
+        "initial_memory_upload_ns": 173578359,
+        "instructions": 1488000,
+        "preflight_ns": 54317680,
+        "remaining_trace_generation_ns": 17394811,
+        "segment": 65,
+        "stark_prove_ns": 342613236
+      },
+      {
+        "full_trace_generation_ns": 15696765,
+        "initial_memory_upload_ns": 172960349,
+        "instructions": 1562000,
+        "preflight_ns": 55216157,
+        "remaining_trace_generation_ns": 15696765,
+        "segment": 66,
+        "stark_prove_ns": 289667539
+      },
+      {
+        "full_trace_generation_ns": 16236347,
+        "initial_memory_upload_ns": 172621413,
+        "instructions": 1562000,
+        "preflight_ns": 55472017,
+        "remaining_trace_generation_ns": 16236347,
+        "segment": 67,
+        "stark_prove_ns": 286930156
+      },
+      {
+        "full_trace_generation_ns": 17081872,
+        "initial_memory_upload_ns": 172504694,
+        "instructions": 1563000,
+        "preflight_ns": 55271020,
+        "remaining_trace_generation_ns": 17081872,
+        "segment": 68,
+        "stark_prove_ns": 324459133
+      },
+      {
+        "full_trace_generation_ns": 16073552,
+        "initial_memory_upload_ns": 174331990,
+        "instructions": 1565000,
+        "preflight_ns": 55882576,
+        "remaining_trace_generation_ns": 16073552,
+        "segment": 69,
+        "stark_prove_ns": 289320007
+      },
+      {
+        "full_trace_generation_ns": 17730340,
+        "initial_memory_upload_ns": 173581154,
+        "instructions": 1517000,
+        "preflight_ns": 55361287,
+        "remaining_trace_generation_ns": 17730340,
+        "segment": 70,
+        "stark_prove_ns": 336675572
+      },
+      {
+        "full_trace_generation_ns": 16218223,
+        "initial_memory_upload_ns": 173922794,
+        "instructions": 1535000,
+        "preflight_ns": 54998378,
+        "remaining_trace_generation_ns": 16218223,
+        "segment": 71,
+        "stark_prove_ns": 328910641
+      },
+      {
+        "full_trace_generation_ns": 15995888,
+        "initial_memory_upload_ns": 174912230,
+        "instructions": 1562000,
+        "preflight_ns": 55460003,
+        "remaining_trace_generation_ns": 15995888,
+        "segment": 72,
+        "stark_prove_ns": 286566993
+      },
+      {
+        "full_trace_generation_ns": 16650605,
+        "initial_memory_upload_ns": 172497522,
+        "instructions": 1562000,
+        "preflight_ns": 55252414,
+        "remaining_trace_generation_ns": 16650605,
+        "segment": 73,
+        "stark_prove_ns": 326858362
+      },
+      {
+        "full_trace_generation_ns": 16358145,
+        "initial_memory_upload_ns": 173702370,
+        "instructions": 1566000,
+        "preflight_ns": 56046784,
+        "remaining_trace_generation_ns": 16358145,
+        "segment": 74,
+        "stark_prove_ns": 287409765
+      },
+      {
+        "full_trace_generation_ns": 16430202,
+        "initial_memory_upload_ns": 172847578,
+        "instructions": 1566000,
+        "preflight_ns": 55531927,
+        "remaining_trace_generation_ns": 16430202,
+        "segment": 75,
+        "stark_prove_ns": 286791345
+      },
+      {
+        "full_trace_generation_ns": 17642714,
+        "initial_memory_upload_ns": 173324702,
+        "instructions": 1461000,
+        "preflight_ns": 52777343,
+        "remaining_trace_generation_ns": 17642714,
+        "segment": 76,
+        "stark_prove_ns": 340469396
+      },
+      {
+        "full_trace_generation_ns": 16117344,
+        "initial_memory_upload_ns": 173201533,
+        "instructions": 1562000,
+        "preflight_ns": 55205978,
+        "remaining_trace_generation_ns": 16117344,
+        "segment": 77,
+        "stark_prove_ns": 287966168
+      },
+      {
+        "full_trace_generation_ns": 16306711,
+        "initial_memory_upload_ns": 173476258,
+        "instructions": 1562000,
+        "preflight_ns": 55147116,
+        "remaining_trace_generation_ns": 16306711,
+        "segment": 78,
+        "stark_prove_ns": 286841719
+      },
+      {
+        "full_trace_generation_ns": 17638727,
+        "initial_memory_upload_ns": 173629254,
+        "instructions": 1563000,
+        "preflight_ns": 57124425,
+        "remaining_trace_generation_ns": 17638727,
+        "segment": 79,
+        "stark_prove_ns": 326008739
+      },
+      {
+        "full_trace_generation_ns": 16115681,
+        "initial_memory_upload_ns": 173167288,
+        "instructions": 1566000,
+        "preflight_ns": 55492905,
+        "remaining_trace_generation_ns": 16115681,
+        "segment": 80,
+        "stark_prove_ns": 287837948
+      },
+      {
+        "full_trace_generation_ns": 17786756,
+        "initial_memory_upload_ns": 173925049,
+        "instructions": 1520000,
+        "preflight_ns": 54915772,
+        "remaining_trace_generation_ns": 17786756,
+        "segment": 81,
+        "stark_prove_ns": 339738836
+      },
+      {
+        "full_trace_generation_ns": 15967874,
+        "initial_memory_upload_ns": 173672716,
+        "instructions": 1532000,
+        "preflight_ns": 54361324,
+        "remaining_trace_generation_ns": 15967874,
+        "segment": 82,
+        "stark_prove_ns": 328470876
+      },
+      {
+        "full_trace_generation_ns": 16051441,
+        "initial_memory_upload_ns": 173666825,
+        "instructions": 1562000,
+        "preflight_ns": 55526117,
+        "remaining_trace_generation_ns": 16051441,
+        "segment": 83,
+        "stark_prove_ns": 286297699
+      },
+      {
+        "full_trace_generation_ns": 16710698,
+        "initial_memory_upload_ns": 173114099,
+        "instructions": 1562000,
+        "preflight_ns": 55476133,
+        "remaining_trace_generation_ns": 16710698,
+        "segment": 84,
+        "stark_prove_ns": 324429468
+      },
+      {
+        "full_trace_generation_ns": 16290851,
+        "initial_memory_upload_ns": 173378945,
+        "instructions": 1566000,
+        "preflight_ns": 55651782,
+        "remaining_trace_generation_ns": 16290851,
+        "segment": 85,
+        "stark_prove_ns": 285697594
+      },
+      {
+        "full_trace_generation_ns": 16337869,
+        "initial_memory_upload_ns": 173621831,
+        "instructions": 1566000,
+        "preflight_ns": 55443461,
+        "remaining_trace_generation_ns": 16337869,
+        "segment": 86,
+        "stark_prove_ns": 286674707
+      },
+      {
+        "full_trace_generation_ns": 17001664,
+        "initial_memory_upload_ns": 173272244,
+        "instructions": 1488000,
+        "preflight_ns": 53962555,
+        "remaining_trace_generation_ns": 17001664,
+        "segment": 87,
+        "stark_prove_ns": 341640061
+      },
+      {
+        "full_trace_generation_ns": 16292272,
+        "initial_memory_upload_ns": 173551108,
+        "instructions": 1562000,
+        "preflight_ns": 56322852,
+        "remaining_trace_generation_ns": 16292272,
+        "segment": 88,
+        "stark_prove_ns": 286926949
+      },
+      {
+        "full_trace_generation_ns": 16045459,
+        "initial_memory_upload_ns": 173321057,
+        "instructions": 1562000,
+        "preflight_ns": 55133913,
+        "remaining_trace_generation_ns": 16045459,
+        "segment": 89,
+        "stark_prove_ns": 287294298
+      },
+      {
+        "full_trace_generation_ns": 16604738,
+        "initial_memory_upload_ns": 173856480,
+        "instructions": 1564000,
+        "preflight_ns": 55693301,
+        "remaining_trace_generation_ns": 16604738,
+        "segment": 90,
+        "stark_prove_ns": 326885544
+      },
+      {
+        "full_trace_generation_ns": 15968106,
+        "initial_memory_upload_ns": 173112796,
+        "instructions": 1566000,
+        "preflight_ns": 55897964,
+        "remaining_trace_generation_ns": 15968106,
+        "segment": 91,
+        "stark_prove_ns": 288151476
+      },
+      {
+        "full_trace_generation_ns": 17212459,
+        "initial_memory_upload_ns": 174213981,
+        "instructions": 1513000,
+        "preflight_ns": 54656175,
+        "remaining_trace_generation_ns": 17212459,
+        "segment": 92,
+        "stark_prove_ns": 339307028
+      },
+      {
+        "full_trace_generation_ns": 16623504,
+        "initial_memory_upload_ns": 173093750,
+        "instructions": 1538000,
+        "preflight_ns": 54859717,
+        "remaining_trace_generation_ns": 16623504,
+        "segment": 93,
+        "stark_prove_ns": 329147855
+      },
+      {
+        "full_trace_generation_ns": 16206110,
+        "initial_memory_upload_ns": 173381680,
+        "instructions": 1562000,
+        "preflight_ns": 56034922,
+        "remaining_trace_generation_ns": 16206110,
+        "segment": 94,
+        "stark_prove_ns": 286753966
+      },
+      {
+        "full_trace_generation_ns": 16571236,
+        "initial_memory_upload_ns": 174013194,
+        "instructions": 1562000,
+        "preflight_ns": 55588184,
+        "remaining_trace_generation_ns": 16571236,
+        "segment": 95,
+        "stark_prove_ns": 326160163
+      },
+      {
+        "full_trace_generation_ns": 15948778,
+        "initial_memory_upload_ns": 172592771,
+        "instructions": 1566000,
+        "preflight_ns": 55906752,
+        "remaining_trace_generation_ns": 15948778,
+        "segment": 96,
+        "stark_prove_ns": 286246634
+      },
+      {
+        "full_trace_generation_ns": 16231288,
+        "initial_memory_upload_ns": 173804834,
+        "instructions": 1566000,
+        "preflight_ns": 57304874,
+        "remaining_trace_generation_ns": 16231288,
+        "segment": 97,
+        "stark_prove_ns": 285622073
+      },
+      {
+        "full_trace_generation_ns": 17504176,
+        "initial_memory_upload_ns": 173437886,
+        "instructions": 1487000,
+        "preflight_ns": 53588463,
+        "remaining_trace_generation_ns": 17504176,
+        "segment": 98,
+        "stark_prove_ns": 336542684
+      },
+      {
+        "full_trace_generation_ns": 16762024,
+        "initial_memory_upload_ns": 173371351,
+        "instructions": 1562000,
+        "preflight_ns": 55283913,
+        "remaining_trace_generation_ns": 16762024,
+        "segment": 99,
+        "stark_prove_ns": 292244473
+      },
+      {
+        "full_trace_generation_ns": 16504411,
+        "initial_memory_upload_ns": 172759444,
+        "instructions": 1562000,
+        "preflight_ns": 55712536,
+        "remaining_trace_generation_ns": 16504411,
+        "segment": 100,
+        "stark_prove_ns": 288994286
+      },
+      {
+        "full_trace_generation_ns": 16435733,
+        "initial_memory_upload_ns": 175414232,
+        "instructions": 1564000,
+        "preflight_ns": 56345123,
+        "remaining_trace_generation_ns": 16435733,
+        "segment": 101,
+        "stark_prove_ns": 325291614
+      },
+      {
+        "full_trace_generation_ns": 15899446,
+        "initial_memory_upload_ns": 173726917,
+        "instructions": 1566000,
+        "preflight_ns": 55326634,
+        "remaining_trace_generation_ns": 15899446,
+        "segment": 102,
+        "stark_prove_ns": 287845363
+      },
+      {
+        "full_trace_generation_ns": 17515987,
+        "initial_memory_upload_ns": 173856260,
+        "instructions": 1498000,
+        "preflight_ns": 54290891,
+        "remaining_trace_generation_ns": 17515987,
+        "segment": 103,
+        "stark_prove_ns": 335394060
+      },
+      {
+        "full_trace_generation_ns": 15879648,
+        "initial_memory_upload_ns": 173165875,
+        "instructions": 1553000,
+        "preflight_ns": 54923027,
+        "remaining_trace_generation_ns": 15879648,
+        "segment": 104,
+        "stark_prove_ns": 289348101
+      },
+      {
+        "full_trace_generation_ns": 16369005,
+        "initial_memory_upload_ns": 173378575,
+        "instructions": 1562000,
+        "preflight_ns": 56988109,
+        "remaining_trace_generation_ns": 16369005,
+        "segment": 105,
+        "stark_prove_ns": 288267915
+      },
+      {
+        "full_trace_generation_ns": 16622771,
+        "initial_memory_upload_ns": 173750983,
+        "instructions": 1563000,
+        "preflight_ns": 55349968,
+        "remaining_trace_generation_ns": 16622771,
+        "segment": 106,
+        "stark_prove_ns": 334700138
+      },
+      {
+        "full_trace_generation_ns": 16100444,
+        "initial_memory_upload_ns": 174016290,
+        "instructions": 1566000,
+        "preflight_ns": 56167812,
+        "remaining_trace_generation_ns": 16100444,
+        "segment": 107,
+        "stark_prove_ns": 289031817
+      },
+      {
+        "full_trace_generation_ns": 16647438,
+        "initial_memory_upload_ns": 173233082,
+        "instructions": 1543000,
+        "preflight_ns": 55700815,
+        "remaining_trace_generation_ns": 16647438,
+        "segment": 108,
+        "stark_prove_ns": 289098432
+      },
+      {
+        "full_trace_generation_ns": 17102563,
+        "initial_memory_upload_ns": 173643021,
+        "instructions": 1510000,
+        "preflight_ns": 54278878,
+        "remaining_trace_generation_ns": 17102563,
+        "segment": 109,
+        "stark_prove_ns": 338593951
+      },
+      {
+        "full_trace_generation_ns": 16196793,
+        "initial_memory_upload_ns": 174111128,
+        "instructions": 1562000,
+        "preflight_ns": 56191075,
+        "remaining_trace_generation_ns": 16196793,
+        "segment": 110,
+        "stark_prove_ns": 286700767
+      },
+      {
+        "full_trace_generation_ns": 16226238,
+        "initial_memory_upload_ns": 173312120,
+        "instructions": 1561000,
+        "preflight_ns": 54680001,
+        "remaining_trace_generation_ns": 16226238,
+        "segment": 111,
+        "stark_prove_ns": 326844898
+      },
+      {
+        "full_trace_generation_ns": 16904893,
+        "initial_memory_upload_ns": 174191970,
+        "instructions": 1565000,
+        "preflight_ns": 56174354,
+        "remaining_trace_generation_ns": 16904893,
+        "segment": 112,
+        "stark_prove_ns": 288431942
+      },
+      {
+        "full_trace_generation_ns": 16215980,
+        "initial_memory_upload_ns": 173709406,
+        "instructions": 1566000,
+        "preflight_ns": 55711875,
+        "remaining_trace_generation_ns": 16215980,
+        "segment": 113,
+        "stark_prove_ns": 287286826
+      },
+      {
+        "full_trace_generation_ns": 17694582,
+        "initial_memory_upload_ns": 173444709,
+        "instructions": 1490000,
+        "preflight_ns": 54066170,
+        "remaining_trace_generation_ns": 17694582,
+        "segment": 114,
+        "stark_prove_ns": 339844276
+      },
+      {
+        "full_trace_generation_ns": 15995366,
+        "initial_memory_upload_ns": 174180759,
+        "instructions": 1561000,
+        "preflight_ns": 55293931,
+        "remaining_trace_generation_ns": 15995366,
+        "segment": 115,
+        "stark_prove_ns": 288888890
+      },
+      {
+        "full_trace_generation_ns": 16318351,
+        "initial_memory_upload_ns": 173260023,
+        "instructions": 1562000,
+        "preflight_ns": 55790524,
+        "remaining_trace_generation_ns": 16318351,
+        "segment": 116,
+        "stark_prove_ns": 287726901
+      },
+      {
+        "full_trace_generation_ns": 16906335,
+        "initial_memory_upload_ns": 173500254,
+        "instructions": 1563000,
+        "preflight_ns": 56296642,
+        "remaining_trace_generation_ns": 16906335,
+        "segment": 117,
+        "stark_prove_ns": 329421540
+      },
+      {
+        "full_trace_generation_ns": 16114550,
+        "initial_memory_upload_ns": 173200250,
+        "instructions": 1566000,
+        "preflight_ns": 55682271,
+        "remaining_trace_generation_ns": 16114550,
+        "segment": 118,
+        "stark_prove_ns": 286510509
+      },
+      {
+        "full_trace_generation_ns": 17618590,
+        "initial_memory_upload_ns": 173230388,
+        "instructions": 1523000,
+        "preflight_ns": 55649047,
+        "remaining_trace_generation_ns": 17618590,
+        "segment": 119,
+        "stark_prove_ns": 336863646
+      },
+      {
+        "full_trace_generation_ns": 17115977,
+        "initial_memory_upload_ns": 174774494,
+        "instructions": 1528000,
+        "preflight_ns": 55664647,
+        "remaining_trace_generation_ns": 17115977,
+        "segment": 120,
+        "stark_prove_ns": 328232501
+      },
+      {
+        "full_trace_generation_ns": 16256366,
+        "initial_memory_upload_ns": 173318603,
+        "instructions": 1562000,
+        "preflight_ns": 55877615,
+        "remaining_trace_generation_ns": 16256366,
+        "segment": 121,
+        "stark_prove_ns": 288609457
+      },
+      {
+        "full_trace_generation_ns": 16498249,
+        "initial_memory_upload_ns": 173856300,
+        "instructions": 1561000,
+        "preflight_ns": 55464392,
+        "remaining_trace_generation_ns": 16498249,
+        "segment": 122,
+        "stark_prove_ns": 328008180
+      },
+      {
+        "full_trace_generation_ns": 16166717,
+        "initial_memory_upload_ns": 173593668,
+        "instructions": 1566000,
+        "preflight_ns": 55886464,
+        "remaining_trace_generation_ns": 16166717,
+        "segment": 123,
+        "stark_prove_ns": 287852898
+      },
+      {
+        "full_trace_generation_ns": 17175929,
+        "initial_memory_upload_ns": 173288636,
+        "instructions": 1566000,
+        "preflight_ns": 55909266,
+        "remaining_trace_generation_ns": 17175929,
+        "segment": 124,
+        "stark_prove_ns": 287644928
+      },
+      {
+        "full_trace_generation_ns": 17518433,
+        "initial_memory_upload_ns": 173200261,
+        "instructions": 1468000,
+        "preflight_ns": 54191664,
+        "remaining_trace_generation_ns": 17518433,
+        "segment": 125,
+        "stark_prove_ns": 331382779
+      },
+      {
+        "full_trace_generation_ns": 15500247,
+        "initial_memory_upload_ns": 173578340,
+        "instructions": 1456000,
+        "preflight_ns": 55001464,
+        "remaining_trace_generation_ns": 15500247,
+        "segment": 126,
+        "stark_prove_ns": 284881786
+      },
+      {
+        "full_trace_generation_ns": 15660969,
+        "initial_memory_upload_ns": 173681303,
+        "instructions": 1453000,
+        "preflight_ns": 53296617,
+        "remaining_trace_generation_ns": 15660969,
+        "segment": 127,
+        "stark_prove_ns": 332960547
+      },
+      {
+        "full_trace_generation_ns": 15336391,
+        "initial_memory_upload_ns": 174727135,
+        "instructions": 1457000,
+        "preflight_ns": 55179708,
+        "remaining_trace_generation_ns": 15336391,
+        "segment": 128,
+        "stark_prove_ns": 286402698
+      },
+      {
+        "full_trace_generation_ns": 15127909,
+        "initial_memory_upload_ns": 175136774,
+        "instructions": 1457000,
+        "preflight_ns": 56999059,
+        "remaining_trace_generation_ns": 15127909,
+        "segment": 129,
+        "stark_prove_ns": 283592689
+      },
+      {
+        "full_trace_generation_ns": 15347221,
+        "initial_memory_upload_ns": 176394812,
+        "instructions": 1456000,
+        "preflight_ns": 52542762,
+        "remaining_trace_generation_ns": 15347221,
+        "segment": 130,
+        "stark_prove_ns": 286835149
+      },
+      {
+        "full_trace_generation_ns": 15141876,
+        "initial_memory_upload_ns": 174941296,
+        "instructions": 1457000,
+        "preflight_ns": 51993723,
+        "remaining_trace_generation_ns": 15141876,
+        "segment": 131,
+        "stark_prove_ns": 289356317
+      },
+      {
+        "full_trace_generation_ns": 16121764,
+        "initial_memory_upload_ns": 174220724,
+        "instructions": 1475000,
+        "preflight_ns": 52964072,
+        "remaining_trace_generation_ns": 16121764,
+        "segment": 132,
+        "stark_prove_ns": 331476323
+      },
+      {
+        "full_trace_generation_ns": 15587650,
+        "initial_memory_upload_ns": 174293181,
+        "instructions": 1523000,
+        "preflight_ns": 54356845,
+        "remaining_trace_generation_ns": 15587650,
+        "segment": 133,
+        "stark_prove_ns": 289588933
+      },
+      {
+        "full_trace_generation_ns": 16826203,
+        "initial_memory_upload_ns": 174068509,
+        "instructions": 1373000,
+        "preflight_ns": 49833343,
+        "remaining_trace_generation_ns": 16826203,
+        "segment": 134,
+        "stark_prove_ns": 327337253
+      },
+      {
+        "full_trace_generation_ns": 19969500,
+        "initial_memory_upload_ns": 173941310,
+        "instructions": 1397000,
+        "preflight_ns": 52332078,
+        "remaining_trace_generation_ns": 19969500,
+        "segment": 135,
+        "stark_prove_ns": 320966725
+      },
+      {
+        "full_trace_generation_ns": 11473086,
+        "initial_memory_upload_ns": 174758924,
+        "instructions": 326000,
+        "preflight_ns": 15760154,
+        "remaining_trace_generation_ns": 11473086,
+        "segment": 136,
+        "stark_prove_ns": 335537059
+      },
+      {
+        "full_trace_generation_ns": 14578570,
+        "initial_memory_upload_ns": 175009233,
+        "instructions": 890000,
+        "preflight_ns": 35910191,
+        "remaining_trace_generation_ns": 14578570,
+        "segment": 137,
+        "stark_prove_ns": 365693502
+      },
+      {
+        "full_trace_generation_ns": 15597440,
+        "initial_memory_upload_ns": 174124563,
+        "instructions": 759000,
+        "preflight_ns": 29764337,
+        "remaining_trace_generation_ns": 15597440,
+        "segment": 138,
+        "stark_prove_ns": 305368465
+      },
+      {
+        "full_trace_generation_ns": 9555990,
+        "initial_memory_upload_ns": 174444834,
+        "instructions": 230000,
+        "preflight_ns": 11733373,
+        "remaining_trace_generation_ns": 9555990,
+        "segment": 139,
+        "stark_prove_ns": 207086698
+      },
+      {
+        "full_trace_generation_ns": 17578756,
+        "initial_memory_upload_ns": 174189716,
+        "instructions": 1489000,
+        "preflight_ns": 54432927,
+        "remaining_trace_generation_ns": 17578756,
+        "segment": 140,
+        "stark_prove_ns": 289777627
+      },
+      {
+        "full_trace_generation_ns": 16547732,
+        "initial_memory_upload_ns": 174446358,
+        "instructions": 1514000,
+        "preflight_ns": 55710794,
+        "remaining_trace_generation_ns": 16547732,
+        "segment": 141,
+        "stark_prove_ns": 289056395
+      },
+      {
+        "full_trace_generation_ns": 15948789,
+        "initial_memory_upload_ns": 173923838,
+        "instructions": 1515000,
+        "preflight_ns": 54698405,
+        "remaining_trace_generation_ns": 15948789,
+        "segment": 142,
+        "stark_prove_ns": 292584191
+      },
+      {
+        "full_trace_generation_ns": 16206122,
+        "initial_memory_upload_ns": 174105708,
+        "instructions": 1514000,
+        "preflight_ns": 55017444,
+        "remaining_trace_generation_ns": 16206122,
+        "segment": 143,
+        "stark_prove_ns": 285552764
+      },
+      {
+        "full_trace_generation_ns": 15796853,
+        "initial_memory_upload_ns": 174858241,
+        "instructions": 1515000,
+        "preflight_ns": 54383665,
+        "remaining_trace_generation_ns": 15796853,
+        "segment": 144,
+        "stark_prove_ns": 289026320
+      },
+      {
+        "full_trace_generation_ns": 15800241,
+        "initial_memory_upload_ns": 174062617,
+        "instructions": 1515000,
+        "preflight_ns": 54842916,
+        "remaining_trace_generation_ns": 15800241,
+        "segment": 145,
+        "stark_prove_ns": 290651866
+      },
+      {
+        "full_trace_generation_ns": 15642755,
+        "initial_memory_upload_ns": 174557416,
+        "instructions": 1514000,
+        "preflight_ns": 54666106,
+        "remaining_trace_generation_ns": 15642755,
+        "segment": 146,
+        "stark_prove_ns": 292961598
+      },
+      {
+        "full_trace_generation_ns": 16445589,
+        "initial_memory_upload_ns": 174529314,
+        "instructions": 1515000,
+        "preflight_ns": 55593013,
+        "remaining_trace_generation_ns": 16445589,
+        "segment": 147,
+        "stark_prove_ns": 291294472
+      },
+      {
+        "full_trace_generation_ns": 15695683,
+        "initial_memory_upload_ns": 175088773,
+        "instructions": 1514000,
+        "preflight_ns": 54605171,
+        "remaining_trace_generation_ns": 15695683,
+        "segment": 148,
+        "stark_prove_ns": 294590474
+      },
+      {
+        "full_trace_generation_ns": 16186082,
+        "initial_memory_upload_ns": 174610195,
+        "instructions": 1516000,
+        "preflight_ns": 55373893,
+        "remaining_trace_generation_ns": 16186082,
+        "segment": 149,
+        "stark_prove_ns": 291965892
+      },
+      {
+        "full_trace_generation_ns": 15814606,
+        "initial_memory_upload_ns": 173945359,
+        "instructions": 1514000,
+        "preflight_ns": 54890415,
+        "remaining_trace_generation_ns": 15814606,
+        "segment": 150,
+        "stark_prove_ns": 291774824
+      },
+      {
+        "full_trace_generation_ns": 16311227,
+        "initial_memory_upload_ns": 174459834,
+        "instructions": 1516000,
+        "preflight_ns": 56508350,
+        "remaining_trace_generation_ns": 16311227,
+        "segment": 151,
+        "stark_prove_ns": 290467662
+      },
+      {
+        "full_trace_generation_ns": 16122744,
+        "initial_memory_upload_ns": 174950804,
+        "instructions": 1513000,
+        "preflight_ns": 54908500,
+        "remaining_trace_generation_ns": 16122744,
+        "segment": 152,
+        "stark_prove_ns": 287530274
+      },
+      {
+        "full_trace_generation_ns": 16034208,
+        "initial_memory_upload_ns": 174060625,
+        "instructions": 1516000,
+        "preflight_ns": 54935932,
+        "remaining_trace_generation_ns": 16034208,
+        "segment": 153,
+        "stark_prove_ns": 292675563
+      },
+      {
+        "full_trace_generation_ns": 15959949,
+        "initial_memory_upload_ns": 174285567,
+        "instructions": 1513000,
+        "preflight_ns": 55484580,
+        "remaining_trace_generation_ns": 15959949,
+        "segment": 154,
+        "stark_prove_ns": 287366687
+      },
+      {
+        "full_trace_generation_ns": 16330734,
+        "initial_memory_upload_ns": 174784663,
+        "instructions": 1516000,
+        "preflight_ns": 55429828,
+        "remaining_trace_generation_ns": 16330734,
+        "segment": 155,
+        "stark_prove_ns": 290994240
+      },
+      {
+        "full_trace_generation_ns": 16174182,
+        "initial_memory_upload_ns": 174778891,
+        "instructions": 1513000,
+        "preflight_ns": 54909021,
+        "remaining_trace_generation_ns": 16174182,
+        "segment": 156,
+        "stark_prove_ns": 286626839
+      },
+      {
+        "full_trace_generation_ns": 15832110,
+        "initial_memory_upload_ns": 174374052,
+        "instructions": 1516000,
+        "preflight_ns": 54839380,
+        "remaining_trace_generation_ns": 15832110,
+        "segment": 157,
+        "stark_prove_ns": 291576071
+      },
+      {
+        "full_trace_generation_ns": 15995325,
+        "initial_memory_upload_ns": 176299614,
+        "instructions": 1513000,
+        "preflight_ns": 54873003,
+        "remaining_trace_generation_ns": 15995325,
+        "segment": 158,
+        "stark_prove_ns": 288004494
+      },
+      {
+        "full_trace_generation_ns": 15716873,
+        "initial_memory_upload_ns": 174638349,
+        "instructions": 1516000,
+        "preflight_ns": 54517236,
+        "remaining_trace_generation_ns": 15716873,
+        "segment": 159,
+        "stark_prove_ns": 290911916
+      },
+      {
+        "full_trace_generation_ns": 16176487,
+        "initial_memory_upload_ns": 174607260,
+        "instructions": 1513000,
+        "preflight_ns": 55342504,
+        "remaining_trace_generation_ns": 16176487,
+        "segment": 160,
+        "stark_prove_ns": 286522023
+      },
+      {
+        "full_trace_generation_ns": 16118748,
+        "initial_memory_upload_ns": 174481524,
+        "instructions": 1517000,
+        "preflight_ns": 55097464,
+        "remaining_trace_generation_ns": 16118748,
+        "segment": 161,
+        "stark_prove_ns": 291162365
+      },
+      {
+        "full_trace_generation_ns": 15962835,
+        "initial_memory_upload_ns": 173817429,
+        "instructions": 1513000,
+        "preflight_ns": 56820325,
+        "remaining_trace_generation_ns": 15962835,
+        "segment": 162,
+        "stark_prove_ns": 289185157
+      },
+      {
+        "full_trace_generation_ns": 16157881,
+        "initial_memory_upload_ns": 174316896,
+        "instructions": 1516000,
+        "preflight_ns": 54928938,
+        "remaining_trace_generation_ns": 16157881,
+        "segment": 163,
+        "stark_prove_ns": 291282501
+      },
+      {
+        "full_trace_generation_ns": 15566321,
+        "initial_memory_upload_ns": 174961334,
+        "instructions": 1513000,
+        "preflight_ns": 55110358,
+        "remaining_trace_generation_ns": 15566321,
+        "segment": 164,
+        "stark_prove_ns": 287283592
+      },
+      {
+        "full_trace_generation_ns": 17256452,
+        "initial_memory_upload_ns": 174519887,
+        "instructions": 1543000,
+        "preflight_ns": 56013261,
+        "remaining_trace_generation_ns": 17256452,
+        "segment": 165,
+        "stark_prove_ns": 330940932
+      },
+      {
+        "full_trace_generation_ns": 18929940,
+        "initial_memory_upload_ns": 174250802,
+        "instructions": 1363000,
+        "preflight_ns": 51683371,
+        "remaining_trace_generation_ns": 18929940,
+        "segment": 166,
+        "stark_prove_ns": 331809621
+      },
+      {
+        "full_trace_generation_ns": 16388553,
+        "initial_memory_upload_ns": 174523323,
+        "instructions": 1546000,
+        "preflight_ns": 56746356,
+        "remaining_trace_generation_ns": 16388553,
+        "segment": 167,
+        "stark_prove_ns": 290148314
+      },
+      {
+        "full_trace_generation_ns": 16479044,
+        "initial_memory_upload_ns": 174267673,
+        "instructions": 1546000,
+        "preflight_ns": 56202746,
+        "remaining_trace_generation_ns": 16479044,
+        "segment": 168,
+        "stark_prove_ns": 292806088
+      },
+      {
+        "full_trace_generation_ns": 17780685,
+        "initial_memory_upload_ns": 174571122,
+        "instructions": 1416000,
+        "preflight_ns": 53346802,
+        "remaining_trace_generation_ns": 17780685,
+        "segment": 169,
+        "stark_prove_ns": 311153715
+      },
+      {
+        "full_trace_generation_ns": 16248360,
+        "initial_memory_upload_ns": 174864253,
+        "instructions": 1426000,
+        "preflight_ns": 53216897,
+        "remaining_trace_generation_ns": 16248360,
+        "segment": 170,
+        "stark_prove_ns": 352449266
+      },
+      {
+        "full_trace_generation_ns": 17673692,
+        "initial_memory_upload_ns": 175114612,
+        "instructions": 1517000,
+        "preflight_ns": 55953660,
+        "remaining_trace_generation_ns": 17673692,
+        "segment": 171,
+        "stark_prove_ns": 347576378
+      },
+      {
+        "full_trace_generation_ns": 16671133,
+        "initial_memory_upload_ns": 175036637,
+        "instructions": 1555000,
+        "preflight_ns": 59525147,
+        "remaining_trace_generation_ns": 16671133,
+        "segment": 172,
+        "stark_prove_ns": 332108772
+      },
+      {
+        "full_trace_generation_ns": 16258230,
+        "initial_memory_upload_ns": 174437321,
+        "instructions": 1596000,
+        "preflight_ns": 58450151,
+        "remaining_trace_generation_ns": 16258230,
+        "segment": 173,
+        "stark_prove_ns": 289050505
+      },
+      {
+        "full_trace_generation_ns": 16357025,
+        "initial_memory_upload_ns": 174737404,
+        "instructions": 1557000,
+        "preflight_ns": 56504273,
+        "remaining_trace_generation_ns": 16357025,
+        "segment": 174,
+        "stark_prove_ns": 288656526
+      },
+      {
+        "full_trace_generation_ns": 15908394,
+        "initial_memory_upload_ns": 174578356,
+        "instructions": 1576000,
+        "preflight_ns": 55613782,
+        "remaining_trace_generation_ns": 15908394,
+        "segment": 175,
+        "stark_prove_ns": 295391335
+      },
+      {
+        "full_trace_generation_ns": 16821705,
+        "initial_memory_upload_ns": 174529335,
+        "instructions": 1576000,
+        "preflight_ns": 56987950,
+        "remaining_trace_generation_ns": 16821705,
+        "segment": 176,
+        "stark_prove_ns": 289995708
+      },
+      {
+        "full_trace_generation_ns": 15989956,
+        "initial_memory_upload_ns": 174709002,
+        "instructions": 1576000,
+        "preflight_ns": 55648778,
+        "remaining_trace_generation_ns": 15989956,
+        "segment": 177,
+        "stark_prove_ns": 290672538
+      },
+      {
+        "full_trace_generation_ns": 16195430,
+        "initial_memory_upload_ns": 176386187,
+        "instructions": 1535000,
+        "preflight_ns": 55689134,
+        "remaining_trace_generation_ns": 16195430,
+        "segment": 178,
+        "stark_prove_ns": 288881190
+      },
+      {
+        "full_trace_generation_ns": 15160099,
+        "initial_memory_upload_ns": 174783190,
+        "instructions": 1464000,
+        "preflight_ns": 53252334,
+        "remaining_trace_generation_ns": 15160099,
+        "segment": 179,
+        "stark_prove_ns": 292159016
+      },
+      {
+        "full_trace_generation_ns": 15422974,
+        "initial_memory_upload_ns": 174414228,
+        "instructions": 1462000,
+        "preflight_ns": 53561874,
+        "remaining_trace_generation_ns": 15422974,
+        "segment": 180,
+        "stark_prove_ns": 292857855
+      },
+      {
+        "full_trace_generation_ns": 14947402,
+        "initial_memory_upload_ns": 174705384,
+        "instructions": 1462000,
+        "preflight_ns": 52505444,
+        "remaining_trace_generation_ns": 14947402,
+        "segment": 181,
+        "stark_prove_ns": 290552381
+      },
+      {
+        "full_trace_generation_ns": 15960401,
+        "initial_memory_upload_ns": 175102590,
+        "instructions": 1464000,
+        "preflight_ns": 53355307,
+        "remaining_trace_generation_ns": 15960401,
+        "segment": 182,
+        "stark_prove_ns": 291092976
+      },
+      {
+        "full_trace_generation_ns": 16193948,
+        "initial_memory_upload_ns": 174508425,
+        "instructions": 1462000,
+        "preflight_ns": 54426956,
+        "remaining_trace_generation_ns": 16193948,
+        "segment": 183,
+        "stark_prove_ns": 291628811
+      },
+      {
+        "full_trace_generation_ns": 15784641,
+        "initial_memory_upload_ns": 174362281,
+        "instructions": 1465000,
+        "preflight_ns": 53953028,
+        "remaining_trace_generation_ns": 15784641,
+        "segment": 184,
+        "stark_prove_ns": 292901576
+      },
+      {
+        "full_trace_generation_ns": 15911267,
+        "initial_memory_upload_ns": 174287412,
+        "instructions": 1461000,
+        "preflight_ns": 55700625,
+        "remaining_trace_generation_ns": 15911267,
+        "segment": 185,
+        "stark_prove_ns": 298349053
+      },
+      {
+        "full_trace_generation_ns": 15356388,
+        "initial_memory_upload_ns": 174509126,
+        "instructions": 1463000,
+        "preflight_ns": 53456316,
+        "remaining_trace_generation_ns": 15356388,
+        "segment": 186,
+        "stark_prove_ns": 291430188
+      },
+      {
+        "full_trace_generation_ns": 15652783,
+        "initial_memory_upload_ns": 174712268,
+        "instructions": 1463000,
+        "preflight_ns": 56357377,
+        "remaining_trace_generation_ns": 15652783,
+        "segment": 187,
+        "stark_prove_ns": 291790734
+      },
+      {
+        "full_trace_generation_ns": 15740599,
+        "initial_memory_upload_ns": 174685857,
+        "instructions": 1461000,
+        "preflight_ns": 54192897,
+        "remaining_trace_generation_ns": 15740599,
+        "segment": 188,
+        "stark_prove_ns": 292521265
+      },
+      {
+        "full_trace_generation_ns": 15584596,
+        "initial_memory_upload_ns": 174374253,
+        "instructions": 1465000,
+        "preflight_ns": 53583606,
+        "remaining_trace_generation_ns": 15584596,
+        "segment": 189,
+        "stark_prove_ns": 291367330
+      },
+      {
+        "full_trace_generation_ns": 15145031,
+        "initial_memory_upload_ns": 174896774,
+        "instructions": 1461000,
+        "preflight_ns": 53021271,
+        "remaining_trace_generation_ns": 15145031,
+        "segment": 190,
+        "stark_prove_ns": 289989658
+      },
+      {
+        "full_trace_generation_ns": 15379482,
+        "initial_memory_upload_ns": 175407540,
+        "instructions": 1462000,
+        "preflight_ns": 53393519,
+        "remaining_trace_generation_ns": 15379482,
+        "segment": 191,
+        "stark_prove_ns": 291716545
+      },
+      {
+        "full_trace_generation_ns": 14848534,
+        "initial_memory_upload_ns": 174831613,
+        "instructions": 1432000,
+        "preflight_ns": 51954340,
+        "remaining_trace_generation_ns": 14848534,
+        "segment": 192,
+        "stark_prove_ns": 290873976
+      },
+      {
+        "full_trace_generation_ns": 20516113,
+        "initial_memory_upload_ns": 174947910,
+        "instructions": 1379000,
+        "preflight_ns": 55419698,
+        "remaining_trace_generation_ns": 20516113,
+        "segment": 193,
+        "stark_prove_ns": 291906763
+      },
+      {
+        "full_trace_generation_ns": 18919198,
+        "initial_memory_upload_ns": 175163313,
+        "instructions": 1523000,
+        "preflight_ns": 54799957,
+        "remaining_trace_generation_ns": 18919198,
+        "segment": 194,
+        "stark_prove_ns": 302499226
+      },
+      {
+        "full_trace_generation_ns": 18844019,
+        "initial_memory_upload_ns": 173900626,
+        "instructions": 1544000,
+        "preflight_ns": 69016487,
+        "remaining_trace_generation_ns": 18844019,
+        "segment": 195,
+        "stark_prove_ns": 305261356
+      },
+      {
+        "full_trace_generation_ns": 16908087,
+        "initial_memory_upload_ns": 174608805,
+        "instructions": 1523000,
+        "preflight_ns": 53584226,
+        "remaining_trace_generation_ns": 16908087,
+        "segment": 196,
+        "stark_prove_ns": 302140023
+      },
+      {
+        "full_trace_generation_ns": 17147156,
+        "initial_memory_upload_ns": 175184042,
+        "instructions": 1523000,
+        "preflight_ns": 55841740,
+        "remaining_trace_generation_ns": 17147156,
+        "segment": 197,
+        "stark_prove_ns": 304199494
+      },
+      {
+        "full_trace_generation_ns": 24142253,
+        "initial_memory_upload_ns": 174513396,
+        "instructions": 1236000,
+        "preflight_ns": 47181950,
+        "remaining_trace_generation_ns": 24142253,
+        "segment": 198,
+        "stark_prove_ns": 316617934
+      },
+      {
+        "full_trace_generation_ns": 23992522,
+        "initial_memory_upload_ns": 174711176,
+        "instructions": 1405000,
+        "preflight_ns": 52741045,
+        "remaining_trace_generation_ns": 23992522,
+        "segment": 199,
+        "stark_prove_ns": 317428573
+      },
+      {
+        "full_trace_generation_ns": 23775657,
+        "initial_memory_upload_ns": 174402597,
+        "instructions": 1415000,
+        "preflight_ns": 52409804,
+        "remaining_trace_generation_ns": 23775657,
+        "segment": 200,
+        "stark_prove_ns": 319710503
+      },
+      {
+        "full_trace_generation_ns": 23443735,
+        "initial_memory_upload_ns": 175539227,
+        "instructions": 1406000,
+        "preflight_ns": 51042359,
+        "remaining_trace_generation_ns": 23443735,
+        "segment": 201,
+        "stark_prove_ns": 317963096
+      },
+      {
+        "full_trace_generation_ns": 23249519,
+        "initial_memory_upload_ns": 174055777,
+        "instructions": 1382000,
+        "preflight_ns": 51273954,
+        "remaining_trace_generation_ns": 23249519,
+        "segment": 202,
+        "stark_prove_ns": 316268118
+      },
+      {
+        "full_trace_generation_ns": 22380771,
+        "initial_memory_upload_ns": 174484782,
+        "instructions": 1371000,
+        "preflight_ns": 50399654,
+        "remaining_trace_generation_ns": 22380771,
+        "segment": 203,
+        "stark_prove_ns": 315006391
+      },
+      {
+        "full_trace_generation_ns": 18959676,
+        "initial_memory_upload_ns": 175031617,
+        "instructions": 1507000,
+        "preflight_ns": 57196139,
+        "remaining_trace_generation_ns": 18959676,
+        "segment": 204,
+        "stark_prove_ns": 302623599
+      },
+      {
+        "full_trace_generation_ns": 18291743,
+        "initial_memory_upload_ns": 174903707,
+        "instructions": 1672000,
+        "preflight_ns": 62388436,
+        "remaining_trace_generation_ns": 18291743,
+        "segment": 205,
+        "stark_prove_ns": 295053233
+      },
+      {
+        "full_trace_generation_ns": 17967695,
+        "initial_memory_upload_ns": 175077684,
+        "instructions": 1672000,
+        "preflight_ns": 61831181,
+        "remaining_trace_generation_ns": 17967695,
+        "segment": 206,
+        "stark_prove_ns": 289239551
+      },
+      {
+        "full_trace_generation_ns": 18094762,
+        "initial_memory_upload_ns": 173726609,
+        "instructions": 1672000,
+        "preflight_ns": 62551914,
+        "remaining_trace_generation_ns": 18094762,
+        "segment": 207,
+        "stark_prove_ns": 289461147
+      },
+      {
+        "full_trace_generation_ns": 17359585,
+        "initial_memory_upload_ns": 175014094,
+        "instructions": 1672000,
+        "preflight_ns": 61383562,
+        "remaining_trace_generation_ns": 17359585,
+        "segment": 208,
+        "stark_prove_ns": 294309568
+      },
+      {
+        "full_trace_generation_ns": 17756139,
+        "initial_memory_upload_ns": 174475295,
+        "instructions": 1672000,
+        "preflight_ns": 61439086,
+        "remaining_trace_generation_ns": 17756139,
+        "segment": 209,
+        "stark_prove_ns": 288403774
+      },
+      {
+        "full_trace_generation_ns": 17603702,
+        "initial_memory_upload_ns": 175280965,
+        "instructions": 1672000,
+        "preflight_ns": 61241416,
+        "remaining_trace_generation_ns": 17603702,
+        "segment": 210,
+        "stark_prove_ns": 291433776
+      },
+      {
+        "full_trace_generation_ns": 17877375,
+        "initial_memory_upload_ns": 175690692,
+        "instructions": 1672000,
+        "preflight_ns": 61549234,
+        "remaining_trace_generation_ns": 17877375,
+        "segment": 211,
+        "stark_prove_ns": 288857255
+      },
+      {
+        "full_trace_generation_ns": 17527729,
+        "initial_memory_upload_ns": 175417951,
+        "instructions": 1667000,
+        "preflight_ns": 61262196,
+        "remaining_trace_generation_ns": 17527729,
+        "segment": 212,
+        "stark_prove_ns": 295224676
+      },
+      {
+        "full_trace_generation_ns": 17939311,
+        "initial_memory_upload_ns": 176303191,
+        "instructions": 1665000,
+        "preflight_ns": 61617763,
+        "remaining_trace_generation_ns": 17939311,
+        "segment": 213,
+        "stark_prove_ns": 292051846
+      },
+      {
+        "full_trace_generation_ns": 19070412,
+        "initial_memory_upload_ns": 175187108,
+        "instructions": 1582000,
+        "preflight_ns": 59637589,
+        "remaining_trace_generation_ns": 19070412,
+        "segment": 214,
+        "stark_prove_ns": 304475924
+      },
+      {
+        "full_trace_generation_ns": 17758062,
+        "initial_memory_upload_ns": 175176299,
+        "instructions": 1671000,
+        "preflight_ns": 61327737,
+        "remaining_trace_generation_ns": 17758062,
+        "segment": 215,
+        "stark_prove_ns": 290752287
+      },
+      {
+        "full_trace_generation_ns": 18652430,
+        "initial_memory_upload_ns": 175107940,
+        "instructions": 1659000,
+        "preflight_ns": 61363163,
+        "remaining_trace_generation_ns": 18652430,
+        "segment": 216,
+        "stark_prove_ns": 293420201
+      },
+      {
+        "full_trace_generation_ns": 18731728,
+        "initial_memory_upload_ns": 175230491,
+        "instructions": 1309000,
+        "preflight_ns": 51498565,
+        "remaining_trace_generation_ns": 18731728,
+        "segment": 217,
+        "stark_prove_ns": 304275268
+      },
+      {
+        "full_trace_generation_ns": 20362346,
+        "initial_memory_upload_ns": 174892164,
+        "instructions": 1376000,
+        "preflight_ns": 52912237,
+        "remaining_trace_generation_ns": 20362346,
+        "segment": 218,
+        "stark_prove_ns": 318060250
+      },
+      {
+        "full_trace_generation_ns": 18021094,
+        "initial_memory_upload_ns": 175170026,
+        "instructions": 1672000,
+        "preflight_ns": 61526882,
+        "remaining_trace_generation_ns": 18021094,
+        "segment": 219,
+        "stark_prove_ns": 290797845
+      },
+      {
+        "full_trace_generation_ns": 18118147,
+        "initial_memory_upload_ns": 175022340,
+        "instructions": 1660000,
+        "preflight_ns": 61243980,
+        "remaining_trace_generation_ns": 18118147,
+        "segment": 220,
+        "stark_prove_ns": 294696805
+      },
+      {
+        "full_trace_generation_ns": 20969795,
+        "initial_memory_upload_ns": 175343603,
+        "instructions": 1344000,
+        "preflight_ns": 52947282,
+        "remaining_trace_generation_ns": 20969795,
+        "segment": 221,
+        "stark_prove_ns": 317676740
+      },
+      {
+        "full_trace_generation_ns": 21426391,
+        "initial_memory_upload_ns": 175420807,
+        "instructions": 1347000,
+        "preflight_ns": 51212219,
+        "remaining_trace_generation_ns": 21426391,
+        "segment": 222,
+        "stark_prove_ns": 318910854
+      },
+      {
+        "full_trace_generation_ns": 18619777,
+        "initial_memory_upload_ns": 175155289,
+        "instructions": 1647000,
+        "preflight_ns": 61313162,
+        "remaining_trace_generation_ns": 18619777,
+        "segment": 223,
+        "stark_prove_ns": 293094050
+      },
+      {
+        "full_trace_generation_ns": 18017858,
+        "initial_memory_upload_ns": 175487733,
+        "instructions": 1322000,
+        "preflight_ns": 50424010,
+        "remaining_trace_generation_ns": 18017858,
+        "segment": 224,
+        "stark_prove_ns": 304145104
+      },
+      {
+        "full_trace_generation_ns": 19715552,
+        "initial_memory_upload_ns": 175534419,
+        "instructions": 1360000,
+        "preflight_ns": 52788846,
+        "remaining_trace_generation_ns": 19715552,
+        "segment": 225,
+        "stark_prove_ns": 318180736
+      },
+      {
+        "full_trace_generation_ns": 17799229,
+        "initial_memory_upload_ns": 175288639,
+        "instructions": 1593000,
+        "preflight_ns": 59153139,
+        "remaining_trace_generation_ns": 17799229,
+        "segment": 226,
+        "stark_prove_ns": 291411394
+      },
+      {
+        "full_trace_generation_ns": 14221198,
+        "initial_memory_upload_ns": 175105436,
+        "instructions": 1165000,
+        "preflight_ns": 44351233,
+        "remaining_trace_generation_ns": 14221198,
+        "segment": 227,
+        "stark_prove_ns": 248724634
+      },
+      {
+        "full_trace_generation_ns": 15023684,
+        "initial_memory_upload_ns": 175172762,
+        "instructions": 1209000,
+        "preflight_ns": 45622246,
+        "remaining_trace_generation_ns": 15023684,
+        "segment": 228,
+        "stark_prove_ns": 304157156
+      },
+      {
+        "full_trace_generation_ns": 16006628,
+        "initial_memory_upload_ns": 175421178,
+        "instructions": 1225000,
+        "preflight_ns": 46715266,
+        "remaining_trace_generation_ns": 16006628,
+        "segment": 229,
+        "stark_prove_ns": 300247064
+      },
+      {
+        "full_trace_generation_ns": 18008632,
+        "initial_memory_upload_ns": 175225130,
+        "instructions": 1664000,
+        "preflight_ns": 61078860,
+        "remaining_trace_generation_ns": 18008632,
+        "segment": 230,
+        "stark_prove_ns": 293856210
+      },
+      {
+        "full_trace_generation_ns": 14096305,
+        "initial_memory_upload_ns": 175480349,
+        "instructions": 1164000,
+        "preflight_ns": 44194478,
+        "remaining_trace_generation_ns": 14096305,
+        "segment": 231,
+        "stark_prove_ns": 252952022
+      },
+      {
+        "full_trace_generation_ns": 13851726,
+        "initial_memory_upload_ns": 175372286,
+        "instructions": 1166000,
+        "preflight_ns": 43807443,
+        "remaining_trace_generation_ns": 13851726,
+        "segment": 232,
+        "stark_prove_ns": 249403056
+      },
+      {
+        "full_trace_generation_ns": 16775920,
+        "initial_memory_upload_ns": 175023231,
+        "instructions": 1265000,
+        "preflight_ns": 48868553,
+        "remaining_trace_generation_ns": 16775920,
+        "segment": 233,
+        "stark_prove_ns": 304983787
+      },
+      {
+        "full_trace_generation_ns": 17745067,
+        "initial_memory_upload_ns": 175217385,
+        "instructions": 1672000,
+        "preflight_ns": 61051971,
+        "remaining_trace_generation_ns": 17745067,
+        "segment": 234,
+        "stark_prove_ns": 291530168
+      },
+      {
+        "full_trace_generation_ns": 17760908,
+        "initial_memory_upload_ns": 175837248,
+        "instructions": 1665000,
+        "preflight_ns": 60963174,
+        "remaining_trace_generation_ns": 17760908,
+        "segment": 235,
+        "stark_prove_ns": 293034769
+      },
+      {
+        "full_trace_generation_ns": 14326997,
+        "initial_memory_upload_ns": 175308296,
+        "instructions": 1243000,
+        "preflight_ns": 46715045,
+        "remaining_trace_generation_ns": 14326997,
+        "segment": 236,
+        "stark_prove_ns": 292818514
+      },
+      {
+        "full_trace_generation_ns": 13880259,
+        "initial_memory_upload_ns": 175727262,
+        "instructions": 1166000,
+        "preflight_ns": 43948156,
+        "remaining_trace_generation_ns": 13880259,
+        "segment": 237,
+        "stark_prove_ns": 248654052
+      },
+      {
+        "full_trace_generation_ns": 16632601,
+        "initial_memory_upload_ns": 175495076,
+        "instructions": 1261000,
+        "preflight_ns": 47370514,
+        "remaining_trace_generation_ns": 16632601,
+        "segment": 238,
+        "stark_prove_ns": 300087695
+      },
+      {
+        "full_trace_generation_ns": 17484218,
+        "initial_memory_upload_ns": 175159197,
+        "instructions": 1671000,
+        "preflight_ns": 61292332,
+        "remaining_trace_generation_ns": 17484218,
+        "segment": 239,
+        "stark_prove_ns": 288476572
+      },
+      {
+        "full_trace_generation_ns": 18021505,
+        "initial_memory_upload_ns": 174919026,
+        "instructions": 1655000,
+        "preflight_ns": 60173955,
+        "remaining_trace_generation_ns": 18021505,
+        "segment": 240,
+        "stark_prove_ns": 292355396
+      },
+      {
+        "full_trace_generation_ns": 17820279,
+        "initial_memory_upload_ns": 175394128,
+        "instructions": 1312000,
+        "preflight_ns": 51768151,
+        "remaining_trace_generation_ns": 17820279,
+        "segment": 241,
+        "stark_prove_ns": 301273309
+      },
+      {
+        "full_trace_generation_ns": 22832508,
+        "initial_memory_upload_ns": 176877439,
+        "instructions": 1395000,
+        "preflight_ns": 53830769,
+        "remaining_trace_generation_ns": 22832508,
+        "segment": 242,
+        "stark_prove_ns": 317723277
+      },
+      {
+        "full_trace_generation_ns": 20005285,
+        "initial_memory_upload_ns": 176652919,
+        "instructions": 1342000,
+        "preflight_ns": 53605427,
+        "remaining_trace_generation_ns": 20005285,
+        "segment": 243,
+        "stark_prove_ns": 316010415
+      },
+      {
+        "full_trace_generation_ns": 18642852,
+        "initial_memory_upload_ns": 175448188,
+        "instructions": 1654000,
+        "preflight_ns": 63549545,
+        "remaining_trace_generation_ns": 18642852,
+        "segment": 244,
+        "stark_prove_ns": 293925360
+      },
+      {
+        "full_trace_generation_ns": 20597226,
+        "initial_memory_upload_ns": 175793305,
+        "instructions": 1496000,
+        "preflight_ns": 59741894,
+        "remaining_trace_generation_ns": 20597226,
+        "segment": 245,
+        "stark_prove_ns": 317748866
+      },
+      {
+        "full_trace_generation_ns": 22222474,
+        "initial_memory_upload_ns": 175970548,
+        "instructions": 1488000,
+        "preflight_ns": 59368345,
+        "remaining_trace_generation_ns": 22222474,
+        "segment": 246,
+        "stark_prove_ns": 315821912
+      },
+      {
+        "full_trace_generation_ns": 19426941,
+        "initial_memory_upload_ns": 175247433,
+        "instructions": 1373000,
+        "preflight_ns": 54321068,
+        "remaining_trace_generation_ns": 19426941,
+        "segment": 247,
+        "stark_prove_ns": 316314636
+      },
+      {
+        "full_trace_generation_ns": 22217264,
+        "initial_memory_upload_ns": 175559798,
+        "instructions": 1273000,
+        "preflight_ns": 49250570,
+        "remaining_trace_generation_ns": 22217264,
+        "segment": 248,
+        "stark_prove_ns": 316612345
+      },
+      {
+        "full_trace_generation_ns": 22475839,
+        "initial_memory_upload_ns": 175407022,
+        "instructions": 1372000,
+        "preflight_ns": 51304491,
+        "remaining_trace_generation_ns": 22475839,
+        "segment": 249,
+        "stark_prove_ns": 319742756
+      },
+      {
+        "full_trace_generation_ns": 20623826,
+        "initial_memory_upload_ns": 175528670,
+        "instructions": 1453000,
+        "preflight_ns": 56712604,
+        "remaining_trace_generation_ns": 20623826,
+        "segment": 250,
+        "stark_prove_ns": 317285728
+      },
+      {
+        "full_trace_generation_ns": 17814698,
+        "initial_memory_upload_ns": 175716131,
+        "instructions": 1672000,
+        "preflight_ns": 64076222,
+        "remaining_trace_generation_ns": 17814698,
+        "segment": 251,
+        "stark_prove_ns": 290591999
+      },
+      {
+        "full_trace_generation_ns": 17925967,
+        "initial_memory_upload_ns": 176168831,
+        "instructions": 1672000,
+        "preflight_ns": 64617657,
+        "remaining_trace_generation_ns": 17925967,
+        "segment": 252,
+        "stark_prove_ns": 291402539
+      },
+      {
+        "full_trace_generation_ns": 17703950,
+        "initial_memory_upload_ns": 175639889,
+        "instructions": 1672000,
+        "preflight_ns": 63841583,
+        "remaining_trace_generation_ns": 17703950,
+        "segment": 253,
+        "stark_prove_ns": 290159928
+      },
+      {
+        "full_trace_generation_ns": 17418334,
+        "initial_memory_upload_ns": 175458007,
+        "instructions": 1672000,
+        "preflight_ns": 62699170,
+        "remaining_trace_generation_ns": 17418334,
+        "segment": 254,
+        "stark_prove_ns": 291077159
+      },
+      {
+        "full_trace_generation_ns": 17834155,
+        "initial_memory_upload_ns": 176164063,
+        "instructions": 1672000,
+        "preflight_ns": 63962398,
+        "remaining_trace_generation_ns": 17834155,
+        "segment": 255,
+        "stark_prove_ns": 292639478
+      },
+      {
+        "full_trace_generation_ns": 17510739,
+        "initial_memory_upload_ns": 176210820,
+        "instructions": 1672000,
+        "preflight_ns": 62509013,
+        "remaining_trace_generation_ns": 17510739,
+        "segment": 256,
+        "stark_prove_ns": 292561432
+      },
+      {
+        "full_trace_generation_ns": 17473849,
+        "initial_memory_upload_ns": 175729897,
+        "instructions": 1672000,
+        "preflight_ns": 63150858,
+        "remaining_trace_generation_ns": 17473849,
+        "segment": 257,
+        "stark_prove_ns": 292669866
+      },
+      {
+        "full_trace_generation_ns": 18006799,
+        "initial_memory_upload_ns": 175583863,
+        "instructions": 1672000,
+        "preflight_ns": 63631730,
+        "remaining_trace_generation_ns": 18006799,
+        "segment": 258,
+        "stark_prove_ns": 292246752
+      },
+      {
+        "full_trace_generation_ns": 17633379,
+        "initial_memory_upload_ns": 175741950,
+        "instructions": 1672000,
+        "preflight_ns": 63783044,
+        "remaining_trace_generation_ns": 17633379,
+        "segment": 259,
+        "stark_prove_ns": 291156678
+      },
+      {
+        "full_trace_generation_ns": 17368861,
+        "initial_memory_upload_ns": 174961436,
+        "instructions": 1672000,
+        "preflight_ns": 63870117,
+        "remaining_trace_generation_ns": 17368861,
+        "segment": 260,
+        "stark_prove_ns": 294595587
+      },
+      {
+        "full_trace_generation_ns": 17681068,
+        "initial_memory_upload_ns": 175373048,
+        "instructions": 1672000,
+        "preflight_ns": 63360511,
+        "remaining_trace_generation_ns": 17681068,
+        "segment": 261,
+        "stark_prove_ns": 289318010
+      },
+      {
+        "full_trace_generation_ns": 17909225,
+        "initial_memory_upload_ns": 176201121,
+        "instructions": 1672000,
+        "preflight_ns": 63244483,
+        "remaining_trace_generation_ns": 17909225,
+        "segment": 262,
+        "stark_prove_ns": 295090245
+      },
+      {
+        "full_trace_generation_ns": 17478127,
+        "initial_memory_upload_ns": 175577170,
+        "instructions": 1672000,
+        "preflight_ns": 63432766,
+        "remaining_trace_generation_ns": 17478127,
+        "segment": 263,
+        "stark_prove_ns": 289991032
+      },
+      {
+        "full_trace_generation_ns": 17510679,
+        "initial_memory_upload_ns": 177779662,
+        "instructions": 1671000,
+        "preflight_ns": 63325715,
+        "remaining_trace_generation_ns": 17510679,
+        "segment": 264,
+        "stark_prove_ns": 290406421
+      },
+      {
+        "full_trace_generation_ns": 17702007,
+        "initial_memory_upload_ns": 175420168,
+        "instructions": 1663000,
+        "preflight_ns": 62899645,
+        "remaining_trace_generation_ns": 17702007,
+        "segment": 265,
+        "stark_prove_ns": 291610379
+      },
+      {
+        "full_trace_generation_ns": 17565972,
+        "initial_memory_upload_ns": 175878247,
+        "instructions": 1672000,
+        "preflight_ns": 63755110,
+        "remaining_trace_generation_ns": 17565972,
+        "segment": 266,
+        "stark_prove_ns": 291626139
+      },
+      {
+        "full_trace_generation_ns": 18377634,
+        "initial_memory_upload_ns": 177420388,
+        "instructions": 1668000,
+        "preflight_ns": 64608441,
+        "remaining_trace_generation_ns": 18377634,
+        "segment": 267,
+        "stark_prove_ns": 293781220
+      },
+      {
+        "full_trace_generation_ns": 17546265,
+        "initial_memory_upload_ns": 175921577,
+        "instructions": 1545000,
+        "preflight_ns": 59474093,
+        "remaining_trace_generation_ns": 17546265,
+        "segment": 268,
+        "stark_prove_ns": 293775458
+      },
+      {
+        "full_trace_generation_ns": 17110768,
+        "initial_memory_upload_ns": 175856776,
+        "instructions": 1274000,
+        "preflight_ns": 49793538,
+        "remaining_trace_generation_ns": 17110768,
+        "segment": 269,
+        "stark_prove_ns": 303935763
+      },
+      {
+        "full_trace_generation_ns": 18500474,
+        "initial_memory_upload_ns": 175393567,
+        "instructions": 1301000,
+        "preflight_ns": 52001819,
+        "remaining_trace_generation_ns": 18500474,
+        "segment": 270,
+        "stark_prove_ns": 320146052
+      },
+      {
+        "full_trace_generation_ns": 17821030,
+        "initial_memory_upload_ns": 175834864,
+        "instructions": 1672000,
+        "preflight_ns": 64034445,
+        "remaining_trace_generation_ns": 17821030,
+        "segment": 271,
+        "stark_prove_ns": 293678868
+      },
+      {
+        "full_trace_generation_ns": 17625293,
+        "initial_memory_upload_ns": 175333215,
+        "instructions": 1670000,
+        "preflight_ns": 63192013,
+        "remaining_trace_generation_ns": 17625293,
+        "segment": 272,
+        "stark_prove_ns": 290607429
+      },
+      {
+        "full_trace_generation_ns": 18192376,
+        "initial_memory_upload_ns": 175698209,
+        "instructions": 1311000,
+        "preflight_ns": 51675487,
+        "remaining_trace_generation_ns": 18192376,
+        "segment": 273,
+        "stark_prove_ns": 317354108
+      },
+      {
+        "full_trace_generation_ns": 15662662,
+        "initial_memory_upload_ns": 175916086,
+        "instructions": 1418000,
+        "preflight_ns": 54014735,
+        "remaining_trace_generation_ns": 15662662,
+        "segment": 274,
+        "stark_prove_ns": 292596890
+      },
+      {
+        "full_trace_generation_ns": 21256723,
+        "initial_memory_upload_ns": 175905467,
+        "instructions": 1454000,
+        "preflight_ns": 56032379,
+        "remaining_trace_generation_ns": 21256723,
+        "segment": 275,
+        "stark_prove_ns": 319508747
+      },
+      {
+        "full_trace_generation_ns": 19324680,
+        "initial_memory_upload_ns": 175452939,
+        "instructions": 1370000,
+        "preflight_ns": 53666360,
+        "remaining_trace_generation_ns": 19324680,
+        "segment": 276,
+        "stark_prove_ns": 321868924
+      },
+      {
+        "full_trace_generation_ns": 19375906,
+        "initial_memory_upload_ns": 175856706,
+        "instructions": 1366000,
+        "preflight_ns": 53986672,
+        "remaining_trace_generation_ns": 19375906,
+        "segment": 277,
+        "stark_prove_ns": 320614550
+      },
+      {
+        "full_trace_generation_ns": 19644770,
+        "initial_memory_upload_ns": 175566763,
+        "instructions": 1361000,
+        "preflight_ns": 53549672,
+        "remaining_trace_generation_ns": 19644770,
+        "segment": 278,
+        "stark_prove_ns": 322683892
+      },
+      {
+        "full_trace_generation_ns": 19341861,
+        "initial_memory_upload_ns": 175639409,
+        "instructions": 1646000,
+        "preflight_ns": 64011341,
+        "remaining_trace_generation_ns": 19341861,
+        "segment": 279,
+        "stark_prove_ns": 294979268
+      },
+      {
+        "full_trace_generation_ns": 18401980,
+        "initial_memory_upload_ns": 175338154,
+        "instructions": 1329000,
+        "preflight_ns": 52102087,
+        "remaining_trace_generation_ns": 18401980,
+        "segment": 280,
+        "stark_prove_ns": 315576814
+      },
+      {
+        "full_trace_generation_ns": 19275457,
+        "initial_memory_upload_ns": 175886110,
+        "instructions": 1348000,
+        "preflight_ns": 54116796,
+        "remaining_trace_generation_ns": 19275457,
+        "segment": 281,
+        "stark_prove_ns": 319900452
+      },
+      {
+        "full_trace_generation_ns": 18195171,
+        "initial_memory_upload_ns": 176003472,
+        "instructions": 1668000,
+        "preflight_ns": 63781259,
+        "remaining_trace_generation_ns": 18195171,
+        "segment": 282,
+        "stark_prove_ns": 292247285
+      },
+      {
+        "full_trace_generation_ns": 13914072,
+        "initial_memory_upload_ns": 175751930,
+        "instructions": 1188000,
+        "preflight_ns": 46013970,
+        "remaining_trace_generation_ns": 13914072,
+        "segment": 283,
+        "stark_prove_ns": 293743270
+      },
+      {
+        "full_trace_generation_ns": 17781145,
+        "initial_memory_upload_ns": 175638637,
+        "instructions": 1305000,
+        "preflight_ns": 51385985,
+        "remaining_trace_generation_ns": 17781145,
+        "segment": 284,
+        "stark_prove_ns": 301616264
+      },
+      {
+        "full_trace_generation_ns": 18587015,
+        "initial_memory_upload_ns": 176133736,
+        "instructions": 1672000,
+        "preflight_ns": 64769072,
+        "remaining_trace_generation_ns": 18587015,
+        "segment": 285,
+        "stark_prove_ns": 291989882
+      },
+      {
+        "full_trace_generation_ns": 18164262,
+        "initial_memory_upload_ns": 175788608,
+        "instructions": 1591000,
+        "preflight_ns": 62246782,
+        "remaining_trace_generation_ns": 18164262,
+        "segment": 286,
+        "stark_prove_ns": 294500380
+      },
+      {
+        "full_trace_generation_ns": 14318141,
+        "initial_memory_upload_ns": 175639679,
+        "instructions": 1182000,
+        "preflight_ns": 45968526,
+        "remaining_trace_generation_ns": 14318141,
+        "segment": 287,
+        "stark_prove_ns": 293630298
+      },
+      {
+        "full_trace_generation_ns": 19238508,
+        "initial_memory_upload_ns": 175591358,
+        "instructions": 1296000,
+        "preflight_ns": 50673699,
+        "remaining_trace_generation_ns": 19238508,
+        "segment": 288,
+        "stark_prove_ns": 305648996
+      },
+      {
+        "full_trace_generation_ns": 18134928,
+        "initial_memory_upload_ns": 175750548,
+        "instructions": 1672000,
+        "preflight_ns": 62454842,
+        "remaining_trace_generation_ns": 18134928,
+        "segment": 289,
+        "stark_prove_ns": 289005906
+      },
+      {
+        "full_trace_generation_ns": 18057934,
+        "initial_memory_upload_ns": 175297047,
+        "instructions": 1666000,
+        "preflight_ns": 61190400,
+        "remaining_trace_generation_ns": 18057934,
+        "segment": 290,
+        "stark_prove_ns": 290139391
+      },
+      {
+        "full_trace_generation_ns": 14736635,
+        "initial_memory_upload_ns": 175415319,
+        "instructions": 1264000,
+        "preflight_ns": 47215343,
+        "remaining_trace_generation_ns": 14736635,
+        "segment": 291,
+        "stark_prove_ns": 291840121
+      },
+      {
+        "full_trace_generation_ns": 17076033,
+        "initial_memory_upload_ns": 175031518,
+        "instructions": 1292000,
+        "preflight_ns": 48196152,
+        "remaining_trace_generation_ns": 17076033,
+        "segment": 292,
+        "stark_prove_ns": 308359420
+      },
+      {
+        "full_trace_generation_ns": 17566453,
+        "initial_memory_upload_ns": 177563165,
+        "instructions": 1666000,
+        "preflight_ns": 60246281,
+        "remaining_trace_generation_ns": 17566453,
+        "segment": 293,
+        "stark_prove_ns": 294389873
+      },
+      {
+        "full_trace_generation_ns": 18327860,
+        "initial_memory_upload_ns": 174956759,
+        "instructions": 1339000,
+        "preflight_ns": 50095394,
+        "remaining_trace_generation_ns": 18327860,
+        "segment": 294,
+        "stark_prove_ns": 316308336
+      },
+      {
+        "full_trace_generation_ns": 19811994,
+        "initial_memory_upload_ns": 176049036,
+        "instructions": 1364000,
+        "preflight_ns": 52767355,
+        "remaining_trace_generation_ns": 19811994,
+        "segment": 295,
+        "stark_prove_ns": 319693635
+      },
+      {
+        "full_trace_generation_ns": 18083473,
+        "initial_memory_upload_ns": 175578534,
+        "instructions": 1656000,
+        "preflight_ns": 60192649,
+        "remaining_trace_generation_ns": 18083473,
+        "segment": 296,
+        "stark_prove_ns": 294380154
+      },
+      {
+        "full_trace_generation_ns": 18153423,
+        "initial_memory_upload_ns": 175691837,
+        "instructions": 1325000,
+        "preflight_ns": 50831495,
+        "remaining_trace_generation_ns": 18153423,
+        "segment": 297,
+        "stark_prove_ns": 314795008
+      },
+      {
+        "full_trace_generation_ns": 17698621,
+        "initial_memory_upload_ns": 175839213,
+        "instructions": 1667000,
+        "preflight_ns": 61910362,
+        "remaining_trace_generation_ns": 17698621,
+        "segment": 298,
+        "stark_prove_ns": 292720692
+      },
+      {
+        "full_trace_generation_ns": 15969126,
+        "initial_memory_upload_ns": 175201867,
+        "instructions": 1241000,
+        "preflight_ns": 47037280,
+        "remaining_trace_generation_ns": 15969126,
+        "segment": 299,
+        "stark_prove_ns": 299969046
+      },
+      {
+        "full_trace_generation_ns": 20952513,
+        "initial_memory_upload_ns": 175460222,
+        "instructions": 1492000,
+        "preflight_ns": 56309227,
+        "remaining_trace_generation_ns": 20952513,
+        "segment": 300,
+        "stark_prove_ns": 321006136
+      },
+      {
+        "full_trace_generation_ns": 20591656,
+        "initial_memory_upload_ns": 176243622,
+        "instructions": 1434000,
+        "preflight_ns": 54957362,
+        "remaining_trace_generation_ns": 20591656,
+        "segment": 301,
+        "stark_prove_ns": 316761916
+      },
+      {
+        "full_trace_generation_ns": 18305789,
+        "initial_memory_upload_ns": 176692244,
+        "instructions": 1342000,
+        "preflight_ns": 51478828,
+        "remaining_trace_generation_ns": 18305789,
+        "segment": 302,
+        "stark_prove_ns": 303461745
+      },
+      {
+        "full_trace_generation_ns": 15461244,
+        "initial_memory_upload_ns": 175550311,
+        "instructions": 1206000,
+        "preflight_ns": 45814246,
+        "remaining_trace_generation_ns": 15461244,
+        "segment": 303,
+        "stark_prove_ns": 300938685
+      },
+      {
+        "full_trace_generation_ns": 18174393,
+        "initial_memory_upload_ns": 176192316,
+        "instructions": 1672000,
+        "preflight_ns": 61667395,
+        "remaining_trace_generation_ns": 18174393,
+        "segment": 304,
+        "stark_prove_ns": 289182607
+      },
+      {
+        "full_trace_generation_ns": 18166628,
+        "initial_memory_upload_ns": 175693931,
+        "instructions": 1659000,
+        "preflight_ns": 61688726,
+        "remaining_trace_generation_ns": 18166628,
+        "segment": 305,
+        "stark_prove_ns": 294864492
+      },
+      {
+        "full_trace_generation_ns": 17850185,
+        "initial_memory_upload_ns": 175676508,
+        "instructions": 1672000,
+        "preflight_ns": 61108658,
+        "remaining_trace_generation_ns": 17850185,
+        "segment": 306,
+        "stark_prove_ns": 288125285
+      },
+      {
+        "full_trace_generation_ns": 18446783,
+        "initial_memory_upload_ns": 175469791,
+        "instructions": 1664000,
+        "preflight_ns": 60911317,
+        "remaining_trace_generation_ns": 18446783,
+        "segment": 307,
+        "stark_prove_ns": 294294314
+      },
+      {
+        "full_trace_generation_ns": 18268380,
+        "initial_memory_upload_ns": 175078516,
+        "instructions": 1656000,
+        "preflight_ns": 60686796,
+        "remaining_trace_generation_ns": 18268380,
+        "segment": 308,
+        "stark_prove_ns": 290993944
+      },
+      {
+        "full_trace_generation_ns": 16373986,
+        "initial_memory_upload_ns": 175575298,
+        "instructions": 1233000,
+        "preflight_ns": 48080556,
+        "remaining_trace_generation_ns": 16373986,
+        "segment": 309,
+        "stark_prove_ns": 302258620
+      },
+      {
+        "full_trace_generation_ns": 15864812,
+        "initial_memory_upload_ns": 175754645,
+        "instructions": 1242000,
+        "preflight_ns": 47147055,
+        "remaining_trace_generation_ns": 15864812,
+        "segment": 310,
+        "stark_prove_ns": 304392661
+      },
+      {
+        "full_trace_generation_ns": 19044755,
+        "initial_memory_upload_ns": 177180429,
+        "instructions": 1285000,
+        "preflight_ns": 51009339,
+        "remaining_trace_generation_ns": 19044755,
+        "segment": 311,
+        "stark_prove_ns": 305493236
+      },
+      {
+        "full_trace_generation_ns": 17454453,
+        "initial_memory_upload_ns": 175609984,
+        "instructions": 1670000,
+        "preflight_ns": 62129421,
+        "remaining_trace_generation_ns": 17454453,
+        "segment": 312,
+        "stark_prove_ns": 291088231
+      },
+      {
+        "full_trace_generation_ns": 18051222,
+        "initial_memory_upload_ns": 175547888,
+        "instructions": 1656000,
+        "preflight_ns": 62527678,
+        "remaining_trace_generation_ns": 18051222,
+        "segment": 313,
+        "stark_prove_ns": 293588150
+      },
+      {
+        "full_trace_generation_ns": 19848021,
+        "initial_memory_upload_ns": 175629571,
+        "instructions": 1443000,
+        "preflight_ns": 54727521,
+        "remaining_trace_generation_ns": 19848021,
+        "segment": 314,
+        "stark_prove_ns": 318260668
+      },
+      {
+        "full_trace_generation_ns": 18641800,
+        "initial_memory_upload_ns": 175569057,
+        "instructions": 1311000,
+        "preflight_ns": 54560668,
+        "remaining_trace_generation_ns": 18641800,
+        "segment": 315,
+        "stark_prove_ns": 317029649
+      },
+      {
+        "full_trace_generation_ns": 15643156,
+        "initial_memory_upload_ns": 175301696,
+        "instructions": 1409000,
+        "preflight_ns": 57038344,
+        "remaining_trace_generation_ns": 15643156,
+        "segment": 316,
+        "stark_prove_ns": 289829731
+      },
+      {
+        "full_trace_generation_ns": 20035453,
+        "initial_memory_upload_ns": 175619762,
+        "instructions": 1419000,
+        "preflight_ns": 54544699,
+        "remaining_trace_generation_ns": 20035453,
+        "segment": 317,
+        "stark_prove_ns": 317585752
+      },
+      {
+        "full_trace_generation_ns": 18119280,
+        "initial_memory_upload_ns": 175169207,
+        "instructions": 1654000,
+        "preflight_ns": 62999073,
+        "remaining_trace_generation_ns": 18119280,
+        "segment": 318,
+        "stark_prove_ns": 293137073
+      },
+      {
+        "full_trace_generation_ns": 17599455,
+        "initial_memory_upload_ns": 175986250,
+        "instructions": 1312000,
+        "preflight_ns": 49991480,
+        "remaining_trace_generation_ns": 17599455,
+        "segment": 319,
+        "stark_prove_ns": 304398232
+      },
+      {
+        "full_trace_generation_ns": 15909967,
+        "initial_memory_upload_ns": 175226494,
+        "instructions": 1258000,
+        "preflight_ns": 48664350,
+        "remaining_trace_generation_ns": 15909967,
+        "segment": 320,
+        "stark_prove_ns": 301972683
+      },
+      {
+        "full_trace_generation_ns": 16379797,
+        "initial_memory_upload_ns": 175304411,
+        "instructions": 1263000,
+        "preflight_ns": 48823569,
+        "remaining_trace_generation_ns": 16379797,
+        "segment": 321,
+        "stark_prove_ns": 307304973
+      },
+      {
+        "full_trace_generation_ns": 17316614,
+        "initial_memory_upload_ns": 177390132,
+        "instructions": 1563000,
+        "preflight_ns": 58916377,
+        "remaining_trace_generation_ns": 17316614,
+        "segment": 322,
+        "stark_prove_ns": 295797692
+      },
+      {
+        "full_trace_generation_ns": 14544525,
+        "initial_memory_upload_ns": 175913113,
+        "instructions": 1175000,
+        "preflight_ns": 45722334,
+        "remaining_trace_generation_ns": 14544525,
+        "segment": 323,
+        "stark_prove_ns": 293205383
+      },
+      {
+        "full_trace_generation_ns": 15017322,
+        "initial_memory_upload_ns": 175616295,
+        "instructions": 1184000,
+        "preflight_ns": 45528099,
+        "remaining_trace_generation_ns": 15017322,
+        "segment": 324,
+        "stark_prove_ns": 291939818
+      },
+      {
+        "full_trace_generation_ns": 15528561,
+        "initial_memory_upload_ns": 175833784,
+        "instructions": 1218000,
+        "preflight_ns": 46076839,
+        "remaining_trace_generation_ns": 15528561,
+        "segment": 325,
+        "stark_prove_ns": 301827071
+      },
+      {
+        "full_trace_generation_ns": 16570465,
+        "initial_memory_upload_ns": 176080958,
+        "instructions": 1307000,
+        "preflight_ns": 50541621,
+        "remaining_trace_generation_ns": 16570465,
+        "segment": 326,
+        "stark_prove_ns": 293144147
+      },
+      {
+        "full_trace_generation_ns": 13882213,
+        "initial_memory_upload_ns": 175466676,
+        "instructions": 1165000,
+        "preflight_ns": 43652032,
+        "remaining_trace_generation_ns": 13882213,
+        "segment": 327,
+        "stark_prove_ns": 250812102
+      },
+      {
+        "full_trace_generation_ns": 14003731,
+        "initial_memory_upload_ns": 175662301,
+        "instructions": 1167000,
+        "preflight_ns": 44127222,
+        "remaining_trace_generation_ns": 14003731,
+        "segment": 328,
+        "stark_prove_ns": 248421418
+      },
+      {
+        "full_trace_generation_ns": 15066073,
+        "initial_memory_upload_ns": 175410530,
+        "instructions": 1178000,
+        "preflight_ns": 44033106,
+        "remaining_trace_generation_ns": 15066073,
+        "segment": 329,
+        "stark_prove_ns": 294421513
+      },
+      {
+        "full_trace_generation_ns": 15710822,
+        "initial_memory_upload_ns": 176016757,
+        "instructions": 1198000,
+        "preflight_ns": 46604199,
+        "remaining_trace_generation_ns": 15710822,
+        "segment": 330,
+        "stark_prove_ns": 303739348
+      },
+      {
+        "full_trace_generation_ns": 18683737,
+        "initial_memory_upload_ns": 175601829,
+        "instructions": 1667000,
+        "preflight_ns": 62029685,
+        "remaining_trace_generation_ns": 18683737,
+        "segment": 331,
+        "stark_prove_ns": 290933132
+      },
+      {
+        "full_trace_generation_ns": 14635596,
+        "initial_memory_upload_ns": 175258545,
+        "instructions": 1218000,
+        "preflight_ns": 45297096,
+        "remaining_trace_generation_ns": 14635596,
+        "segment": 332,
+        "stark_prove_ns": 294945726
+      },
+      {
+        "full_trace_generation_ns": 13944801,
+        "initial_memory_upload_ns": 175054222,
+        "instructions": 1164000,
+        "preflight_ns": 43690684,
+        "remaining_trace_generation_ns": 13944801,
+        "segment": 333,
+        "stark_prove_ns": 250484498
+      },
+      {
+        "full_trace_generation_ns": 15014267,
+        "initial_memory_upload_ns": 177252274,
+        "instructions": 1165000,
+        "preflight_ns": 46501806,
+        "remaining_trace_generation_ns": 15014267,
+        "segment": 334,
+        "stark_prove_ns": 252913092
+      },
+      {
+        "full_trace_generation_ns": 14277846,
+        "initial_memory_upload_ns": 175659537,
+        "instructions": 1173000,
+        "preflight_ns": 43671407,
+        "remaining_trace_generation_ns": 14277846,
+        "segment": 335,
+        "stark_prove_ns": 289542273
+      },
+      {
+        "full_trace_generation_ns": 14952441,
+        "initial_memory_upload_ns": 175555583,
+        "instructions": 1195000,
+        "preflight_ns": 45346700,
+        "remaining_trace_generation_ns": 14952441,
+        "segment": 336,
+        "stark_prove_ns": 290607951
+      },
+      {
+        "full_trace_generation_ns": 17947908,
+        "initial_memory_upload_ns": 174952632,
+        "instructions": 1666000,
+        "preflight_ns": 61831755,
+        "remaining_trace_generation_ns": 17947908,
+        "segment": 337,
+        "stark_prove_ns": 292107664
+      },
+      {
+        "full_trace_generation_ns": 18853937,
+        "initial_memory_upload_ns": 175944782,
+        "instructions": 1640000,
+        "preflight_ns": 60168464,
+        "remaining_trace_generation_ns": 18853937,
+        "segment": 338,
+        "stark_prove_ns": 302825234
+      },
+      {
+        "full_trace_generation_ns": 17624592,
+        "initial_memory_upload_ns": 175540163,
+        "instructions": 1298000,
+        "preflight_ns": 49314340,
+        "remaining_trace_generation_ns": 17624592,
+        "segment": 339,
+        "stark_prove_ns": 302756263
+      },
+      {
+        "full_trace_generation_ns": 18692935,
+        "initial_memory_upload_ns": 175787908,
+        "instructions": 1387000,
+        "preflight_ns": 52136031,
+        "remaining_trace_generation_ns": 18692935,
+        "segment": 340,
+        "stark_prove_ns": 318977664
+      },
+      {
+        "full_trace_generation_ns": 16803181,
+        "initial_memory_upload_ns": 175456006,
+        "instructions": 1269000,
+        "preflight_ns": 48457393,
+        "remaining_trace_generation_ns": 16803181,
+        "segment": 341,
+        "stark_prove_ns": 302810606
+      },
+      {
+        "full_trace_generation_ns": 16862321,
+        "initial_memory_upload_ns": 175635822,
+        "instructions": 1272000,
+        "preflight_ns": 47507242,
+        "remaining_trace_generation_ns": 16862321,
+        "segment": 342,
+        "stark_prove_ns": 304924801
+      },
+      {
+        "full_trace_generation_ns": 21244189,
+        "initial_memory_upload_ns": 174940899,
+        "instructions": 1461000,
+        "preflight_ns": 55486516,
+        "remaining_trace_generation_ns": 21244189,
+        "segment": 343,
+        "stark_prove_ns": 317418270
+      },
+      {
+        "full_trace_generation_ns": 19211819,
+        "initial_memory_upload_ns": 175436449,
+        "instructions": 1419000,
+        "preflight_ns": 52730166,
+        "remaining_trace_generation_ns": 19211819,
+        "segment": 344,
+        "stark_prove_ns": 321239214
+      },
+      {
+        "full_trace_generation_ns": 17370565,
+        "initial_memory_upload_ns": 175989575,
+        "instructions": 1313000,
+        "preflight_ns": 49568237,
+        "remaining_trace_generation_ns": 17370565,
+        "segment": 345,
+        "stark_prove_ns": 301203381
+      },
+      {
+        "full_trace_generation_ns": 15604563,
+        "initial_memory_upload_ns": 175927770,
+        "instructions": 1208000,
+        "preflight_ns": 47039304,
+        "remaining_trace_generation_ns": 15604563,
+        "segment": 346,
+        "stark_prove_ns": 303625083
+      },
+      {
+        "full_trace_generation_ns": 20778226,
+        "initial_memory_upload_ns": 175510457,
+        "instructions": 1413000,
+        "preflight_ns": 52304047,
+        "remaining_trace_generation_ns": 20778226,
+        "segment": 347,
+        "stark_prove_ns": 322080272
+      },
+      {
+        "full_trace_generation_ns": 14359138,
+        "initial_memory_upload_ns": 175776478,
+        "instructions": 1167000,
+        "preflight_ns": 44874253,
+        "remaining_trace_generation_ns": 14359138,
+        "segment": 348,
+        "stark_prove_ns": 253068183
+      },
+      {
+        "full_trace_generation_ns": 18066190,
+        "initial_memory_upload_ns": 175242084,
+        "instructions": 1349000,
+        "preflight_ns": 50152032,
+        "remaining_trace_generation_ns": 18066190,
+        "segment": 349,
+        "stark_prove_ns": 303296327
+      },
+      {
+        "full_trace_generation_ns": 20304898,
+        "initial_memory_upload_ns": 175764133,
+        "instructions": 1424000,
+        "preflight_ns": 53398439,
+        "remaining_trace_generation_ns": 20304898,
+        "segment": 350,
+        "stark_prove_ns": 319129368
+      },
+      {
+        "full_trace_generation_ns": 17123080,
+        "initial_memory_upload_ns": 176229827,
+        "instructions": 1260000,
+        "preflight_ns": 48908620,
+        "remaining_trace_generation_ns": 17123080,
+        "segment": 351,
+        "stark_prove_ns": 301546024
+      },
+      {
+        "full_trace_generation_ns": 20998690,
+        "initial_memory_upload_ns": 175796013,
+        "instructions": 1438000,
+        "preflight_ns": 54431135,
+        "remaining_trace_generation_ns": 20998690,
+        "segment": 352,
+        "stark_prove_ns": 319455159
+      },
+      {
+        "full_trace_generation_ns": 20165106,
+        "initial_memory_upload_ns": 175768452,
+        "instructions": 1481000,
+        "preflight_ns": 54866542,
+        "remaining_trace_generation_ns": 20165106,
+        "segment": 353,
+        "stark_prove_ns": 321478885
+      },
+      {
+        "full_trace_generation_ns": 17866886,
+        "initial_memory_upload_ns": 174974773,
+        "instructions": 1362000,
+        "preflight_ns": 51282220,
+        "remaining_trace_generation_ns": 17866886,
+        "segment": 354,
+        "stark_prove_ns": 307094922
+      },
+      {
+        "full_trace_generation_ns": 20241239,
+        "initial_memory_upload_ns": 175538029,
+        "instructions": 1376000,
+        "preflight_ns": 50715809,
+        "remaining_trace_generation_ns": 20241239,
+        "segment": 355,
+        "stark_prove_ns": 318190939
+      },
+      {
+        "full_trace_generation_ns": 18107166,
+        "initial_memory_upload_ns": 175328346,
+        "instructions": 1663000,
+        "preflight_ns": 61130479,
+        "remaining_trace_generation_ns": 18107166,
+        "segment": 356,
+        "stark_prove_ns": 293975247
+      },
+      {
+        "full_trace_generation_ns": 18177519,
+        "initial_memory_upload_ns": 175470763,
+        "instructions": 1361000,
+        "preflight_ns": 52100515,
+        "remaining_trace_generation_ns": 18177519,
+        "segment": 357,
+        "stark_prove_ns": 302456192
+      },
+      {
+        "full_trace_generation_ns": 18841053,
+        "initial_memory_upload_ns": 176131602,
+        "instructions": 1418000,
+        "preflight_ns": 52828952,
+        "remaining_trace_generation_ns": 18841053,
+        "segment": 358,
+        "stark_prove_ns": 317123717
+      },
+      {
+        "full_trace_generation_ns": 19396514,
+        "initial_memory_upload_ns": 176392823,
+        "instructions": 1431000,
+        "preflight_ns": 53713590,
+        "remaining_trace_generation_ns": 19396514,
+        "segment": 359,
+        "stark_prove_ns": 318642056
+      },
+      {
+        "full_trace_generation_ns": 17584907,
+        "initial_memory_upload_ns": 175673072,
+        "instructions": 1665000,
+        "preflight_ns": 60535353,
+        "remaining_trace_generation_ns": 17584907,
+        "segment": 360,
+        "stark_prove_ns": 295760164
+      },
+      {
+        "full_trace_generation_ns": 18136191,
+        "initial_memory_upload_ns": 175690336,
+        "instructions": 1350000,
+        "preflight_ns": 50566097,
+        "remaining_trace_generation_ns": 18136191,
+        "segment": 361,
+        "stark_prove_ns": 303280969
+      },
+      {
+        "full_trace_generation_ns": 11588773,
+        "initial_memory_upload_ns": 175299382,
+        "instructions": 496000,
+        "preflight_ns": 20383706,
+        "remaining_trace_generation_ns": 11588773,
+        "segment": 362,
+        "stark_prove_ns": 233722885
+      },
+      {
+        "full_trace_generation_ns": 5280894,
+        "initial_memory_upload_ns": 175777959,
+        "instructions": 35722,
+        "preflight_ns": 3542564,
+        "remaining_trace_generation_ns": 5280894,
+        "segment": 363,
+        "stark_prove_ns": 219266454
+      }
+    ],
+    "user_public_values_merkle_proof_ns": 33964
+  },
+  "expected_exe_receipt_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+  "expected_public_values": "9fd57da500a2d0f328eda7b430071806b1931f9e5f64ccc948651a4d99036f9d",
+  "input_sha256": "f10f7ae5bd2142485085b44e2e622372f1335f91e467da520560bcaa0809c91f",
+  "kind": "baseline",
+  "known_executable": {
+    "app_exe_commit": [
+      1621306418,
+      1054196406,
+      618305974,
+      1124203657,
+      1479808715,
+      821637296,
+      1402359682,
+      1109992256
+    ],
+    "app_pk_sha256": "56a609b14339129f1c8b193a64734123875d4b58f058ec2f3b347a16310e73f9",
+    "app_vk_sha256": "0e1797556255146f2fee32a3949b661e98ec63d9d62b2e7fa5140183f48faef5",
+    "exe_sha256": "20a84dc2e6b58c9afa1fbc09a91c36c81e7fd211715b9189e064a13d3a6b5b79",
+    "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+    "schema": "openvm-v2-app-exe-only/v1"
+  },
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "proof_bytes": 226440074,
+  "proof_save_and_hash_ns": 490422649,
+  "proof_sha256": "507e02221c0fed3a6ca42a493b648829492f70ee2aa824ea35562a1f6497ddf6",
+  "prover_setup_ns": 283591752,
+  "runner_sha256": "791e5e1610133ae53d8ec91666ad62bad3a9c58bc4e90e46f8002af8ba13ac0a",
+  "runner_wall_through_proof_save_ns": 214888946115,
+  "segment_max_memory_bytes": 2147483648,
+  "threads": 6,
+  "verified": true
+}

@@ -112,7 +112,7 @@ fn preflight(
 ) -> Result<(), ExecutionError> {
     let mut pc = 0;
     let width = <BinaryAir as BaseAir<F>>::width(&air(builder, spec));
-    let mut arena = MatrixRecordArena::with_capacity(1, width);
+    let mut arena = MatrixRecordArena::<F>::with_capacity(1, width);
     BinaryExecutor(spec).execute(
         VmStateMut::new(
             &mut pc,
@@ -306,4 +306,106 @@ fn dense_field_parameters_prove() {
         .finalize()
         .simple_test()
         .unwrap();
+}
+
+#[test]
+fn dense_records_match_matrix_trace_and_range_counts() {
+    use openvm_circuit::arch::{DenseRecordArena, RowMajorMatrixArena};
+    use openvm_circuit_primitives::Chip;
+
+    use crate::{records::dense_to_matrix, BabyBearPoseidon2Config, CpuBackend};
+
+    for (field, operation) in [
+        (Field::poly64(0x1b), Operation::Setup),
+        (Field::poly64(0x1b), Operation::Mul),
+        (Field::poly128(0x87), Operation::Mul),
+        (Field::quadratic(0x1b, [1, 2, 1]), Operation::Mul),
+        (Field::quadratic(0x1b, [1, 2, 1]), Operation::MulBase),
+    ] {
+        let spec = spec(field, operation);
+        let mut matrix_builder = test_builder();
+        let mut dense_builder = test_builder();
+        let sizes = spec.sizes();
+        for builder in [&mut matrix_builder, &mut dense_builder] {
+            // Equal source and destination pointers also exercise the in-place executor.
+            register(builder, 4, 256);
+            register(builder, 8, 256);
+            register(builder, 12, LIMIT - sizes[RHS] as u32);
+            if operation == Operation::Setup {
+                write(builder, 256, &field.descriptor());
+            } else {
+                write(builder, 256, &u128::MAX.to_le_bytes()[..sizes[LHS]]);
+                write(
+                    builder,
+                    LIMIT as usize - sizes[RHS],
+                    &0xaabb_ccdd_eeff_1234_5678_9abc_def0_1234u128.to_le_bytes()[..sizes[RHS]],
+                );
+            }
+        }
+        let matrix_air = air(&matrix_builder, spec);
+        let dense_air = air(&dense_builder, spec);
+        let width = <BinaryAir as BaseAir<F>>::width(&dense_air);
+        let matrix_chip = VmChipWrapper::new(
+            matrix_air.filler(matrix_builder.range_checker()),
+            matrix_builder.memory_helper(),
+        );
+        let dense_chip = VmChipWrapper::new(
+            dense_air.filler(dense_builder.range_checker()),
+            dense_builder.memory_helper(),
+        );
+        let mut matrix = MatrixRecordArena::<F>::with_capacity(3, width);
+        let mut dense = DenseRecordArena::with_capacity(3, width);
+        let mut executor = BinaryExecutor(spec);
+        for i in 0..3 {
+            matrix_builder.execute_with_pc(&mut executor, &mut matrix, &instruction(spec), i * 4);
+            dense_builder.execute_with_pc(&mut executor, &mut dense, &instruction(spec), i * 4);
+        }
+        let matrix_from_dense = dense_to_matrix::<F>(dense, width);
+        assert_eq!(matrix_from_dense.trace_offset(), matrix.trace_offset());
+        // Compare complete field traces, including memory auxiliaries and zero padding.
+        let expected = Chip::<_, CpuBackend<BabyBearPoseidon2Config>>::generate_proving_ctx(
+            &matrix_chip,
+            matrix,
+        );
+        let actual = Chip::<_, CpuBackend<BabyBearPoseidon2Config>>::generate_proving_ctx(
+            &dense_chip,
+            matrix_from_dense,
+        );
+        assert_eq!(actual.common_main.width, expected.common_main.width);
+        assert_eq!(actual.common_main.values, expected.common_main.values);
+        let counts = |builder: &VmChipTestBuilder<F>| {
+            builder
+                .range_checker()
+                .count
+                .iter()
+                .map(|value| value.load(std::sync::atomic::Ordering::Relaxed))
+                .collect::<Vec<_>>()
+        };
+        assert_eq!(counts(&matrix_builder), counts(&dense_builder));
+        assert_eq!(
+            read(&mut matrix_builder, 256, sizes[LHS]),
+            read(&mut dense_builder, 256, sizes[LHS]),
+        );
+        let empty = dense_to_matrix::<F>(DenseRecordArena::with_capacity(0, width), width);
+        assert_eq!(empty.trace_offset(), 0);
+
+        #[cfg(feature = "cuda")]
+        {
+            use crate::stark::{prover::ColMajorMatrix, EngineDeviceCtx};
+            use openvm_circuit::openvm_cuda_backend::{
+                data_transporter::{
+                    transport_matrix_d2h_row_major, transport_matrix_h2d_col_major,
+                },
+                BabyBearPoseidon2GpuEngine,
+            };
+
+            let device =
+                EngineDeviceCtx::<BabyBearPoseidon2GpuEngine>::for_current_device().unwrap();
+            let columns = ColMajorMatrix::from_row_major(&actual.common_main);
+            let gpu_trace = transport_matrix_h2d_col_major(&columns, &device).unwrap();
+            device.stream.synchronize().unwrap();
+            let recovered = transport_matrix_d2h_row_major(&gpu_trace, &device).unwrap();
+            assert_eq!(recovered.values, expected.common_main.values);
+        }
+    }
 }

@@ -1,0 +1,46 @@
+{
+  "argv": [
+    "/root/build/release/leanvm-benchmark",
+    "prove",
+    "--kind",
+    "baseline",
+    "--pk",
+    "/root/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+    "--vk",
+    "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "--exe",
+    "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "--expected-exe",
+    "/root/openvm-leanSPHINCS/v2-bench/results/freeze-v2/expected-exe.json",
+    "--device",
+    "cuda",
+    "--batch",
+    "1",
+    "--case",
+    "aggregate-native",
+    "--out",
+    "/root/results/gpu-n128/warmup-baseline"
+  ],
+  "returncode": 0,
+  "process_wall_ns": 215473872657,
+  "process_user_cpu_s": 204.529208,
+  "process_system_cpu_s": 12.591768,
+  "process_max_rss_bytes": 1361608704,
+  "resource_source": "wait4 for the proof runner",
+  "gpu_memory": {
+    "peak_gpu_memory_mib": 5208,
+    "peak_by_gpu_uuid_mib": {
+      "GPU-01cbcfc0-e95f-ce3e-6f7c-c5175c24398c": 5208
+    },
+    "valid_sample_rows": 216,
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=timestamp,index,uuid,memory.used",
+      "--format=csv,noheader,nounits"
+    ],
+    "sample_interval_s": 1,
+    "csv": "warmup-baseline-gpu-memory.csv",
+    "stderr_log": "warmup-baseline-gpu-memory-stderr.log",
+    "errors": []
+  }
+}

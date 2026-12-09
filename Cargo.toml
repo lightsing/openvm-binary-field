@@ -1,6 +1,6 @@
 [workspace]
 members = ["model", "macros", "guest", "extension"]
-exclude = ["example-guest"]
+exclude = ["example-guest", "bench/leanvm"]
 resolver = "2"
 
 [workspace.package]

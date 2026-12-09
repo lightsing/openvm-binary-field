@@ -41,6 +41,17 @@ use stark::{p3_field::PrimeField32, EngineDeviceCtx, StarkProtocolConfig, Val};
 
 mod air;
 mod execution;
+#[cfg(feature = "cuda")]
+mod hybrid;
+#[cfg(any(test, feature = "cuda"))]
+mod records;
+#[cfg(feature = "cuda")]
+pub use hybrid::BinaryHybridGpuProverExt as BinaryHybridProverExt;
+#[cfg(feature = "cuda")]
+pub use hybrid::{
+    reset_hybrid_metrics, snapshot_hybrid_metrics, BinaryHybridGpuBuilder,
+    BinaryHybridGpuProverExt, HybridTraceMetrics,
+};
 
 pub use execution::BinaryExecutor;
 
@@ -145,9 +156,20 @@ impl AnyEnum for BinaryExecutor {
     }
 }
 
-struct BinaryExecution<'a> {
+/// Execution extension for composing binary fields with an existing VM configuration.
+/// Construct this with the same system configuration used to create the AIR inventory.
+pub struct BinaryExecution<'a> {
     fields: &'a BinaryFields,
     limit: u32,
+}
+
+impl<'a> BinaryExecution<'a> {
+    pub fn new(fields: &'a BinaryFields, system: &SystemConfig) -> Self {
+        Self {
+            fields,
+            limit: memory_limit(system),
+        }
+    }
 }
 
 impl<F: PrimeField32> VmExecutionExtension<F> for BinaryExecution<'_> {
@@ -206,10 +228,7 @@ impl<F: VmField> VmExecutionConfig<F> for BinaryVmConfig {
     fn create_executors(
         &self,
     ) -> Result<ExecutorInventory<Self::Executor>, ExecutorInventoryError> {
-        let extension = BinaryExecution {
-            fields: &self.binary,
-            limit: memory_limit(self.as_ref()),
-        };
+        let extension = BinaryExecution::new(&self.binary, self.as_ref());
         self.rv32.create_executors()?.extend::<F, _, _>(&extension)
     }
 }
@@ -337,27 +356,34 @@ impl VmBuilder<BabyBearPoseidon2CpuEngine> for BinaryCpuBuilder {
             circuit,
             device,
         )?;
-        extend_prover(&config.binary, &mut complex.inventory)?;
+        BinaryCpuProverExt.extend_prover(&config.binary, &mut complex.inventory)?;
         Ok(complex)
     }
 }
 
-fn extend_prover(
-    fields: &BinaryFields,
-    inventory: &mut ChipInventory<
-        BabyBearPoseidon2Config,
-        MatrixRecordArena<BabyBear>,
-        CpuBackend<BabyBearPoseidon2Config>,
-    >,
-) -> Result<(), ChipInventoryError> {
-    let range = inventory.range_checker()?.clone();
-    let memory = SharedMemoryHelper::new(range.clone(), inventory.timestamp_max_bits());
-    for _ in fields.specs(memory_limit(inventory.config())) {
-        let air: &BinaryAir = inventory.next_air()?;
-        inventory.add_executor_chip(VmChipWrapper::new(
-            air.filler(range.clone()),
-            memory.clone(),
-        ));
+/// Appends CPU chips after the binary-field AIRs in a composed inventory.
+#[derive(Clone, Copy, Default)]
+pub struct BinaryCpuProverExt;
+
+impl BinaryCpuProverExt {
+    pub fn extend_prover(
+        &self,
+        fields: &BinaryFields,
+        inventory: &mut ChipInventory<
+            BabyBearPoseidon2Config,
+            MatrixRecordArena<BabyBear>,
+            CpuBackend<BabyBearPoseidon2Config>,
+        >,
+    ) -> Result<(), ChipInventoryError> {
+        let range = inventory.range_checker()?.clone();
+        let memory = SharedMemoryHelper::new(range.clone(), inventory.timestamp_max_bits());
+        for _ in fields.specs(memory_limit(inventory.config())) {
+            let air: &BinaryAir = inventory.next_air()?;
+            inventory.add_executor_chip(VmChipWrapper::new(
+                air.filler(range.clone()),
+                memory.clone(),
+            ));
+        }
+        Ok(())
     }
-    Ok(())
 }

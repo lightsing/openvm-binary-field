@@ -1,0 +1,5 @@
+{
+  "container_image": "nvidia/cuda:12.9.1-devel-ubuntu24.04",
+  "source_field": "Vast instance detail image_uuid",
+  "source_receipt_sha256": "a104931125df994a6d4df4dcd52fdc87f5bc5062a3c18bad29c3815dac8c4335"
+}

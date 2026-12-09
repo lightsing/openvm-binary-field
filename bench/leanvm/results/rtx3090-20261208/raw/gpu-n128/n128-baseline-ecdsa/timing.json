@@ -1,0 +1,87 @@
+{
+  "actual_public_values": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+  "app_security_bits": 100,
+  "artifact_and_input_load_ns": 539191593,
+  "batch": 128,
+  "case": "ecdsa",
+  "cpu_verify_and_bind_ns": 204338847,
+  "device": "cuda",
+  "execution_and_proving": {
+    "binary_opcode_rows": {},
+    "hybrid_chip_samples": [],
+    "meter_ns": 244418724,
+    "proving_wall_ns": 4106963732,
+    "reset_ns": 23747096,
+    "segment_count": 4,
+    "segments": [
+      {
+        "full_trace_generation_ns": 288674591,
+        "initial_memory_upload_ns": 346564729,
+        "instructions": 1104000,
+        "preflight_ns": 71303163,
+        "remaining_trace_generation_ns": 288674591,
+        "segment": 0,
+        "stark_prove_ns": 378529225
+      },
+      {
+        "full_trace_generation_ns": 523886589,
+        "initial_memory_upload_ns": 175372785,
+        "instructions": 1132000,
+        "preflight_ns": 87555791,
+        "remaining_trace_generation_ns": 523886589,
+        "segment": 1,
+        "stark_prove_ns": 387870163
+      },
+      {
+        "full_trace_generation_ns": 521752806,
+        "initial_memory_upload_ns": 175220710,
+        "instructions": 1149000,
+        "preflight_ns": 88453086,
+        "remaining_trace_generation_ns": 521752806,
+        "segment": 2,
+        "stark_prove_ns": 387699663
+      },
+      {
+        "full_trace_generation_ns": 3226130,
+        "initial_memory_upload_ns": 174930375,
+        "instructions": 1060,
+        "preflight_ns": 1634305,
+        "remaining_trace_generation_ns": 3226130,
+        "segment": 3,
+        "stark_prove_ns": 212977299
+      }
+    ],
+    "user_public_values_merkle_proof_ns": 35477
+  },
+  "expected_exe_receipt_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+  "expected_public_values": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+  "input_sha256": "a690af0eda6fed00c5753a4d682050180195cda7313d886c9694e8efffaaf480",
+  "kind": "baseline",
+  "known_executable": {
+    "app_exe_commit": [
+      1621306418,
+      1054196406,
+      618305974,
+      1124203657,
+      1479808715,
+      821637296,
+      1402359682,
+      1109992256
+    ],
+    "app_pk_sha256": "56a609b14339129f1c8b193a64734123875d4b58f058ec2f3b347a16310e73f9",
+    "app_vk_sha256": "0e1797556255146f2fee32a3949b661e98ec63d9d62b2e7fa5140183f48faef5",
+    "exe_sha256": "20a84dc2e6b58c9afa1fbc09a91c36c81e7fd211715b9189e064a13d3a6b5b79",
+    "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+    "schema": "openvm-v2-app-exe-only/v1"
+  },
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "proof_bytes": 2956851,
+  "proof_save_and_hash_ns": 3944066,
+  "proof_sha256": "276ccffed3aaf6bbcdaed2826dbd33c729a8d6f4231dfb6b118702ed9bbdddfe",
+  "prover_setup_ns": 278630043,
+  "runner_sha256": "791e5e1610133ae53d8ec91666ad62bad3a9c58bc4e90e46f8002af8ba13ac0a",
+  "runner_wall_through_proof_save_ns": 5133118025,
+  "segment_max_memory_bytes": 2147483648,
+  "threads": 6,
+  "verified": true
+}

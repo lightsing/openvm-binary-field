@@ -1,0 +1,8 @@
+{
+  "archive": "openvm-binary-field-rtx3090-n128-20261208.tar.gz",
+  "bytes": 1130131440,
+  "sha256": "87eb988d02ebc12ab60fdd3e6593af92f9dd6b1bc77b2c3981bdbfcf8a696685",
+  "verified_utc": "2026-12-09T06:24:34.953311+00:00",
+  "parts_verified": 17,
+  "method": "parallel SSH/SFTP download; per-part and complete archive SHA-256 verified"
+}

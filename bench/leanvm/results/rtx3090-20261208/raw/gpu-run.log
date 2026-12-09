@@ -1,0 +1,11 @@
+Verified 163 baseline source and input files
+warmup-baseline: baseline aggregate-native N1
+warmup-binary: binary aggregate-native N1
+n128-baseline-1: baseline aggregate-native N128
+n128-binary-1: binary aggregate-native N128
+n128-binary-2: binary aggregate-native N128
+n128-baseline-2: baseline aggregate-native N128
+n128-baseline-3: baseline aggregate-native N128
+n128-binary-3: binary aggregate-native N128
+n128-baseline-direct: baseline direct N128
+n128-baseline-ecdsa: baseline ecdsa N128

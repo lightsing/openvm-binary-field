@@ -1,0 +1,95 @@
+{
+  "verified_utc": "2026-12-09T06:25:07.977176+00:00",
+  "archive": {
+    "archive": "openvm-binary-field-rtx3090-n128-20261208.tar.gz",
+    "bytes": 1130131440,
+    "sha256": "87eb988d02ebc12ab60fdd3e6593af92f9dd6b1bc77b2c3981bdbfcf8a696685",
+    "verified_utc": "2026-12-09T06:24:34.953311+00:00",
+    "parts_verified": 17,
+    "method": "parallel SSH/SFTP download; per-part and complete archive SHA-256 verified"
+  },
+  "gpu_proofs_verified": [
+    {
+      "run": "n128-baseline-1",
+      "proof_sha256": "b64f7cdc5229891870fae50921ce88d0819c4dace0b8764a2d92701cf42732ce",
+      "proof_bytes": 236709698,
+      "timing_sha256": "10c9e7305afda1805dcebcf06ab4e6e046aae4c57eba64feb0474a255fe92fb0",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "n128-baseline-2",
+      "proof_sha256": "a2dea1dfbb13f27f994e063aa16d0242f217a32390215798def8dac9a416b538",
+      "proof_bytes": 236709698,
+      "timing_sha256": "74fe9a7cd2f6b74758db762ce089da3a034b7d633fd766314f47c8095fc2609e",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "n128-baseline-3",
+      "proof_sha256": "e81adc2710c972a7f9f07c7f9c0c671ae253d03c2748df86e1ace38d1dbe5ad3",
+      "proof_bytes": 236709698,
+      "timing_sha256": "b600823e3576228868868fc23081dd1eb7af8fb8088d4065763d8a978122685f",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "n128-baseline-direct",
+      "proof_sha256": "e5274c0298594e07fca35e8fadbd296c24b3883dd363c7b0e9c79f9d9a381cc2",
+      "proof_bytes": 37200544,
+      "timing_sha256": "256e2b9b400fe56f094cc9e3f8f15be5fbef5a202fe2774b1384a38bf637cdbf",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "n128-baseline-ecdsa",
+      "proof_sha256": "276ccffed3aaf6bbcdaed2826dbd33c729a8d6f4231dfb6b118702ed9bbdddfe",
+      "proof_bytes": 2956851,
+      "timing_sha256": "421b64b1521c19a966fb820edc5a6f1bbf0f3ba1150a6667d4e9814056c3ffb3",
+      "expected_public_values": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+      "verified": true
+    },
+    {
+      "run": "n128-binary-1",
+      "proof_sha256": "2f27e2a6444ac8a4901e5be3eb67101cdadadc9c7a55d5a99515336693b40f89",
+      "proof_bytes": 72440253,
+      "timing_sha256": "16e51c17830f5dc65377d79658bae483e2591e71f7f3a75cff0c8964d012f8a6",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "n128-binary-2",
+      "proof_sha256": "8ba4b42e74dbdaed3bd5cb3a37c2b457146e3889ff9b482440fcb3009fcd1097",
+      "proof_bytes": 72440253,
+      "timing_sha256": "43593e1a1b6e9b18cc22efdb64da4c93169b8a2d26027f1945dcc6f1454120b9",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "n128-binary-3",
+      "proof_sha256": "e70d92e150622c57ce81621db069a7de7f8864ddf70d7502cda6b3b263b4eaba",
+      "proof_bytes": 72440253,
+      "timing_sha256": "e1294118548d302135991cc391483e87235bd5a0bc3725cbafc37d6176cd8d93",
+      "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+      "verified": true
+    },
+    {
+      "run": "warmup-baseline",
+      "proof_sha256": "507e02221c0fed3a6ca42a493b648829492f70ee2aa824ea35562a1f6497ddf6",
+      "proof_bytes": 226440074,
+      "timing_sha256": "b33fa2a748ce8841cf18b8d9f149bbc40b8ef56954a3913c0317f88dbc61d46f",
+      "expected_public_values": "9fd57da500a2d0f328eda7b430071806b1931f9e5f64ccc948651a4d99036f9d",
+      "verified": true
+    },
+    {
+      "run": "warmup-binary",
+      "proof_sha256": "8ed4d86f6222425237170a664e7582b0e7578f7f5e6c726f6c98de69a8351aed",
+      "proof_bytes": 68777447,
+      "timing_sha256": "0668c2283a394f23d336766483982e7c91278bce9e8cdd7bb57437220de8eff1",
+      "expected_public_values": "9fd57da500a2d0f328eda7b430071806b1931f9e5f64ccc948651a4d99036f9d",
+      "verified": true
+    }
+  ],
+  "measured_source_files_match_local": 29,
+  "fresh_inner_proofs_and_inputs_verified": 6
+}

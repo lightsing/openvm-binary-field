@@ -1,0 +1,2465 @@
+{
+  "outer": [
+    {
+      "mode": "aggregate-native",
+      "samples": 1,
+      "input": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/aggregate-native.json",
+        "sha256": "61c16c248f5e5a74d8c8dd6dc456fc1e89a3a75f6957c862a0e93550df5e108c",
+        "bytes": 595634,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/inputs128/aggregate-native.json",
+        "source_sha256": "61c16c248f5e5a74d8c8dd6dc456fc1e89a3a75f6957c862a0e93550df5e108c",
+        "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526"
+      },
+      "proof": {
+        "path": "/root/results/gpu-n128/aggregate-native/app.proof",
+        "sha256": "003eef3a2c4707c4a6b1a9e31b5bef20be44460153d1fe4d14ffb83e50302af8",
+        "bytes": 236709698
+      },
+      "app_prove_s": 208.0,
+      "segments": 381,
+      "prove_process": {
+        "command": [
+          "/root/openvm-cli/bin/cargo-openvm",
+          "openvm",
+          "prove",
+          "app",
+          "--manifest-path",
+          "/root/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+          "--target-dir",
+          "/root/openvm-leanSPHINCS/v2-bench/target",
+          "--app-pk",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+          "--exe",
+          "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+          "--config",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm.toml",
+          "--input",
+          "/root/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/aggregate-native.json",
+          "--segment-max-memory",
+          "2147483648",
+          "--proof",
+          "/root/results/gpu-n128/aggregate-native/app.proof"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:34:46.816698+00:00",
+        "ended_utc": "2026-12-08T09:38:18.732137+00:00",
+        "exit_code": 0,
+        "process_wall_s": 211.91542343329638,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 206.824169,
+        "process_system_cpu_s": 13.347433,
+        "process_max_rss_bytes": 1509330944,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/aggregate-native/prove.log",
+          "sha256": "d104c19dcd8d930f384fd8abdd072e30ad8a69b3d277db784c0593e871dd0f19",
+          "bytes": 5131032
+        },
+        "spans": [
+          {
+            "span": "app_prove",
+            "seconds": 208.0
+          },
+          {
+            "span": "execute_metered",
+            "seconds": 4.96
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.745
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.531
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.533
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.533
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.534
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.494
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.54
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.508
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.532
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.494
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.552
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.491
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.537
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.506
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.49
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.502
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.505
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.503
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.504
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.488
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.55
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.506
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.499
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.505
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.551
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.507
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.49
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.489
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.491
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.488
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.491
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.49
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47000000000000003
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.581
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.561
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5670000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.518
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.515
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5670000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5660000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5690000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.531
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5680000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5660000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.581
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5670000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5680000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.579
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5670000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5690000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5700000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.588
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5670000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5750000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5690000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.53
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.584
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5690000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.533
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.577
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.518
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5680000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.588
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.53
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5650000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.586
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5690000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.583
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.519
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.578
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.551
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.584
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.603
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.606
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.547
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.443
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.426
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.482
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5700000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.585
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5740000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.577
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5750000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5660000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.52
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.532
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.54
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.541
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.541
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.543
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5680000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.562
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.562
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.532
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.559
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.54
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.543
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47800000000000004
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.539
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.531
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47800000000000004
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47700000000000004
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.539
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47500000000000003
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.539
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.554
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.53
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.561
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.531
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.531
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.542
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.553
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.553
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.554
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.542
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.544
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.529
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.559
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5660000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5630000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.559
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.54
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.534
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.523
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.53
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.527
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.537
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.539
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.541
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.533
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.552
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.528
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.533
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.521
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.526
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47800000000000004
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47800000000000004
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.524
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.534
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.53
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.525
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47700000000000004
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.47600000000000003
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.522
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.532
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.537
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.537
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.562
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.487
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.536
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.543
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.531
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.538
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.534
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.542
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.463
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.46900000000000003
+          }
+        ],
+        "app_prove_s": 208.0,
+        "segments_reported": null
+      },
+      "cli_verify_process": {
+        "command": [
+          "/root/openvm-cli/bin/cargo-openvm",
+          "openvm",
+          "verify",
+          "app",
+          "--app-vk",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+          "--proof",
+          "/root/results/gpu-n128/aggregate-native/app.proof"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:38:19.841406+00:00",
+        "ended_utc": "2026-12-08T09:38:40.980460+00:00",
+        "exit_code": 0,
+        "process_wall_s": 21.139034660998732,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 20.50257,
+        "process_system_cpu_s": 0.656114,
+        "process_max_rss_bytes": 795721728,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/aggregate-native/cli-verify.log",
+          "sha256": "bc2153a5e1c6d85f1a4cc71313bc139dae1b5002023395c13220344b948f8090",
+          "bytes": 110
+        },
+        "spans": [],
+        "app_prove_s": null,
+        "segments_reported": null
+      },
+      "bound_verify_process": {
+        "command": [
+          "/root/build-inspector/release/v2-sdk-inspector",
+          "verify",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+          "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+          "/root/results/gpu-n128/expected-exe.json",
+          "/root/results/gpu-n128/aggregate-native/app.proof",
+          "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+          "/root/results/gpu-n128/aggregate-native/bound.json"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:38:40.981234+00:00",
+        "ended_utc": "2026-12-08T09:39:02.798556+00:00",
+        "exit_code": 0,
+        "process_wall_s": 21.817306654062122,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 21.380998,
+        "process_system_cpu_s": 0.43491799999999997,
+        "process_max_rss_bytes": 610086912,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/aggregate-native/bound-verify.log",
+          "sha256": "d9f483e2d930cde65ee966cd0adac8a480bf69bca150b0ccc4bcfeed42cccca8",
+          "bytes": 58
+        },
+        "spans": [],
+        "app_prove_s": null,
+        "segments_reported": null
+      },
+      "gpu_sampling": {
+        "command": [
+          "/usr/bin/nvidia-smi",
+          "--id",
+          "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "--query-gpu=timestamp,memory.used,utilization.gpu,utilization.memory",
+          "--format=csv,noheader,nounits"
+        ],
+        "interval_s": 1,
+        "samples": 207,
+        "phase": "prove",
+        "peak_sampled_card_memory_mib": 5196,
+        "peak_sampled_gpu_utilization_pct": 100,
+        "csv": {
+          "path": "/root/results/gpu-n128/aggregate-native/gpu-samples.csv",
+          "sha256": "ac133dcd0142e8f769e2fa03adc99216136448e5c3038692fb325dab637f2def",
+          "bytes": 7834
+        },
+        "fields": [
+          "timestamp",
+          "memory.used",
+          "utilization.gpu",
+          "utilization.memory"
+        ],
+        "errors": []
+      },
+      "binding": {
+        "actual_canonical_public_values": [
+          30,
+          47,
+          219,
+          233,
+          179,
+          208,
+          8,
+          106,
+          96,
+          249,
+          169,
+          49,
+          87,
+          174,
+          120,
+          114,
+          5,
+          119,
+          191,
+          193,
+          39,
+          205,
+          246,
+          92,
+          61,
+          84,
+          59,
+          188,
+          218,
+          235,
+          53,
+          38
+        ],
+        "binding": "known app.vk + independently frozen app_exe_commit + host expected public bytes",
+        "exe_bound": true,
+        "expected_file_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+        "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+        "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+        "proof_bytes": 236709698,
+        "proof_sha256": "003eef3a2c4707c4a6b1a9e31b5bef20be44460153d1fe4d14ffb83e50302af8",
+        "public_values_bound": true,
+        "sdk_internal_verify_s": 19.697420778,
+        "segments": 381,
+        "verified": true
+      }
+    },
+    {
+      "mode": "ecdsa",
+      "samples": 1,
+      "input": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/ecdsa.json",
+        "sha256": "a690af0eda6fed00c5753a4d682050180195cda7313d886c9694e8efffaaf480",
+        "bytes": 33074,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/inputs128/ecdsa.json",
+        "source_sha256": "a690af0eda6fed00c5753a4d682050180195cda7313d886c9694e8efffaaf480",
+        "expected_public_values": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7"
+      },
+      "proof": {
+        "path": "/root/results/gpu-n128/ecdsa/app.proof",
+        "sha256": "276ccffed3aaf6bbcdaed2826dbd33c729a8d6f4231dfb6b118702ed9bbdddfe",
+        "bytes": 2956851
+      },
+      "app_prove_s": 5.69,
+      "segments": 4,
+      "prove_process": {
+        "command": [
+          "/root/openvm-cli/bin/cargo-openvm",
+          "openvm",
+          "prove",
+          "app",
+          "--manifest-path",
+          "/root/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+          "--target-dir",
+          "/root/openvm-leanSPHINCS/v2-bench/target",
+          "--app-pk",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+          "--exe",
+          "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+          "--config",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm.toml",
+          "--input",
+          "/root/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/ecdsa.json",
+          "--segment-max-memory",
+          "2147483648",
+          "--proof",
+          "/root/results/gpu-n128/ecdsa/app.proof"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:39:03.990185+00:00",
+        "ended_utc": "2026-12-08T09:39:12.595186+00:00",
+        "exit_code": 0,
+        "process_wall_s": 8.604986726306379,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 22.471576,
+        "process_system_cpu_s": 1.425846,
+        "process_max_rss_bytes": 965095424,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/ecdsa/prove.log",
+          "sha256": "4b4ded96bb0b01b726372de39c996cc3d400e59eef3598ace273a9a8d1a2acdf",
+          "bytes": 61448
+        },
+        "spans": [
+          {
+            "span": "app_prove",
+            "seconds": 5.69
+          },
+          {
+            "span": "execute_metered",
+            "seconds": 0.2
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 1.53
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 1.62
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 1.59
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.429
+          }
+        ],
+        "app_prove_s": 5.69,
+        "segments_reported": null
+      },
+      "cli_verify_process": {
+        "command": [
+          "/root/openvm-cli/bin/cargo-openvm",
+          "openvm",
+          "verify",
+          "app",
+          "--app-vk",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+          "--proof",
+          "/root/results/gpu-n128/ecdsa/app.proof"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:39:12.869802+00:00",
+        "ended_utc": "2026-12-08T09:39:13.462356+00:00",
+        "exit_code": 0,
+        "process_wall_s": 0.5925348792225122,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 0.351199,
+        "process_system_cpu_s": 0.24868099999999999,
+        "process_max_rss_bytes": 254734336,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/ecdsa/cli-verify.log",
+          "sha256": "a94f6b3c70b790c37f9d0386f36310a8292bee5de91b4606b61d25f3637d2b05",
+          "bytes": 99
+        },
+        "spans": [],
+        "app_prove_s": null,
+        "segments_reported": null
+      },
+      "bound_verify_process": {
+        "command": [
+          "/root/build-inspector/release/v2-sdk-inspector",
+          "verify",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+          "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+          "/root/results/gpu-n128/expected-exe.json",
+          "/root/results/gpu-n128/ecdsa/app.proof",
+          "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+          "/root/results/gpu-n128/ecdsa/bound.json"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:39:13.463153+00:00",
+        "ended_utc": "2026-12-08T09:39:14.002588+00:00",
+        "exit_code": 0,
+        "process_wall_s": 0.5394245400093496,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 0.511317,
+        "process_system_cpu_s": 0.029074,
+        "process_max_rss_bytes": 39866368,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/ecdsa/bound-verify.log",
+          "sha256": "de9f142be18e450e3bd917a4de563f088119871ed8c244ca0b1826ccc93546bd",
+          "bytes": 56
+        },
+        "spans": [],
+        "app_prove_s": null,
+        "segments_reported": null
+      },
+      "gpu_sampling": {
+        "command": [
+          "/usr/bin/nvidia-smi",
+          "--id",
+          "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "--query-gpu=timestamp,memory.used,utilization.gpu,utilization.memory",
+          "--format=csv,noheader,nounits"
+        ],
+        "interval_s": 1,
+        "samples": 9,
+        "phase": "prove",
+        "peak_sampled_card_memory_mib": 5156,
+        "peak_sampled_gpu_utilization_pct": 100,
+        "csv": {
+          "path": "/root/results/gpu-n128/ecdsa/gpu-samples.csv",
+          "sha256": "70043f5bed7d718d4ce0335c9fb92fa2dd3754aedb3597e38e700a1bdc6e38ab",
+          "bytes": 324
+        },
+        "fields": [
+          "timestamp",
+          "memory.used",
+          "utilization.gpu",
+          "utilization.memory"
+        ],
+        "errors": []
+      },
+      "binding": {
+        "actual_canonical_public_values": [
+          2,
+          152,
+          172,
+          118,
+          59,
+          163,
+          219,
+          210,
+          224,
+          199,
+          65,
+          176,
+          129,
+          244,
+          224,
+          39,
+          16,
+          176,
+          104,
+          41,
+          131,
+          202,
+          168,
+          171,
+          121,
+          171,
+          34,
+          76,
+          163,
+          144,
+          95,
+          167
+        ],
+        "binding": "known app.vk + independently frozen app_exe_commit + host expected public bytes",
+        "exe_bound": true,
+        "expected_file_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+        "expected_public_values": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+        "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+        "proof_bytes": 2956851,
+        "proof_sha256": "276ccffed3aaf6bbcdaed2826dbd33c729a8d6f4231dfb6b118702ed9bbdddfe",
+        "public_values_bound": true,
+        "sdk_internal_verify_s": 0.314347429,
+        "segments": 4,
+        "verified": true
+      }
+    },
+    {
+      "mode": "direct",
+      "samples": 1,
+      "input": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/direct.json",
+        "sha256": "769e1ecaa7484748d305a5dbf81d8fb474d6fa916ee64d20a571775eaa4ed3ac",
+        "bytes": 1997874,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/inputs128/direct.json",
+        "source_sha256": "769e1ecaa7484748d305a5dbf81d8fb474d6fa916ee64d20a571775eaa4ed3ac",
+        "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526"
+      },
+      "proof": {
+        "path": "/root/results/gpu-n128/direct/app.proof",
+        "sha256": "6a6b527b3f6c037ce2c4df635f0c5f3cb96f65a790bcdafc3d00c6db8e5b2198",
+        "bytes": 37200544
+      },
+      "app_prove_s": 29.0,
+      "segments": 51,
+      "prove_process": {
+        "command": [
+          "/root/openvm-cli/bin/cargo-openvm",
+          "openvm",
+          "prove",
+          "app",
+          "--manifest-path",
+          "/root/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+          "--target-dir",
+          "/root/openvm-leanSPHINCS/v2-bench/target",
+          "--app-pk",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+          "--exe",
+          "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+          "--config",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm.toml",
+          "--input",
+          "/root/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/direct.json",
+          "--segment-max-memory",
+          "2147483648",
+          "--proof",
+          "/root/results/gpu-n128/direct/app.proof"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:39:14.554791+00:00",
+        "ended_utc": "2026-12-08T09:39:46.602602+00:00",
+        "exit_code": 0,
+        "process_wall_s": 32.04779796814546,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 34.054231,
+        "process_system_cpu_s": 1.8633099999999998,
+        "process_max_rss_bytes": 782774272,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/direct/prove.log",
+          "sha256": "1635ac6dd6e1495e9ed674b7f90461c29c5afe6c91c022a7dc3661dbca60ddc6",
+          "bytes": 700699
+        },
+        "spans": [
+          {
+            "span": "app_prove",
+            "seconds": 29.0
+          },
+          {
+            "span": "execute_metered",
+            "seconds": 0.319
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.657
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.43
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.548
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5630000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.552
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.553
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.553
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.554
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.553
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.554
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.554
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.553
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.559
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.559
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5640000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.562
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5680000000000001
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.554
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.555
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.559
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.558
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.561
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.561
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.556
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.557
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.56
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.561
+          },
+          {
+            "span": "prove_segment",
+            "seconds": 0.5670000000000001
+          }
+        ],
+        "app_prove_s": 29.0,
+        "segments_reported": null
+      },
+      "cli_verify_process": {
+        "command": [
+          "/root/openvm-cli/bin/cargo-openvm",
+          "openvm",
+          "verify",
+          "app",
+          "--app-vk",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+          "--proof",
+          "/root/results/gpu-n128/direct/app.proof"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:39:46.994552+00:00",
+        "ended_utc": "2026-12-08T09:39:51.088720+00:00",
+        "exit_code": 0,
+        "process_wall_s": 4.094147669151425,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 3.788236,
+        "process_system_cpu_s": 0.317024,
+        "process_max_rss_bytes": 305266688,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/direct/cli-verify.log",
+          "sha256": "1e1fe9ccefcff2422e19b839e773cb56049b36aa454e1ca789cb162f2471a90b",
+          "bytes": 100
+        },
+        "spans": [],
+        "app_prove_s": null,
+        "segments_reported": null
+      },
+      "bound_verify_process": {
+        "command": [
+          "/root/build-inspector/release/v2-sdk-inspector",
+          "verify",
+          "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+          "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+          "/root/results/gpu-n128/expected-exe.json",
+          "/root/results/gpu-n128/direct/app.proof",
+          "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+          "/root/results/gpu-n128/direct/bound.json"
+        ],
+        "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+        "started_utc": "2026-12-08T09:39:51.089473+00:00",
+        "ended_utc": "2026-12-08T09:39:55.184648+00:00",
+        "exit_code": 0,
+        "process_wall_s": 4.095161888282746,
+        "environment": {
+          "RAYON_NUM_THREADS": "6",
+          "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+          "CUDA_MODULE_LOADING": null,
+          "CUDA_LAUNCH_BLOCKING": null,
+          "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+          "RUST_LOG": "info",
+          "RUSTFLAGS": null,
+          "NO_COLOR": "1",
+          "CARGO_TERM_COLOR": "never"
+        },
+        "process_user_cpu_s": 3.95817,
+        "process_system_cpu_s": 0.13804,
+        "process_max_rss_bytes": 102522880,
+        "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+        "error": null,
+        "log": {
+          "path": "/root/results/gpu-n128/direct/bound-verify.log",
+          "sha256": "76c323fae0c4c4c156c8f842b7d2c40066d8766fa5aec8e30cb948182eda032b",
+          "bytes": 57
+        },
+        "spans": [],
+        "app_prove_s": null,
+        "segments_reported": null
+      },
+      "gpu_sampling": {
+        "command": [
+          "/usr/bin/nvidia-smi",
+          "--id",
+          "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+          "--query-gpu=timestamp,memory.used,utilization.gpu,utilization.memory",
+          "--format=csv,noheader,nounits"
+        ],
+        "interval_s": 1,
+        "samples": 32,
+        "phase": "prove",
+        "peak_sampled_card_memory_mib": 5196,
+        "peak_sampled_gpu_utilization_pct": 100,
+        "csv": {
+          "path": "/root/results/gpu-n128/direct/gpu-samples.csv",
+          "sha256": "6a403417c23cb53498404b702e7bfb4dc1ddd62a92c4ab46c92555e75a508cd9",
+          "bytes": 1202
+        },
+        "fields": [
+          "timestamp",
+          "memory.used",
+          "utilization.gpu",
+          "utilization.memory"
+        ],
+        "errors": []
+      },
+      "binding": {
+        "actual_canonical_public_values": [
+          30,
+          47,
+          219,
+          233,
+          179,
+          208,
+          8,
+          106,
+          96,
+          249,
+          169,
+          49,
+          87,
+          174,
+          120,
+          114,
+          5,
+          119,
+          191,
+          193,
+          39,
+          205,
+          246,
+          92,
+          61,
+          84,
+          59,
+          188,
+          218,
+          235,
+          53,
+          38
+        ],
+        "binding": "known app.vk + independently frozen app_exe_commit + host expected public bytes",
+        "exe_bound": true,
+        "expected_file_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+        "expected_public_values": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+        "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+        "proof_bytes": 37200544,
+        "proof_sha256": "6a6b527b3f6c037ce2c4df635f0c5f3cb96f65a790bcdafc3d00c6db8e5b2198",
+        "public_values_bound": true,
+        "sdk_internal_verify_s": 3.591347248,
+        "segments": 51,
+        "verified": true
+      }
+    }
+  ]
+}

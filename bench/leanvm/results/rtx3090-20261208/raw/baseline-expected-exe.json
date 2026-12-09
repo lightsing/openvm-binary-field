@@ -1,0 +1,156 @@
+{
+  "app_config": {
+    "app_vm_config": {
+      "bigint": null,
+      "deferral": null,
+      "ecc": {
+        "supported_curves": [
+          {
+            "a": "0",
+            "b": "7",
+            "modulus": "115792089237316195423570985008687907853269984665640564039457584007908834671663",
+            "scalar": "115792089237316195423570985008687907852837564279074904382605163141518161494337",
+            "struct_name": "Secp256k1Point"
+          }
+        ]
+      },
+      "fp2": null,
+      "io": {},
+      "keccak": {},
+      "modular": {
+        "supported_moduli": [
+          "115792089237316195423570985008687907853269984665640564039457584007908834671663",
+          "115792089237316195423570985008687907852837564279074904382605163141518161494337"
+        ]
+      },
+      "pairing": null,
+      "rv32i": {},
+      "rv32m": {
+        "range_tuple_checker_sizes": [
+          256,
+          2048
+        ]
+      },
+      "sha2": null,
+      "system": {
+        "config": {
+          "max_constraint_degree": 3,
+          "memory_config": {
+            "addr_space_height": 3,
+            "addr_spaces": [
+              {
+                "layout": "Null",
+                "num_cells": 0
+              },
+              {
+                "layout": "U8",
+                "num_cells": 128
+              },
+              {
+                "layout": "U8",
+                "num_cells": 536870912
+              },
+              {
+                "layout": "U8",
+                "num_cells": 32
+              },
+              {
+                "layout": {
+                  "F": {
+                    "size": 4
+                  }
+                },
+                "num_cells": 0
+              },
+              {
+                "layout": {
+                  "F": {
+                    "size": 4
+                  }
+                },
+                "num_cells": 0
+              },
+              {
+                "layout": {
+                  "F": {
+                    "size": 4
+                  }
+                },
+                "num_cells": 0
+              },
+              {
+                "layout": {
+                  "F": {
+                    "size": 4
+                  }
+                },
+                "num_cells": 0
+              },
+              {
+                "layout": {
+                  "F": {
+                    "size": 4
+                  }
+                },
+                "num_cells": 0
+              }
+            ],
+            "decomp": 17,
+            "pointer_max_bits": 29,
+            "timestamp_max_bits": 29
+          },
+          "num_public_values": 32
+        }
+      }
+    },
+    "system_params": {
+      "l_skip": 4,
+      "log_blowup": 1,
+      "logup": {
+        "log_max_message_length": 7,
+        "max_interaction_count": 2013265921,
+        "pow_bits": 18
+      },
+      "max_constraint_degree": 3,
+      "n_stack": 20,
+      "w_stack": 2048,
+      "whir": {
+        "folding_pow_bits": 5,
+        "k": 4,
+        "mu_pow_bits": 15,
+        "proximity": "UniqueDecoding",
+        "query_phase_pow_bits": 20,
+        "rounds": [
+          {
+            "num_queries": 193
+          },
+          {
+            "num_queries": 88
+          },
+          {
+            "num_queries": 81
+          },
+          {
+            "num_queries": 81
+          }
+        ]
+      }
+    }
+  },
+  "app_exe_commit": [
+    1621306418,
+    1054196406,
+    618305974,
+    1124203657,
+    1479808715,
+    821637296,
+    1402359682,
+    1109992256
+  ],
+  "app_pk_sha256": "56a609b14339129f1c8b193a64734123875d4b58f058ec2f3b347a16310e73f9",
+  "app_vk_sha256": "0e1797556255146f2fee32a3949b661e98ec63d9d62b2e7fa5140183f48faef5",
+  "exe_sha256": "20a84dc2e6b58c9afa1fbc09a91c36c81e7fd211715b9189e064a13d3a6b5b79",
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "schema": "openvm-v2-app-exe-only/v1",
+  "source": "Sdk.app_prover(exe).app_exe_commit(); no proof read; no recursive setup"
+}

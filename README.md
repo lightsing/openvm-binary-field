@@ -1,6 +1,6 @@
 # OpenVM binary-field extension
 
-This workspace adds native characteristic-two multiplication to the OpenVM v2 CPU interpreter and BabyBear Poseidon2 prover. It supports polynomial-basis fields of degree 64 or 128 and quadratic towers over a configured degree-64 base. The initial backend is CPU-only with interpreted execution. CUDA, GPU proving, AOT, and tail-call dispatch are outside this implementation. Performance has not been benchmarked.
+This workspace adds native characteristic-two multiplication to the OpenVM v2 CPU interpreter and BabyBear Poseidon2 prover. It supports polynomial-basis fields of degree 64 or 128 and quadratic towers over a configured degree-64 base. The default backend uses CPU proving. The optional `cuda` feature adds a hybrid backend that generates binary-field traces on the CPU, uploads them, and proves with OpenVM’s CUDA engine. AOT and tail-call dispatch are outside this implementation. Performance depends on CPU trace generation, transfer, and GPU proving costs.
 
 The manifests pin OpenVM v2.0.0 to commit `15a7ab6baed03d75050dbef2bbad4b4e98fb8dba`. The lockfiles record transitive revisions, including stark-backend `16d60de724c21dcadfde7d8315a1db507e5832d7`. The repository builds independently of any other checkout.
 
@@ -24,7 +24,7 @@ Values use fixed little-endian bytes and four-byte alignment. A tower value stor
 
 Construct `BinaryVmConfig` with an ordered list of `Field` values, including the base of every tower. The constructor and deserializer reject invalid degrees, noncanonical tails or coefficients, reducible definitions, duplicate descriptors, missing bases, and lists longer than 32 fields. Degree 64 and 128 use Rabin irreducibility checks. Quadratics require `a != 0` and `Tr(b / a²) = 1` in the configured base. Literal spellings such as `27`, `0x1b`, and `0b11011` share one descriptor identity.
 
-Use `GenericSdk<DefaultStarkEngine, BinaryCpuBuilder>` with this configuration. Its transpiler combines the binary-field decoder with RV32IM and OpenVM I/O. The SDK calls `InitFileGenerator` to write `openvm_init.rs`, which the guest includes with `openvm::init!()`. The generated bindings map each canonical descriptor to its index in the configuration. See the [guest](example-guest/src/main.rs) and [SDK proof driver](extension/examples/prove.rs).
+Use `GenericSdk<BabyBearPoseidon2CpuEngine, BinaryCpuBuilder>` with this configuration. Naming the CPU engine explicitly also supports builds where the SDK’s `cuda` feature selects a different default engine. Its transpiler combines the binary-field decoder with RV32IM and OpenVM I/O. The SDK calls `InitFileGenerator` to write `openvm_init.rs`, which the guest includes with `openvm::init!()`. The generated bindings map each canonical descriptor to its index in the configuration. See the [guest](example-guest/src/main.rs) and [SDK proof driver](extension/examples/prove.rs).
 
 ## Experimental instruction ABI
 
@@ -71,7 +71,7 @@ The last command reruns only the SDK proof example and prints its authenticated 
 
 ## Validation results
 
-Formatting, the workspace build, and the all-targets check passed. All eight workspace tests passed, including the SDK example. The tests cover independent bit-serial arithmetic over random and edge operands, dense high-degree tails and nontrivial tower coefficients in the AIR, malformed configuration and instruction encodings, and in-place memory behavior. The mixed-width proof reads an eight-byte base operand ending at the heap boundary while writing an output that partially overlaps the tower input. The adversarial STARK tests reject modified input, product, quotient, output, pointer, and setup witnesses, including a quotient that compensates for a changed product bit modulo BabyBear.
+Formatting, the workspace build, and the all-targets check passed. All nine workspace tests passed, including the SDK example. The tests cover independent bit-serial arithmetic over random and edge operands, dense high-degree tails and nontrivial tower coefficients in the AIR, malformed configuration and instruction encodings, and in-place memory behavior. The mixed-width proof reads an eight-byte base operand ending at the heap boundary while writing an output that partially overlaps the tower input. The adversarial STARK tests reject modified input, product, quotient, output, pointer, and setup witnesses, including a quotient that compensates for a changed product bit modulo BabyBear.
 
 The example compiled the real RV32 guest and confirmed the custom multiply, mixed multiply, and setup opcodes after transpilation. Its unmetered and metered runs agreed. One CPU application proof verified under OpenVM's 100-bit application parameter profile, `app_params_with_100_bits_security(MAX_APP_LOG_STACKED_HEIGHT)`. That profile has upstream circuit and trace-size assumptions. The verification-key reorder and changed executable commitment were rejected.
 
@@ -83,3 +83,133 @@ The example compiled the real RV32 guest and confirmed the custom multiply, mixe
 | Mixed multiplication, constant then linear | `48827ab55d976fa0`, `150f7d66b4aedc81` |
 
 The proof exposes these values as little-endian bytes followed by eight zero bytes, for a total of 64 authenticated bytes.
+
+## Hybrid GPU backend
+
+Enable `openvm-binary-field/cuda` and use
+`GenericSdk<BabyBearPoseidon2GpuEngine, BinaryHybridGpuBuilder>`.
+This builder uses OpenVM’s GPU system and RV32IM chips. Binary-field preflight writes
+`DenseRecordArena` records. At trace-generation time each binary-field chip converts its records
+to a padded `MatrixRecordArena`, runs the existing CPU filler, transposes the resulting trace,
+and uploads the column-major matrix to the prover’s explicit CUDA stream. Empty arenas produce
+empty device contexts. The AIR, descriptor encoding, guest code, and instruction classes are shared
+with the CPU backend.
+
+The binary-field CPU filler uses the CPU component of OpenVM’s hybrid GPU range checker.
+OpenVM runs dependent chips before that range checker, which merges the CPU multiplicities with
+GPU-generated multiplicities. Its CPU counters drain through atomic swaps and its GPU buffer is
+cleared after trace generation. The hybrid extension rejects a GPU range checker that has no CPU
+component. The GPU example proves twice with the same prover instance to exercise counter reuse.
+
+CUDA types come through the pinned OpenVM re-exports, including
+`openvm_circuit::openvm_cuda_backend`. The lockfile records their stark-backend revision.
+Upstream dependency build scripts compile the system, RV32IM, range-checker, and prover kernels.
+This package uses those published build dependencies and requires no custom CUDA kernels or
+local header paths.
+
+### Compose an existing VM configuration
+
+For a configuration containing an existing `SdkVmConfig`, append the three components in the
+same order as the binary-field extension appears in the full AIR inventory.
+
+1. Extend the existing executor inventory with
+   `BinaryExecution::new(&fields, system_config)`. Its executor type is `BinaryExecutor`,
+   which supports both matrix and dense record arenas. Call `inventory.extend::<F, _, _>(&extension)`
+   with an enum that contains the original executor and `BinaryExecutor`.
+2. Call `air_inventory.start_new_extension()`, then
+   `fields.extend_circuit(&mut air_inventory)` through `VmCircuitExtension`.
+3. Construct the original configuration’s GPU chips, then call
+   `BinaryHybridGpuProverExt.extend_prover(&fields, &mut chip_inventory)`.
+   `BinaryHybridProverExt` is an alias. The CPU equivalent is
+   `BinaryCpuProverExt.extend_prover(&fields, &mut chip_inventory)`.
+
+The execution extension constructor receives the actual system configuration so bounds match
+the AIR configuration. The public prover append methods are inherent methods. The composite
+configuration must also append `BinaryTranspiler(fields.clone())` and include binary-field
+initialization in its `InitFileGenerator` output. A configuration wrapping `BinaryVmConfig`
+can delegate these steps to it, then append Keccak or other extensions.
+
+### Timing API
+
+`reset_hybrid_metrics()` clears the process-wide sample list.
+`snapshot_hybrid_metrics()` returns a clone of completed `HybridTraceMetrics` samples and supports
+`serde_json::to_string`. Reset before a run while all proof generation is idle, and take the final
+snapshot after the runner has synchronized its prover stream.
+
+Every sample identifies `prover_instance_id`, `segment_index`, `field_index`, `opcode`, and
+`operation`. A prover instance ID belongs to one invocation of the binary-field prover extension.
+Segment indices start at zero for each constructed chip and count its trace-generation calls,
+including empty arenas. One sample aggregates all operations for that chip invocation; storage grows
+with chip/segment invocations rather than instruction count. Reset between benchmark runs. Resetting samples preserves those identities and counters. Samples from
+concurrent prover instances can be distinguished by their instance IDs.
+
+| Metric | Meaning |
+| --- | --- |
+| `rows_used` | Native operations recorded before padding |
+| `width`, `height` | AIR columns and padded trace rows, with height zero for an empty arena |
+| `record_bytes` | Used dense-record payload bytes |
+| `trace_bytes` | Padded matrix bytes uploaded, equal to width × height × 4 |
+| `trace_phase_wall_ns` | Whole binary chip trace call through completed upload, including prior-stream wait |
+| `record_conversion_ns` | Host wall time for matrix allocation and dense-record conversion |
+| `cpu_tracegen_ns` | Host wall time for the CPU filler, padding, and range-check requests |
+| `row_to_column_ns` | Host wall time for the matrix transpose |
+| `pre_upload_wait_ns` | Stream synchronization before starting the upload timer |
+| `completed_h2d_ns` | Blocking host wall time from transfer initiation through completed upload |
+
+The pinned upload helper synchronizes its stream before returning, and the hybrid chip explicitly
+synchronizes again before closing the measurement. `completed_h2d_ns` includes device allocation,
+host staging, submission, and completion overhead. Prior queued stream work is accounted for by
+`pre_upload_wait_ns`. Other chips can enqueue work on the shared stream after that initial wait;
+such work can also extend `completed_h2d_ns`. This is blocking wall time through upload completion,
+not pure H2D copy time. No CUDA-event copy interval is currently recorded.
+
+These samples cover binary-field work. They exclude system and RV32 trace generation, range-checker
+trace generation, executable commitments, and the GPU engine’s proof phase. Summing per-chip times
+gives sums of wall intervals, which can overlap across concurrent provers. For a proof-phase
+measurement the external runner must synchronize the engine stream immediately before and after
+`engine.prove(...)`; timing `AppProver::prove` also includes execution and trace generation.
+
+### CUDA validation
+
+A Linux CUDA toolkit and compatible NVIDIA driver are required. Use `nightly-2026-01-18`
+for the CUDA host build and guest build. The locked CPU workspace also passed all-targets checking
+with this host toolchain (`rustc 1.94.0-nightly`, commit `fe98ddcfc`). The following release-mode
+CUDA tests passed on the remote Linux host; run them from the repository root:
+
+```sh
+RAYON_NUM_THREADS=6 RUST_TEST_THREADS=1 cargo +nightly-2026-01-18 test --release --locked -j6 \
+  -p openvm-binary-field --features cuda --lib \
+  dense_records_match_matrix_trace_and_range_counts -- --nocapture
+RAYON_NUM_THREADS=6 RUST_TEST_THREADS=1 cargo +nightly-2026-01-18 test --release --locked -j6 \
+  -p openvm-binary-field --features cuda --example prove_gpu -- --nocapture
+```
+
+The dense-record compatibility test compares the filled CPU traces and range-check counts for setup,
+64-bit multiplication, polynomial 128-bit multiplication, quadratic multiplication, and mixed
+multiplication, including padding and in-place operands. With CUDA enabled it also uploads and
+downloads every trace and compares every field element. The GPU example verifies two application
+proofs on the CPU with the expected executable commitment and known public bytes. It also checks
+the timing samples and rejects a reordered field configuration and a different executable.
+
+Local CPU validation passed with the hybrid implementation present: formatting, all-targets checking
+on Rust 1.96.1 and nightly January 18, and all nine tests including the CPU application proof.
+CUDA execution was validated separately on a Ryzen 9 5950X host with an NVIDIA RTX 3090,
+CUDA 12.9.1, NVIDIA driver 595.91.07, and `nightly-2026-01-18`.
+
+The integration runner reported both CUDA tests above passing. The dense-record test passed
+CPU/GPU matrix round-trip equality and range-count comparisons; its release build took 2 minutes
+22 seconds. The GPU example produced two successful proofs using the same prover instance, with
+CPU verification under the known verification key, expected executable commitment, and expected
+public values. The changed-executable and reordered-configuration checks also passed. It emitted
+14 metric samples covering setup and all four arithmetic cases over both invocations, with positive
+completed-upload timings. These proofs use the same 100-bit application parameter profile as the
+CPU example. The downloaded archive passed SHA verification. The passing
+[dense-record CUDA test log](bench/leanvm/results/rtx3090-20261208/raw/cuda-dense-test.log) and
+[two-proof GPU smoke log](bench/leanvm/results/rtx3090-20261208/raw/cuda-proof-smoke.log)
+are archived with the benchmark results.
+
+The standalone [LeanVM benchmark](bench/leanvm/README.md) documents composition with the original
+SDK extensions and the comparison procedure. Its [local validation report](bench/leanvm/LOCAL-RESULTS.md)
+records preflight and CPU metering results. The [RTX 3090 GPU comparison report](bench/leanvm/results/rtx3090-20261208/REPORT.md)
+records three verified N128 comparison pairs, direct leanSPHINCS and ECDSA controls, and the
+CPU trace-generation, upload, memory-commitment, and GPU proof-phase measurements.

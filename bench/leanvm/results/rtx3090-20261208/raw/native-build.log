@@ -1,0 +1,368 @@
+warning: unused field `rust-version` in `workspace.package`
+ --> Cargo.toml:8:1
+  |
+8 | rust-version = "1.90"
+  | ^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: workspace (manifest) generated 1 warning
+    Updating git repository `https://github.com/alloy-rs/core`
+    Updating crates.io index
+    Updating git repository `https://github.com/leanEthereum/leanVM`
+ Downloading crates ...
+  Downloaded allocator-api2 v0.2.22
+  Downloaded alloy-eip2124 v0.2.0
+  Downloaded alloy-eip2930 v0.2.4
+  Downloaded alloy-eip7702 v0.6.4
+  Downloaded bitcoin-internals v0.7.0
+  Downloaded ark-ff v0.5.0
+  Downloaded ark-serialize v0.5.0
+  Downloaded chacha20 v0.10.2
+  Downloaded ark-ff-macros v0.3.0
+  Downloaded ark-serialize v0.3.0
+  Downloaded alloy-tx-macros v1.8.3
+  Downloaded proc-macro-crate v3.5.0
+  Downloaded primitive-types v0.12.2
+  Downloaded cfg-if v1.0.5
+  Downloaded cfg_aliases v0.2.2
+  Downloaded core_detect v1.0.0
+  Downloaded ark-serialize-derive v0.6.0
+  Downloaded proc-macro2 v1.0.107
+  Downloaded ark-ff-asm v0.3.0
+  Downloaded rfc6979 v0.4.0
+  Downloaded itoa v1.0.19
+  Downloaded crc v3.4.0
+  Downloaded alloy-rlp-derive v0.3.17
+  Downloaded ruint-macro v1.2.1
+  Downloaded block-buffer v0.12.2
+  Downloaded enum-ordinalize-derive v4.4.2
+  Downloaded impl-codec v0.6.0
+  Downloaded equivalent v1.0.3
+  Downloaded ark-ff-macros v0.5.0
+  Downloaded fastrlp v0.4.0
+  Downloaded enum-ordinalize v4.4.2
+  Downloaded rustc_version v0.3.3
+  Downloaded cpufeatures v0.3.1
+  Downloaded darling_macro v0.24.1
+  Downloaded crypto-common v0.2.2
+  Downloaded powerfmt v0.2.1
+  Downloaded ref-cast v1.0.27
+  Downloaded fixed-hash v0.8.0
+  Downloaded rustc-hex v2.1.0
+  Downloaded konst_macro_rules v0.2.19
+  Downloaded rlp v0.5.2
+  Downloaded ark-ff-asm v0.5.0
+  Downloaded parity-scale-codec-derive v3.7.5
+  Downloaded digest v0.9.0
+  Downloaded time-core v0.1.9
+  Downloaded darling_macro v0.23.0
+  Downloaded fastrlp v0.3.1
+  Downloaded ref-cast-impl v1.0.27
+  Downloaded ark-ff-macros v0.6.0
+  Downloaded autocfg v1.5.1
+  Downloaded rand_core v0.9.5
+  Downloaded psm v0.1.32
+  Downloaded rustversion v1.0.23
+  Downloaded rand_core v0.10.1
+  Downloaded zeroize_derive v1.5.0
+  Downloaded ark-ff-asm v0.6.0
+  Downloaded hex-literal v1.1.0
+  Downloaded rustc-hash v2.1.4
+  Downloaded zeroize v1.9.2
+  Downloaded pest_stack_guard v1.0.1
+  Downloaded toml_datetime v1.1.3+spec-1.1.0
+  Downloaded uint v0.9.5
+  Downloaded num-conv v0.2.2
+  Downloaded rand_xorshift v0.5.0
+  Downloaded zmij v1.0.23
+  Downloaded spki v0.7.3
+  Downloaded alloy-serde v1.8.3
+  Downloaded num-integer v0.1.47
+  Downloaded alloy-rlp v0.3.17
+  Downloaded quote v1.0.47
+  Downloaded semver v0.11.0
+  Downloaded unarray v0.1.4
+  Downloaded stacker v0.1.25
+  Downloaded digest v0.11.3
+  Downloaded semver-parser v0.10.3
+  Downloaded ark-std v0.6.0
+  Downloaded shlex v2.0.1
+  Downloaded bitcoin-io v0.1.101
+  Downloaded deranged v0.5.9
+  Downloaded foldhash v0.2.0
+  Downloaded thiserror v2.0.21
+  Downloaded base64ct v1.8.3
+  Downloaded bs58 v0.5.1
+  Downloaded hex-conservative v0.2.3
+  Downloaded keccak-asm v0.1.9
+  Downloaded pkcs8 v0.10.2
+  Downloaded thiserror-impl v2.0.21
+  Downloaded either v1.19.0
+  Downloaded keccak v0.2.2
+  Downloaded arrayvec v0.7.9
+  Downloaded crc-catalog v2.5.0
+  Downloaded fixed-cache v0.1.11
+  Downloaded ucd-trie v0.1.8
+  Downloaded generic-array v0.14.9
+  Downloaded pin-project-lite v0.2.19
+  Downloaded semver v1.0.28
+  Downloaded byteorder v1.5.1
+  Downloaded serde_with_macros v3.25.0
+  Downloaded alloy-eip7928 v0.3.7
+  Downloaded valuable v0.1.1
+  Downloaded const_format_proc_macros v0.2.37
+  Downloaded auto_impl v1.4.0
+  Downloaded toml_parser v1.1.7+spec-1.1.0
+  Downloaded impl-trait-for-tuples v0.2.3
+  Downloaded ark-serialize v0.6.0
+  Downloaded smallvec v1.16.6
+  Downloaded nybbles v0.4.9
+  Downloaded time-macros v0.2.32
+  Downloaded ark-std v0.5.0
+  Downloaded ark-ff v0.3.0
+  Downloaded bitcoin-consensus-encoding v1.3.0
+  Downloaded iana-time-zone v0.1.65
+  Downloaded serde_derive v1.0.229
+  Downloaded tinyvec v1.13.3
+  Downloaded hex-conservative v1.3.0
+  Downloaded ark-std v0.3.0
+  Downloaded hybrid-array v0.4.15
+  Downloaded convert_case v0.10.0
+  Downloaded educe v0.6.0
+  Downloaded ar_archive_writer v0.5.5
+  Downloaded borsh-derive v1.9.0
+  Downloaded find-msvc-tools v0.1.17
+  Downloaded darling v0.23.0
+  Downloaded log v0.4.35
+  Downloaded once_cell v1.21.4
+  Downloaded bitcoin_hashes v0.14.101
+  Downloaded getrandom v0.4.4
+  Downloaded parity-scale-codec v3.7.5
+  Downloaded darling v0.24.1
+  Downloaded getrandom v0.2.17
+  Downloaded bitflags v2.13.2
+  Downloaded getrandom v0.3.4
+  Downloaded hmac v0.12.1
+  Downloaded const-hex v1.20.0
+  Downloaded unicode-ident v1.0.27
+  Downloaded serde_core v1.0.229
+  Downloaded safe_arch v0.7.4
+  Downloaded bytemuck v1.25.2
+  Downloaded bytes v1.12.2
+  Downloaded alloy-trie v0.9.9
+  Downloaded const_format v0.2.37
+  Downloaded konst v0.2.20
+  Downloaded rapidhash v4.5.1
+  Downloaded darling_core v0.23.0
+  Downloaded hashbrown v0.17.2
+  Downloaded darling_core v0.24.1
+  Downloaded secp256k1 v0.31.1
+  Downloaded ark-ff v0.6.0
+  Downloaded k256 v0.13.4
+  Downloaded serde v1.0.229
+  Downloaded secp256k1 v0.30.0
+  Downloaded toml_edit v0.25.21+spec-1.1.0
+  Downloaded base64 v0.23.1
+  Downloaded indexmap v2.14.2
+  Downloaded schemars v1.2.3
+  Downloaded unicode-segmentation v1.13.3
+  Downloaded memchr v2.8.4
+  Downloaded rand v0.8.8
+  Downloaded num-bigint v0.4.8
+  Downloaded rand v0.9.5
+  Downloaded rand v0.10.4
+  Downloaded wide v0.7.33
+  Downloaded alloy-consensus v1.8.2
+  Downloaded jiff-core v0.1.8
+  Downloaded itertools v0.13.0
+  Downloaded cc v1.13.0
+  Downloaded borsh v1.9.0
+  Downloaded jiff-core v1.1.0
+  Downloaded libm v0.2.16
+  Downloaded bitvec v1.1.1
+  Downloaded chrono v0.4.45
+  Downloaded ruint v1.21.1
+  Downloaded proptest v1.12.0
+  Downloaded pest v2.9.7
+  Downloaded alloy-eips v1.8.3
+  Downloaded blst v0.3.17
+  Downloaded serde_json v1.0.157
+  Downloaded winnow v1.0.5
+  Downloaded serde_with v3.25.0
+  Downloaded jiff v0.2.46
+  Downloaded syn v2.0.119
+  Downloaded time v0.3.55
+  Downloaded syn v3.0.10
+  Downloaded zerocopy v0.8.66
+  Downloaded regex-syntax v0.8.12
+  Downloaded object v0.39.1
+  Downloaded sha3-asm v0.1.9
+  Downloaded c-kzg v2.1.8
+  Downloaded sha3 v0.11.0
+  Downloaded jiff v1.1.0
+  Downloaded libc v0.2.191
+  Downloaded secp256k1-sys v0.11.0
+  Downloaded secp256k1-sys v0.10.1
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling libc v0.2.191
+   Compiling typenum v1.20.1
+   Compiling zeroize v1.9.2
+   Compiling version_check v0.9.5
+   Compiling once_cell v1.21.4
+   Compiling cfg-if v1.0.5
+   Compiling const-oid v0.9.6
+   Compiling subtle v2.6.1
+   Compiling generic-array v0.14.9
+   Compiling der v0.7.10
+   Compiling autocfg v1.5.1
+   Compiling keccak256 v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling base16ct v0.2.0
+   Compiling syn v2.0.119
+   Compiling syn v3.0.10
+   Compiling getrandom v0.2.17
+   Compiling hybrid-array v0.4.15
+   Compiling rand_core v0.6.4
+   Compiling ff v0.13.1
+   Compiling crypto-common v0.1.6
+   Compiling block-buffer v0.10.4
+   Compiling spki v0.7.3
+   Compiling digest v0.10.7
+   Compiling pkcs8 v0.10.2
+   Compiling group v0.13.0
+   Compiling hmac v0.12.1
+   Compiling crypto-bigint v0.5.5
+   Compiling sec1 v0.7.3
+   Compiling rfc6979 v0.4.0
+   Compiling signature v2.2.0
+   Compiling tracing-core v0.1.36
+   Compiling arrayvec v0.7.9
+   Compiling unicode-segmentation v1.13.3
+   Compiling verifier v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling pin-project-lite v0.2.19
+   Compiling bytes v1.12.2
+   Compiling ruint v1.21.1
+   Compiling convert_case v0.10.0
+   Compiling elliptic-curve v0.13.8
+   Compiling ecdsa v0.16.9
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.2
+   Compiling ruint-macro v1.2.1
+   Compiling zerocopy v0.8.66
+   Compiling paste v1.0.15
+   Compiling unicode-xid v0.2.6
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling digest v0.11.3
+   Compiling keccak v0.2.2
+   Compiling itoa v1.0.19
+   Compiling foldhash v0.2.0
+   Compiling cpufeatures v0.3.1
+   Compiling const-hex v1.20.0
+   Compiling hashbrown v0.17.2
+   Compiling sha3 v0.11.0
+   Compiling k256 v0.13.4
+   Compiling alloy-rlp-derive v0.3.17
+   Compiling tracing-attributes v0.1.31
+   Compiling derive_more-impl v2.1.1
+   Compiling alloy-rlp v0.3.17
+   Compiling tracing v0.1.44
+   Compiling fiat_shamir_prover v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling num-traits v0.2.19
+   Compiling rustversion v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling radium v0.7.0
+   Compiling thiserror v2.0.21
+   Compiling thiserror-impl v2.0.21
+   Compiling serde v1.0.229
+   Compiling num-integer v0.1.47
+   Compiling tap v1.0.1
+   Compiling allocator-api2 v0.2.22
+   Compiling heck v0.5.0
+   Compiling equivalent v1.0.3
+   Compiling foldhash v0.1.5
+   Compiling strum_macros v0.26.4
+   Compiling hashbrown v0.15.5
+   Compiling wyz v0.5.1
+   Compiling openvm-custom-insn v0.1.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling ppv-lite86 v0.2.21
+   Compiling derive_more v2.1.1
+   Compiling serde_derive v1.0.229
+   Compiling alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6)
+   Compiling rand_chacha v0.3.1
+   Compiling openvm-macros-common v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling bytemuck v1.25.2
+   Compiling funty v2.0.0
+   Compiling rand v0.8.8
+   Compiling openvm-rv32im-guest v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling lru v0.12.5
+   Compiling ident_case v1.0.1
+   Compiling bitvec v1.1.1
+   Compiling either v1.19.0
+   Compiling stable_parallel v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling strsim v0.11.1
+   Compiling num-bigint v0.4.8
+   Compiling darling_core v0.23.0
+   Compiling stable_primitives v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling isa v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling num-modular v0.5.1
+   Compiling crunchy v0.2.4
+   Compiling crc-catalog v2.5.0
+   Compiling experimental_parallel v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling crc v3.4.0
+   Compiling num-prime v0.4.4
+   Compiling stable_pcs v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling experimental_primitives v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling serde-big-array v0.5.1
+   Compiling openvm-platform v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling openvm-algebra-complex-macros v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling openvm-algebra-moduli-macros v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling darling_macro v0.23.0
+   Compiling smallvec v1.16.6
+   Compiling tiny-keccak v2.0.2
+   Compiling darling v0.23.0
+   Compiling nybbles v0.4.9
+   Compiling openvm v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling experimental_pcs v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling alloy-eip2124 v0.2.0
+   Compiling alloy-eip2930 v0.2.4
+   Compiling alloy-eip7928 v0.3.7
+   Compiling alloy-eip7702 v0.6.4
+   Compiling safe_arch v0.7.4
+   Compiling openvm-algebra-guest v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling openvm-ecc-sw-macros v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling auto_impl v1.4.0
+   Compiling wide v0.7.33
+   Compiling openvm-ecc-guest v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling alloy-eips v1.8.3
+   Compiling alloy-trie v0.9.9
+   Compiling alloy-tx-macros v1.8.3
+   Compiling experimental_keccak_gkr v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling stable_keccak_gkr v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_sphincs v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_xmss v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling hex-literal v1.1.0
+   Compiling zmij v1.0.23
+   Compiling claims v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling stable_lean_vm_core v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling k256 v0.13.4 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+   Compiling experimental_lean_vm_core v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling alloy-consensus v1.8.2
+   Compiling lean-sphincs v0.1.0 (/root/openvm-leanSPHINCS/vendor/lean-sphincs)
+   Compiling v2-native-keccakf v0.1.0 (/root/openvm-leanSPHINCS/v2-bench/native-keccakf)
+   Compiling lean_da v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling zkdsl_compiler v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling serde_json v1.0.157
+   Compiling leanvm-v2-verifier v0.1.0 (/root/openvm-leanSPHINCS/v2-bench/vendor/verifier)
+   Compiling v2-auth-core v0.1.0 (/root/openvm-leanSPHINCS/v2-bench/auth-core)
+   Compiling experimental_dispatch v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_vrf v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling memchr v2.8.4
+   Compiling v2-bench-adapter v0.1.0 (/root/openvm-leanSPHINCS/v2-bench/adapter)
+   Compiling aggregation v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_vm v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling hex v0.4.3
+   Compiling v2-bench-host v0.1.0 (/root/openvm-leanSPHINCS/v2-bench/host)
+    Finished `release` profile [optimized] target(s) in 51.76s

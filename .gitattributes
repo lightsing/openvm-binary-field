@@ -1,0 +1,3 @@
+# Preserve patch and evidence bytes, including intentional whitespace and line endings.
+bench/leanvm/native-field.patch -text -whitespace
+bench/leanvm/results/**/raw/** -text -whitespace

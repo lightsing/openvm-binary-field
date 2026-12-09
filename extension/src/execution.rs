@@ -3,9 +3,9 @@ use std::borrow::{Borrow, BorrowMut};
 use openvm_binary_field_model::{Field, Operation, DESCRIPTOR_BYTES};
 use openvm_circuit::{
     arch::{
-        E2PreCompute, ExecuteFunc, ExecutionCtxTrait, ExecutionError, InterpreterExecutor,
-        InterpreterMeteredExecutor, MatrixRecordArena, MeteredExecutionCtxTrait, PreflightExecutor,
-        StaticProgramError, VmExecState, VmStateMut,
+        E2PreCompute, EmptyMultiRowLayout, ExecuteFunc, ExecutionCtxTrait, ExecutionError,
+        InterpreterExecutor, InterpreterMeteredExecutor, MeteredExecutionCtxTrait,
+        PreflightExecutor, RecordArena, StaticProgramError, VmExecState, VmStateMut,
     },
     system::memory::online::{GuestMemory, TracingMemory},
 };
@@ -260,10 +260,13 @@ unsafe fn execute_metered_impl<F: PrimeField32, Ctx: MeteredExecutionCtxTrait>(
     execute_runtime(args.data, state)
 }
 
-impl<F: PrimeField32> PreflightExecutor<F> for BinaryExecutor {
+impl<F: PrimeField32, RA> PreflightExecutor<F, RA> for BinaryExecutor
+where
+    for<'a> RA: RecordArena<'a, EmptyMultiRowLayout, &'a mut Record>,
+{
     fn execute(
         &self,
-        state: VmStateMut<F, TracingMemory, MatrixRecordArena<F>>,
+        state: VmStateMut<F, TracingMemory, RA>,
         instruction: &Instruction<F>,
     ) -> Result<(), ExecutionError> {
         let precompute = self.0.decode(*state.pc, instruction)?;
@@ -294,7 +297,7 @@ impl<F: PrimeField32> PreflightExecutor<F> for BinaryExecutor {
             let (prev, data) = writes.next().unwrap();
             tracing_write(state.memory, RV32_MEMORY_AS, ptr, bytes, prev, data);
         });
-        *state.ctx.alloc_single_row().borrow_mut() = record;
+        *state.ctx.alloc(EmptyMultiRowLayout::default()) = record;
         *state.pc = state.pc.wrapping_add(DEFAULT_PC_STEP);
         Ok(())
     }

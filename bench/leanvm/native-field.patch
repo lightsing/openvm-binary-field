@@ -1,0 +1,211 @@
+--- a/v2-bench/Cargo.toml
++++ b/v2-bench/Cargo.toml
+@@ -1,6 +1,6 @@
+ [workspace]
+-members = ["auth-core", "native-keccakf", "vendor/verifier", "adapter", "host", "guest"]
+-default-members = ["host", "adapter", "vendor/verifier", "native-keccakf", "auth-core"]
++members = ["auth-core", "native-keccakf", "vendor/verifier", "adapter", "guest", "vendor/lean-sphincs"]
++default-members = ["adapter", "vendor/verifier", "native-keccakf", "auth-core"]
+ resolver = "3"
+ 
+ [workspace.package]
+@@ -9,8 +9,10 @@
+ license = "MIT OR Apache-2.0"
+ 
+ [workspace.dependencies]
++openvm-binary-field-guest = { path = "../../../../../guest" }
++wide = { version = "=0.7.33", default-features = false }
+ alloy-primitives = { git = "https://github.com/alloy-rs/core", rev = "70a63bd609da78dcf03e593ae772fec883ce7768", default-features = false }
+-lean-sphincs = { path = "../vendor/lean-sphincs", default-features = false }
++lean-sphincs = { path = "vendor/lean-sphincs", default-features = false }
+ serde = { version = "1", features = ["derive"] }
+ serde_json = "1"
+ openvm = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+@@ -23,6 +25,10 @@
+ [patch.crates-io]
+ alloy-primitives = { git = "https://github.com/alloy-rs/core", rev = "70a63bd609da78dcf03e593ae772fec883ce7768" }
+ 
++[workspace.lints.rust]
++missing_docs = "warn"
++unreachable_pub = "warn"
++
+ [profile.release]
+ lto = "thin"
+ codegen-units = 1
+--- a/v2-bench/guest/Cargo.toml
++++ b/v2-bench/guest/Cargo.toml
+@@ -4,6 +4,9 @@
+ edition.workspace = true
+ license.workspace = true
+ publish = false
++
++[features]
++native-binary = ["leanvm-leaf-adapter/native-binary", "dep:openvm-binary-field-guest"]
+ 
+ [dependencies]
+ auth-core = { path = "../auth-core", package = "v2-auth-core" }
+@@ -18,3 +21,4 @@
+ 
+ [target.'cfg(target_os = "zkvm")'.dependencies]
+ alloy-primitives = { workspace = true, features = ["native-keccak"] }
++openvm-binary-field-guest = { workspace = true, optional = true }
+--- a/v2-bench/adapter/Cargo.toml
++++ b/v2-bench/adapter/Cargo.toml
+@@ -5,6 +5,9 @@
+ license.workspace = true
+ publish = false
+ 
++[features]
++native-binary = ["leanvm-portable-verifier/native-binary"]
++
+ [dependencies]
+ leanvm-portable-verifier = { path = "../vendor/verifier", package = "leanvm-v2-verifier" }
+ alloy-primitives.workspace = true
+--- a/v2-bench/vendor/verifier/Cargo.toml
++++ b/v2-bench/vendor/verifier/Cargo.toml
+@@ -4,6 +4,12 @@
+ edition = "2024"
+ license = "MIT OR Apache-2.0"
+ publish = false
++[features]
++native-binary = ["dep:openvm-binary-field-guest"]
++
++[target.'cfg(target_os = "zkvm")'.dependencies]
++openvm-binary-field-guest = { workspace = true, optional = true }
++
+ [dependencies]
+ alloy-primitives.workspace = true
+ native-keccakf = { path = "../../native-keccakf", package = "v2-native-keccakf" }
+--- a/v2-bench/guest/src/main.rs
++++ b/v2-bench/guest/src/main.rs
+@@ -7,6 +7,13 @@
+     openvm::platform as openvm_platform, openvm_algebra_guest::IntMod, openvm_k256::Secp256k1Point,
+ };
+ openvm::init!();
++
++// Field IDs must match the host VM configuration, K first and E second.
++#[cfg(all(feature = "native-binary", target_os = "zkvm"))]
++openvm_binary_field_guest::binary_field_init! {
++    "01000000000000001b0000000000000000000000000000000000000000000000",
++    "03000000000000001b0000000000000001000000000000000200000000000000",
++}
+ fn main() {
+     let witness = openvm::io::read_vec();
+     if witness == b"V2KF" {
+--- a/v2-bench/vendor/verifier/src/field.rs
++++ b/v2-bench/vendor/verifier/src/field.rs
+@@ -2,11 +2,45 @@
+ 
+ use std::iter::{self, Product, Sum};
+ use std::ops::{Add, AddAssign, Mul, MulAssign};
++
++#[cfg(all(feature = "native-binary", target_os = "zkvm"))]
++mod native {
++    use openvm_binary_field_guest::{binary_extension_declare, binary_field_declare};
++
++    use super::{E, K};
++
++    binary_field_declare! { struct NativeK { degree: 64, tail: 0x1b } }
++    binary_extension_declare! {
++        struct NativeE { base: NativeK, tail: 0x1b, coefficients: [1, 2, 1] }
++    }
++
++    fn pack(e: E) -> NativeE {
++        NativeE::from_bits(u128::from(e.c0) | (u128::from(e.c1) << 64))
++    }
++
++    fn unpack(e: NativeE) -> E {
++        let bits = e.to_bits();
++        E::new(bits as u64, (bits >> 64) as u64)
++    }
++
++    pub(super) fn mul_k(lhs: K, rhs: K) -> K {
++        K(NativeK::from_bits(u128::from(lhs.0)).mul(&NativeK::from_bits(u128::from(rhs.0))).to_bits() as u64)
++    }
++
++    pub(super) fn mul_e(lhs: E, rhs: E) -> E {
++        unpack(pack(lhs).mul(&pack(rhs)))
++    }
++
++    pub(super) fn mul_ek(lhs: E, rhs: K) -> E {
++        unpack(pack(lhs).mul_base(&NativeK::from_bits(u128::from(rhs.0))))
++    }
++}
+ 
+ /// The low 64 bits of a 64x64 carry-less product, by integer multiplication: with both operands split into the four
+ /// classes of their bit positions mod 4, a coefficient below bit 60 sums at most 15 bits, so its carries stay below
+ /// the next bit of its class. One at bit 60 or above may sum 16, whose carry lands past bit 63. Masking each class
+ /// product to its own bits then leaves the parities.
++#[cfg(not(all(feature = "native-binary", target_os = "zkvm")))]
+ const fn clmul_low(a: u64, b: u64) -> u64 {
+     const M0: u64 = 0x1111_1111_1111_1111;
+     const M1: u64 = M0 << 1;
+@@ -22,6 +56,7 @@
+ }
+ 
+ /// 64x64 carry-less product: the high half is the low half of the bit-reversed operands' product, reversed back.
++#[cfg(not(all(feature = "native-binary", target_os = "zkvm")))]
+ const fn clmul(a: u64, b: u64) -> u128 {
+     let low = clmul_low(a, b);
+     let high = clmul_low(a.reverse_bits(), b.reverse_bits()).reverse_bits() >> 1;
+@@ -48,6 +83,7 @@
+     lo ^ v ^ (v << 1) ^ (v << 3) ^ (v << 4)
+ }
+ 
++#[cfg(not(all(feature = "native-binary", target_os = "zkvm")))]
+ const fn base_mul(left: u64, right: u64) -> u64 {
+     reduce(clmul(left, right))
+ }
+@@ -103,7 +139,14 @@
+ impl Mul for K {
+     type Output = Self;
+     fn mul(self, rhs: Self) -> Self {
+-        Self(base_mul(self.0, rhs.0))
++        #[cfg(all(feature = "native-binary", target_os = "zkvm"))]
++        {
++            native::mul_k(self, rhs)
++        }
++        #[cfg(not(all(feature = "native-binary", target_os = "zkvm")))]
++        {
++            Self(base_mul(self.0, rhs.0))
++        }
+     }
+ }
+ 
+@@ -193,17 +236,31 @@
+     type Output = Self;
+     /// Karatsuba: three base products, then y^2 = x y + 1 folds `a1 b1 y^2` back, the x a one-bit shift.
+     fn mul(self, rhs: Self) -> Self {
+-        let (a, b) = (self, rhs);
+-        let (p0, p1) = (clmul(a.c0, b.c0), clmul(a.c1, b.c1));
+-        let middle = clmul(a.c0 ^ a.c1, b.c0 ^ b.c1) ^ p0 ^ p1;
+-        Self::new(reduce(p0 ^ p1), reduce(middle ^ p1 << 1))
++        #[cfg(all(feature = "native-binary", target_os = "zkvm"))]
++        {
++            native::mul_e(self, rhs)
++        }
++        #[cfg(not(all(feature = "native-binary", target_os = "zkvm")))]
++        {
++            let (a, b) = (self, rhs);
++            let (p0, p1) = (clmul(a.c0, b.c0), clmul(a.c1, b.c1));
++            let middle = clmul(a.c0 ^ a.c1, b.c0 ^ b.c1) ^ p0 ^ p1;
++            Self::new(reduce(p0 ^ p1), reduce(middle ^ p1 << 1))
++        }
+     }
+ }
+ 
+ impl Mul<K> for E {
+     type Output = Self;
+     fn mul(self, rhs: K) -> Self {
+-        Self::new(base_mul(self.c0, rhs.0), base_mul(self.c1, rhs.0))
++        #[cfg(all(feature = "native-binary", target_os = "zkvm"))]
++        {
++            native::mul_ek(self, rhs)
++        }
++        #[cfg(not(all(feature = "native-binary", target_os = "zkvm")))]
++        {
++            Self::new(base_mul(self.c0, rhs.0), base_mul(self.c1, rhs.0))
++        }
+     }
+ }
+ 

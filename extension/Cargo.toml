@@ -7,6 +7,15 @@ rust-version.workspace = true
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("aot", "tco"))'] }
 
+[features]
+default = []
+cuda = [
+    "openvm-circuit/cuda",
+    "openvm-circuit-primitives/cuda",
+    "openvm-rv32im-circuit/cuda",
+    "openvm-sdk/cuda",
+]
+
 [dependencies]
 derive_more = { version = "2", features = ["from"] }
 openvm-binary-field-model = { workspace = true, features = ["serde"] }
@@ -31,3 +40,8 @@ serde_json = "1"
 [[example]]
 name = "prove"
 test = true
+
+[[example]]
+name = "prove_gpu"
+test = true
+required-features = ["cuda"]

@@ -6,14 +6,18 @@ use openvm_build::GuestOptions;
 use openvm_circuit::{
     arch::ContinuationVmProof,
     openvm_stark_sdk::{
-        config::{app_params_with_100_bits_security, MAX_APP_LOG_STACKED_HEIGHT},
+        config::{
+            app_params_with_100_bits_security,
+            baby_bear_poseidon2::BabyBearPoseidon2CpuEngine as CpuEngine,
+            MAX_APP_LOG_STACKED_HEIGHT,
+        },
         openvm_stark_backend::p3_field::PrimeField32,
     },
 };
 use openvm_sdk::{
     config::{AggregationSystemParams, AppConfig},
     prover::verify_app_proof_with_expected_exe_commit,
-    DefaultStarkEngine, GenericSdk, StdIn, SC,
+    GenericSdk, StdIn, SC,
 };
 
 fn checked_public_values(proof: &ContinuationVmProof<SC>) -> Result<Vec<u8>> {
@@ -32,7 +36,7 @@ fn run() -> Result<()> {
     let mut config = BinaryVmConfig::new(vec![base, poly, quad])?;
     *config.as_mut() = config.as_ref().clone().with_public_values(64);
     let app_params = app_params_with_100_bits_security(MAX_APP_LOG_STACKED_HEIGHT);
-    type Sdk = GenericSdk<DefaultStarkEngine, BinaryCpuBuilder>;
+    type Sdk = GenericSdk<CpuEngine, BinaryCpuBuilder>;
     let sdk = Sdk::new(
         AppConfig::new(config.clone(), app_params.clone()),
         AggregationSystemParams::default(),
@@ -84,11 +88,7 @@ fn run() -> Result<()> {
         proof.per_segment.len() == 1,
         "expected one CPU proof segment"
     );
-    verify_app_proof_with_expected_exe_commit::<DefaultStarkEngine>(
-        &vk,
-        &proof,
-        Some(expected_commit),
-    )?;
+    verify_app_proof_with_expected_exe_commit::<CpuEngine>(&vk, &proof, Some(expected_commit))?;
     ensure!(
         checked_public_values(&proof)? == expected,
         "unexpected authenticated public values"
@@ -103,12 +103,8 @@ fn run() -> Result<()> {
         "executable commitment did not change"
     );
     ensure!(
-        verify_app_proof_with_expected_exe_commit::<DefaultStarkEngine>(
-            &vk,
-            &proof,
-            Some(changed_commit),
-        )
-        .is_err(),
+        verify_app_proof_with_expected_exe_commit::<CpuEngine>(&vk, &proof, Some(changed_commit),)
+            .is_err(),
         "proof verified against another executable"
     );
 
@@ -131,7 +127,7 @@ fn run() -> Result<()> {
     );
     let (_, wrong_vk) = wrong_sdk.app_keygen();
     ensure!(
-        verify_app_proof_with_expected_exe_commit::<DefaultStarkEngine>(
+        verify_app_proof_with_expected_exe_commit::<CpuEngine>(
             &wrong_vk,
             &proof,
             Some(expected_commit),

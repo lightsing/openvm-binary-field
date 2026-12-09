@@ -1,0 +1,39 @@
+{
+  "budget_usd": 20,
+  "instances": [
+    {
+      "instance_id": 64877015,
+      "result": "launch_failed",
+      "started_utc": "2026-12-09T05:12:17.902123+00:00",
+      "confirmed_absent_utc": "2026-12-09T05:17:36.317570+00:00",
+      "quoted_hourly_usd_including_disk": 0.2537037037037037,
+      "elapsed_seconds": 318.415447,
+      "elapsed_time_quote_estimate_usd": 0.02243977172788066
+    },
+    {
+      "instance_id": 64877593,
+      "result": "launch_stalled",
+      "started_utc": "2026-12-09T05:17:36.670532+00:00",
+      "confirmed_absent_utc": "2026-12-09T05:31:01.472789+00:00",
+      "quoted_hourly_usd_including_disk": 0.2803703703703704,
+      "elapsed_seconds": 804.802257,
+      "elapsed_time_quote_estimate_usd": 0.06267852968611111
+    },
+    {
+      "instance_id": 64878948,
+      "result": "completed",
+      "started_utc": "2026-12-09T05:30:49.753809+00:00",
+      "confirmed_absent_utc": "2026-12-09T06:25:42.152670+00:00",
+      "quoted_hourly_usd_including_disk": 0.22777777777777775,
+      "elapsed_seconds": 3292.398861,
+      "elapsed_time_quote_estimate_usd": 0.2083153600324074
+    }
+  ],
+  "elapsed_time_quote_estimate_usd": 0.29343366144639915,
+  "observed_account_credit_decrease_usd": 0.2297624551000581,
+  "credit_observation_utc": "2026-12-09T06:27:25.285723+00:00",
+  "account_observation_note": "Account credit change observed before rental and after cleanup; charges may settle later. This is not a final invoice.",
+  "quote_estimate_note": "Elapsed wall time from rental start through confirmed absence, multiplied by the quoted hourly rate including disk. Includes loading time; excludes network-transfer charges and billing-state adjustments.",
+  "all_task_instances_destroyed": true,
+  "remaining_instance_ids": []
+}

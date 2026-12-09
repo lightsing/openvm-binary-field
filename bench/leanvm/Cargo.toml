@@ -1,0 +1,46 @@
+[workspace]
+
+[package]
+name = "leanvm-benchmark"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+cuda = [
+    "openvm-binary-field/cuda",
+    "openvm-sdk/cuda",
+    "dep:openvm-cuda-common",
+    "dep:openvm-cuda-backend",
+    "dep:tracing",
+    "dep:tracing-subscriber",
+]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+derive_more = { version = "2", features = ["from"] }
+eyre = "0.6"
+hex = "0.4"
+openvm-binary-field = { path = "../../extension" }
+openvm-binary-field-model = { path = "../../model" }
+rayon = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tracing = { version = "0.1", optional = true }
+tracing-subscriber = { version = "0.3", optional = true }
+
+openvm-circuit = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-circuit-derive = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-sdk = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false, features = ["parallel"] }
+openvm-sdk-config = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-transpiler = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-cuda-common = { git = "https://github.com/openvm-org/stark-backend.git", tag = "v2.0.0", default-features = false, optional = true }
+openvm-cuda-backend = { git = "https://github.com/openvm-org/stark-backend.git", tag = "v2.0.0", default-features = false, optional = true }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("aot", "tco"))'] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

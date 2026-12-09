@@ -1,0 +1,11 @@
+{
+  "source_commit": "ab250b34c6dfe4cd16d2b429494d94b47720e626",
+  "rustflags": "-C target-cpu=native",
+  "threads": 6,
+  "build_command": "cargo +nightly-2026-12-07 build --release --locked --features prover -p v2-bench-host --bin native --target-dir /root/native-build -j6",
+  "native_sha256": "deb970dc3f307262920cb1e35a83670400b0f03136f08ff5c6bd1cc5e77976a1",
+  "corpus_sha256": "ca5915291b6c4d386e0b8717490a087593399ad10d02bc0e2c0aa8e5d3bf9a9b",
+  "lock_sha256": "fcf5582cc49083260e43256eb85c5f9c9f1e95757003a24ddcfd84bf4e162bb5",
+  "rustc": "rustc 1.102.0-nightly (d25cb0721 2026-12-06)\nbinary: rustc\ncommit-hash: d25cb07212941b71917f49611ea55e2472ac2f40\ncommit-date: 2026-12-06\nhost: x86_64-unknown-linux-gnu\nrelease: 1.102.0-nightly\nLLVM version: 23.1.7\n",
+  "cuda": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_May_27_02:21:03_PDT_2025\nCuda compilation tools, release 12.9, V12.9.86\nBuild cuda_12.9.r12.9/compiler.36037853_0\n"
+}

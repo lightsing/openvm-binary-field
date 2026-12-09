@@ -1,0 +1,17 @@
+{
+  "schema": "openvm-v2-app-exe-only/v1",
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "app_exe_commit": [
+    624497966,
+    761018094,
+    41782193,
+    426450467,
+    1976225051,
+    1858956219,
+    254629599,
+    1539665200
+  ],
+  "app_pk_sha256": "fad59aa1ca0d06f529fc5b994371f7e22f67ed0d6f7bc061af2fe7cb0ebb84d2",
+  "app_vk_sha256": "946e445d8074d91ed0aa2db8d6b5d02adfb174a705819d6803ca892006242f35",
+  "exe_sha256": "3303012671a768ab65ed98280ab4f085531fae4da2934a41b090e2fd8ef6e7f1"
+}
