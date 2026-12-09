@@ -1,0 +1,3 @@
+/target/
+/example-guest/target/
+/example-guest/openvm_init.rs

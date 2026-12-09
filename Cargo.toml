@@ -1,0 +1,36 @@
+[workspace]
+members = ["model", "macros", "guest", "extension"]
+exclude = ["example-guest"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91.1"
+
+[workspace.dependencies]
+openvm-binary-field-model = { path = "model" }
+openvm-binary-field-macros = { path = "macros" }
+openvm-binary-field-guest = { path = "guest" }
+
+openvm-build = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-circuit = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-circuit-derive = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-circuit-primitives = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-instructions = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-rv32im-circuit = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-rv32im-transpiler = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-sdk = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-sdk-config = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-transpiler = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+
+eyre = "0.6"
+proc-macro2 = "1"
+quote = "1"
+serde = { version = "1", default-features = false, features = ["derive"] }
+syn = { version = "2", features = ["full"] }
+thiserror = "2"
+
+[profile.test]
+opt-level = 2
+debug = 0

@@ -1,0 +1,11 @@
+[package]
+name = "binary-field-example-guest"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+openvm = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+openvm-binary-field-guest = { path = "../guest" }

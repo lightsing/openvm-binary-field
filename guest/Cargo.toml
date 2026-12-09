@@ -1,0 +1,9 @@
+[package]
+name = "openvm-binary-field-guest"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+openvm-binary-field-model.workspace = true
+openvm-binary-field-macros.workspace = true

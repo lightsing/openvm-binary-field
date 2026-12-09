@@ -1,0 +1,8 @@
+[package]
+name = "openvm-binary-field-model"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true, optional = true }
