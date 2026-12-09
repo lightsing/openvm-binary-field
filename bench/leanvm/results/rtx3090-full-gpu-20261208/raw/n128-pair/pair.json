@@ -1,0 +1,47 @@
+{
+  "paired_observations": 1,
+  "proof_order": [
+    "full-gpu",
+    "hybrid"
+  ],
+  "segment_max_memory_bytes": 2147483648,
+  "segment_count": 111,
+  "binary_opcode_rows": {
+    "e_mul": 88968,
+    "e_mul_k": 136863,
+    "e_setup": 1,
+    "k_mul": 27267,
+    "k_setup": 1
+  },
+  "runs": {
+    "full-gpu": {
+      "process_wall_ns": 93330985982,
+      "peak_sampled_gpu_memory_by_uuid_mib": {
+        "GPU-5ac34b2e-8ede-3d3d-074d-80da5d8240dc": 5174
+      },
+      "proving_wall_ns": 83291809747,
+      "full_trace_generation_ns": 2407498972,
+      "binary_chip_wall_ns": 64198148,
+      "binary_chip_bytes": {
+        "record_bytes": 41508400,
+        "trace_bytes": 2028891096,
+        "reduction_mask_bytes": 13312
+      },
+      "proof_sha256": "b84c17f11741817f6d8d17464e8268b737c0fc452ced6478c1a376c41fe4c772"
+    },
+    "hybrid": {
+      "process_wall_ns": 107660113460,
+      "peak_sampled_gpu_memory_by_uuid_mib": {
+        "GPU-5ac34b2e-8ede-3d3d-074d-80da5d8240dc": 5174
+      },
+      "proving_wall_ns": 97314413363,
+      "full_trace_generation_ns": 14634978033,
+      "binary_chip_wall_ns": 12105852022,
+      "binary_chip_bytes": {
+        "record_bytes": 41508400,
+        "trace_bytes": 2028891096
+      },
+      "proof_sha256": "588daf1b4d98c11e190ba9df4f07280cc336beaa3974aae88bfe421c18b83679"
+    }
+  }
+}

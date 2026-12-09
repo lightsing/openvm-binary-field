@@ -1,0 +1,24 @@
+{
+  "verified_at_utc": "2026-12-09T08:08:51.109241+00:00",
+  "raw_archive_sha256": "fb27ca23e2c42b03ee4130a3878dfce7d626c6cec20c5115114c05fbea478d8e",
+  "proof_archive_path": "target/vast-full-gpu/full-gpu-proofs.tar",
+  "proof_archive_bytes": 144885760,
+  "proof_archive_sha256": "d6113a732f32e570202aaefd3dba5b0f555dacfbf2f9a1519ac4f800d3289143",
+  "proofs": [
+    {
+      "backend": "full-gpu",
+      "archive_member": "n128-pair/full-gpu/proof.bin",
+      "bytes": 72440253,
+      "sha256": "b84c17f11741817f6d8d17464e8268b737c0fc452ced6478c1a376c41fe4c772",
+      "matches_verified_remote_proof": true
+    },
+    {
+      "backend": "hybrid",
+      "archive_member": "n128-pair/hybrid/proof.bin",
+      "bytes": 72440253,
+      "sha256": "588daf1b4d98c11e190ba9df4f07280cc336beaa3974aae88bfe421c18b83679",
+      "matches_verified_remote_proof": true
+    }
+  ],
+  "source_hashes_match_local_checkout": true
+}

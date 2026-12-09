@@ -178,6 +178,44 @@ flags as `meter`, plus `--device cuda`, `--batch 1|128`,
 `--case aggregate-native|direct|ecdsa` and a new `--out` directory.
 Use `--device cpu` for a local App proof.
 
+## Validate one N128 full-GPU proof
+
+From `bench/leanvm` on the CUDA host, use the materialized `work/source`
+inputs and the existing frozen `work/binary-app` artifacts. Both binary CUDA
+backends use the same App keys, executable, receipt, and input. The example
+builds for an RTX 3090 and writes to a fresh output directory.
+
+```sh
+CUDA_ARCH=86 cargo +nightly-2026-01-18 build --release --locked --features cuda -j 6
+runner="$PWD/target/release/leanvm-benchmark"
+binary="$PWD/work/binary-app"
+
+"$runner" prove --device cuda --kind binary --binary-backend full-gpu \
+  --pk "$binary/app.pk" --vk "$binary/app.vk" --exe "$binary/guest.vmexe" \
+  --expected-exe "$binary/expected-exe.json" --batch 128 --case aggregate-native \
+  --out "$PWD/work/full-gpu-n128"
+```
+
+The runner verifies the proof on CPU against the frozen VK, executable
+commitment, and public output before saving `proof.bin`. The `timing.json` receipt
+records `verified: true`, `binary_backend: "full-gpu"`, whole trace-generation
+wall time, synchronized `BinaryAir` wall intervals, and `gpu_chip_samples`.
+For a same-host hybrid control, use the same command with
+`--binary-backend hybrid --out "$PWD/work/hybrid-n128"`. Omitting
+`--binary-backend` also selects `hybrid` for binary CUDA proofs.
+
+The [RTX 3090 full-GPU validation report](results/rtx3090-full-gpu-20261208/REPORT.md)
+records one same-host pair. To reproduce it with the frozen artifacts on the
+CUDA host, build into `/root/build` and run the
+[bounded pair script](scripts/run-n128-pair.py) from `bench/leanvm` with Python
+3.11 or newer. Use a fresh output path.
+
+```sh
+export CARGO_TARGET_DIR=/root/build
+CUDA_ARCH=86 cargo +nightly-2026-01-18 build --release --locked --features cuda -j 6
+python3 scripts/run-n128-pair.py --out work/n128-pair
+```
+
 ## Reproduce the results report
 
 The [RTX 3090 N128 report](results/rtx3090-20261208/REPORT.md) uses the raw
@@ -224,16 +262,26 @@ executable commitment, and expected public output.
   `full_trace_generation_ns` times the entire proving-context generation
   through synchronization. The boundaries follow upstream
   `VmInstance::prove_continuations` in `crates/vm/src/arch/vm.rs` around line 1097.
-- `hybrid_chip_samples` contains the backend's per-opcode, per-segment rows,
+- For binary CUDA runs, `binary_backend` identifies the trace-generation
+  backend. Both backends record `binary_chip_wall_intervals_ns` for the
+  synchronized `BinaryAir` calls. Full-GPU receipts omit `hybrid_chip_samples`.
+- In hybrid runs, `hybrid_chip_samples` contains per-opcode, per-segment rows,
   CPU trace-fill, record conversion, transpose, prior stream wait, completed
   H2D and byte measurements. Completed H2D measures blocking host wall time
   and can include queued work on the shared stream. It also includes allocation
   and staging.
+- In full-GPU runs, `gpu_chip_samples` records each nonempty binary trace
+  submission. The runner checks each opcode's total against metered rows and
+  each segment's sample count against its `BinaryAir` spans. `record_bytes` and
+  `reduction_mask_bytes` count bytes submitted for host-to-device upload.
+  `trace_bytes` measures the padded matrix generated on the GPU. These sizes
+  can be summed across samples. Elapsed wall time comes from the synchronized
+  spans.
 - `remaining_trace_generation_ns` is the synchronized all-chip wall time
   less the wall intervals of the serial binary-chip calls, with a barrier
   before each timed binary-chip interval. It includes other chips, framework
-  overhead and synchronization, and can include CPU work. Compare it with the
-  full stage and raw hybrid samples. The phase barriers can change overlap.
+  overhead and synchronization, and can include CPU work. The phase barriers
+  can change overlap.
   The baseline has no binary-chip intervals.
 - Setup, artifact/input loading, proof verification and serialization are
   recorded separately. The process receipt includes startup and output

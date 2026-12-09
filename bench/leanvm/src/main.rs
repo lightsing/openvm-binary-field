@@ -103,6 +103,9 @@ enum Command {
         case: input::Selection,
         #[arg(long, default_value = "cpu")]
         device: Device,
+        /// CUDA trace-generation backend for the binary-field chips.
+        #[arg(long, value_enum, default_value = "hybrid")]
+        binary_backend: BinaryBackend,
         #[arg(long)]
         out: PathBuf,
     },
@@ -121,6 +124,13 @@ enum Device {
     Cpu,
     #[cfg(feature = "cuda")]
     Cuda,
+}
+
+#[derive(Clone, Copy, Debug, Serialize, ValueEnum)]
+#[serde(rename_all = "kebab-case")]
+enum BinaryBackend {
+    Hybrid,
+    FullGpu,
 }
 
 #[derive(Args)]
@@ -339,6 +349,7 @@ where
 fn prove<E, B>(
     builder: B,
     device: Device,
+    binary_backend: Option<BinaryBackend>,
     app: AppFiles,
     selection: input::Selection,
     out: &Path,
@@ -366,7 +377,14 @@ where
     let mut instance = new_local_prover(builder, &pk.app_vm_pk, exe)?;
     measure::sync(device)?;
     let setup_ns = measure::ns(setup_start);
-    let (proof, timings) = measure::prove(&mut instance, input, device, app.kind)?;
+    let (proof, timings) = measure::prove(
+        &mut instance,
+        input,
+        device,
+        app.kind,
+        #[cfg(feature = "cuda")]
+        binary_backend,
+    )?;
     let verify_start = Instant::now();
     verify_app_proof_with_expected_exe_commit::<Cpu>(&vk, &proof, Some(receipt.app_exe_commit))?;
     let output: Vec<u8> = proof
@@ -383,21 +401,22 @@ where
     write_object_to_file(&proof_path, &proof)?;
     let proof_sha256 = sha(&proof_path)?;
     let save_and_hash_ns = measure::ns(save_start);
-    write_json(
-        &out.join("timing.json"),
-        &json!({
-            "openvm_rev": REV, "device": device, "kind": app.kind,
-            "batch": selection.batch.size(), "case": case.name, "input_sha256": input_sha256,
-            "threads": THREADS, "segment_max_memory_bytes": LIMIT, "app_security_bits": 100,
-            "known_executable": receipt, "expected_exe_receipt_sha256": sha(&app.expected_exe)?,
-            "verified": true, "expected_public_values": case.expected_commitment, "actual_public_values": hex::encode(output),
-            "proof_sha256": proof_sha256, "proof_bytes": fs::metadata(proof_path)?.len(),
-            "artifact_and_input_load_ns": load_ns, "prover_setup_ns": setup_ns, "execution_and_proving": timings,
-            "cpu_verify_and_bind_ns": verify_ns, "proof_save_and_hash_ns": save_and_hash_ns,
-            "runner_wall_through_proof_save_ns": measure::ns(run_start),
-            "runner_sha256": sha(&std::env::current_exe()?)?,
-        }),
-    )
+    let mut report = json!({
+        "openvm_rev": REV, "device": device, "kind": app.kind,
+        "batch": selection.batch.size(), "case": case.name, "input_sha256": input_sha256,
+        "threads": THREADS, "segment_max_memory_bytes": LIMIT, "app_security_bits": 100,
+        "known_executable": receipt, "expected_exe_receipt_sha256": sha(&app.expected_exe)?,
+        "verified": true, "expected_public_values": case.expected_commitment, "actual_public_values": hex::encode(output),
+        "proof_sha256": proof_sha256, "proof_bytes": fs::metadata(proof_path)?.len(),
+        "artifact_and_input_load_ns": load_ns, "prover_setup_ns": setup_ns, "execution_and_proving": timings,
+        "cpu_verify_and_bind_ns": verify_ns, "proof_save_and_hash_ns": save_and_hash_ns,
+        "runner_wall_through_proof_save_ns": measure::ns(run_start),
+        "runner_sha256": sha(&std::env::current_exe()?)?,
+    });
+    if let Some(backend) = binary_backend {
+        report["binary_backend"] = json!(backend);
+    }
+    write_json(&out.join("timing.json"), &report)
 }
 
 fn main() -> Result<()> {
@@ -430,19 +449,44 @@ fn main() -> Result<()> {
             app,
             case,
             device,
+            binary_backend,
             out,
-        } => match (device, app.kind) {
-            (Device::Cpu, Kind::Baseline) => {
-                prove::<Cpu, _>(SdkVmCpuBuilder, device, app, case, &out)
+        } => match (device, app.kind, binary_backend) {
+            (Device::Cpu, Kind::Baseline, BinaryBackend::Hybrid) => {
+                prove::<Cpu, _>(SdkVmCpuBuilder, device, None, app, case, &out)
             }
-            (Device::Cpu, Kind::Binary) => prove::<Cpu, _>(LeanCpuBuilder, device, app, case, &out),
-            #[cfg(feature = "cuda")]
-            (Device::Cuda, Kind::Baseline) => {
-                prove::<config::Gpu, _>(openvm_sdk_config::SdkVmGpuBuilder, device, app, case, &out)
+            (Device::Cpu, Kind::Binary, BinaryBackend::Hybrid) => {
+                prove::<Cpu, _>(LeanCpuBuilder, device, None, app, case, &out)
             }
             #[cfg(feature = "cuda")]
-            (Device::Cuda, Kind::Binary) => {
-                prove::<config::Gpu, _>(config::LeanGpuBuilder, device, app, case, &out)
+            (Device::Cuda, Kind::Baseline, BinaryBackend::Hybrid) => prove::<config::Gpu, _>(
+                openvm_sdk_config::SdkVmGpuBuilder,
+                device,
+                None,
+                app,
+                case,
+                &out,
+            ),
+            #[cfg(feature = "cuda")]
+            (Device::Cuda, Kind::Binary, BinaryBackend::Hybrid) => prove::<config::Gpu, _>(
+                config::LeanGpuBuilder,
+                device,
+                Some(binary_backend),
+                app,
+                case,
+                &out,
+            ),
+            #[cfg(feature = "cuda")]
+            (Device::Cuda, Kind::Binary, BinaryBackend::FullGpu) => prove::<config::Gpu, _>(
+                config::LeanFullGpuBuilder,
+                device,
+                Some(binary_backend),
+                app,
+                case,
+                &out,
+            ),
+            (_, _, BinaryBackend::FullGpu) => {
+                eyre::bail!("--binary-backend full-gpu requires --device cuda and --kind binary")
             }
         },
     }

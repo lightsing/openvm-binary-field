@@ -1,0 +1,67 @@
+   Compiling openvm-binary-field v0.1.0 (/root/openvm-binary-field/extension)
+warning: unused import: `StarkEngine`
+  --> extension/examples/prove_full_gpu.rs:17:56
+   |
+17 |         openvm_stark_backend::{p3_field::PrimeField32, StarkEngine},
+   |                                                        ^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `openvm-binary-field` (example "prove_full_gpu" test) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 14.22s
+     Running unittests examples/prove_full_gpu.rs (/root/build/release/examples/prove_full_gpu-5147196d3e6f1732)
+
+running 1 test
+test native_guest_full_gpu_proof ... cargo:rerun-if-env-changed=OPENVM_SKIP_BUILD
+Using rustc: /root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/bin/rustc
+Building guest package: cargo +nightly-2026-01-18 build --target riscv32im-risc0-zkvm-elf -Z build-std=alloc,core,proc_macro,panic_abort,std -Z build-std-features=compiler-builtins-mem
+cargo command: cargo +nightly-2026-01-18 build --target riscv32im-risc0-zkvm-elf -Z build-std=alloc,core,proc_macro,panic_abort,std -Z build-std-features=compiler-builtins-mem --target-dir /root/build --profile release --locked -j 6 --manifest-path /root/openvm-binary-field/example-guest/Cargo.toml
+openvm build: Starting build for riscv32im-risc0-zkvm-elf
+openvm build: [1m[92m Downloading[0m crates ...
+openvm build: [1m[92m  Downloaded[0m libm v0.2.15
+openvm build: [1m[92m    Updating[0m crates.io index
+openvm build: [1m[92m Downloading[0m crates ...
+openvm build: [1m[92m  Downloaded[0m cfg-if v1.0.4
+openvm build: [1m[92m  Downloaded[0m foldhash v0.2.0
+openvm build: [1m[92m  Downloaded[0m rustc-literal-escaper v0.0.7
+openvm build: [1m[92m  Downloaded[0m getopts v0.2.24
+openvm build: [1m[92m  Downloaded[0m libc v0.2.178
+openvm build: [1m[92m   Compiling[0m compiler_builtins v0.1.160 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+openvm build: [1m[92m   Compiling[0m core v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core)
+openvm build: [1m[92m   Compiling[0m libc v0.2.178
+openvm build: [1m[92m   Compiling[0m std v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std)
+openvm build: [1m[92m   Compiling[0m syn v2.0.118
+openvm build: [1m[92m   Compiling[0m serde_core v1.0.228
+openvm build: [1m[92m   Compiling[0m libm v0.2.15
+openvm build: [1m[92m   Compiling[0m serde v1.0.228
+openvm build: [1m[92m   Compiling[0m openvm-binary-field-model v0.1.0 (/root/openvm-binary-field/model)
+openvm build: [1m[92m   Compiling[0m openvm-custom-insn v0.1.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+openvm build: [1m[92m   Compiling[0m strum_macros v0.26.4
+openvm build: [1m[92m   Compiling[0m serde_derive v1.0.228
+openvm build: [1m[92m   Compiling[0m openvm-binary-field-macros v0.1.0 (/root/openvm-binary-field/macros)
+openvm build: [1m[92m   Compiling[0m rustc-std-workspace-core v1.99.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+openvm build: [1m[92m   Compiling[0m alloc v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc)
+openvm build: [1m[92m   Compiling[0m rustc-demangle v0.1.26
+openvm build: [1m[92m   Compiling[0m cfg-if v1.0.4
+openvm build: [1m[92m   Compiling[0m rustc-literal-escaper v0.0.7
+openvm build: [1m[92m   Compiling[0m unwind v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/unwind)
+openvm build: [1m[92m   Compiling[0m rustc-std-workspace-alloc v1.99.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+openvm build: [1m[92m   Compiling[0m panic_abort v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_abort)
+openvm build: [1m[92m   Compiling[0m panic_unwind v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_unwind)
+openvm build: [1m[92m   Compiling[0m std_detect v0.1.5 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std_detect)
+openvm build: [1m[92m   Compiling[0m hashbrown v0.16.1
+openvm build: [1m[92m   Compiling[0m proc_macro v0.0.0 (/root/.rustup/toolchains/nightly-2026-01-18-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/proc_macro)
+openvm build: [1m[92m   Compiling[0m openvm-rv32im-guest v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+openvm build: [1m[92m   Compiling[0m bytemuck v1.23.2
+openvm build: [1m[92m   Compiling[0m openvm-binary-field-guest v0.1.0 (/root/openvm-binary-field/guest)
+openvm build: [1m[92m   Compiling[0m openvm-platform v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+openvm build: [1m[92m   Compiling[0m openvm v2.0.0 (https://github.com/openvm-org/openvm.git?rev=15a7ab6baed03d75050dbef2bbad4b4e98fb8dba#15a7ab6b)
+openvm build: [1m[92m   Compiling[0m binary-field-example-guest v0.1.0 (/root/openvm-binary-field/example-guest)
+openvm build: [1m[92m    Finished[0m `release` profile [optimized] target(s) in 25.02s
+[{"prover_instance_id":1,"segment_index":0,"field_index":2,"opcode":4106,"operation":"BINARY_FIELD_MUL_BASE","rows_used":1,"width":1209,"height":1,"record_bytes":164,"reduction_mask_bytes":4096,"trace_bytes":4836},{"prover_instance_id":1,"segment_index":0,"field_index":2,"opcode":4105,"operation":"BINARY_FIELD_SETUP","rows_used":1,"width":253,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":1012},{"prover_instance_id":1,"segment_index":0,"field_index":2,"opcode":4104,"operation":"BINARY_FIELD_MUL","rows_used":1,"width":1781,"height":1,"record_bytes":164,"reduction_mask_bytes":8192,"trace_bytes":7124},{"prover_instance_id":1,"segment_index":0,"field_index":1,"opcode":4101,"operation":"BINARY_FIELD_SETUP","rows_used":1,"width":253,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":1012},{"prover_instance_id":1,"segment_index":0,"field_index":1,"opcode":4100,"operation":"BINARY_FIELD_MUL","rows_used":1,"width":1275,"height":1,"record_bytes":164,"reduction_mask_bytes":4096,"trace_bytes":5100},{"prover_instance_id":1,"segment_index":0,"field_index":0,"opcode":4097,"operation":"BINARY_FIELD_SETUP","rows_used":1,"width":253,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":1012},{"prover_instance_id":1,"segment_index":0,"field_index":0,"opcode":4096,"operation":"BINARY_FIELD_MUL","rows_used":1,"width":763,"height":1,"record_bytes":164,"reduction_mask_bytes":1024,"trace_bytes":3052},{"prover_instance_id":1,"segment_index":1,"field_index":2,"opcode":4106,"operation":"BINARY_FIELD_MUL_BASE","rows_used":1,"width":1209,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":4836},{"prover_instance_id":1,"segment_index":1,"field_index":2,"opcode":4105,"operation":"BINARY_FIELD_SETUP","rows_used":1,"width":253,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":1012},{"prover_instance_id":1,"segment_index":1,"field_index":2,"opcode":4104,"operation":"BINARY_FIELD_MUL","rows_used":1,"width":1781,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":7124},{"prover_instance_id":1,"segment_index":1,"field_index":1,"opcode":4101,"operation":"BINARY_FIELD_SETUP","rows_used":1,"width":253,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":1012},{"prover_instance_id":1,"segment_index":1,"field_index":1,"opcode":4100,"operation":"BINARY_FIELD_MUL","rows_used":1,"width":1275,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":5100},{"prover_instance_id":1,"segment_index":1,"field_index":0,"opcode":4097,"operation":"BINARY_FIELD_SETUP","rows_used":1,"width":253,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":1012},{"prover_instance_id":1,"segment_index":1,"field_index":0,"opcode":4096,"operation":"BINARY_FIELD_MUL","rows_used":1,"width":763,"height":1,"record_bytes":164,"reduction_mask_bytes":0,"trace_bytes":3052}]
+Verified two full GPU trace proofs with CPU verification for 64-bit, polynomial 128-bit, quadratic 128-bit and mixed multiplication.
+Authenticated output [a0, 6f, 97, 5d, b5, 7a, 82, 48, 20, 9c, a0, 0a, 26, b1, 8d, 27, 75, c9, f5, 5f, 73, e4, d8, 72, 9e, a7, 9d, 9d, 97, b9, bf, c0, 5e, a6, 50, f9, 8f, 12, a0, 88, a0, 6f, 97, 5d, b5, 7a, 82, 48, 81, dc, ae, b4, 66, 7d, 0f, 15, 00, 00, 00, 00, 00, 00, 00, 00]
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 31.10s
+

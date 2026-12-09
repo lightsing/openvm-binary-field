@@ -1,0 +1,3 @@
+Running full-gpu on frozen N128 aggregate-native
+Running hybrid on frozen N128 aggregate-native
+Both proofs verified. Saved one paired observation in /root/results/n128-pair

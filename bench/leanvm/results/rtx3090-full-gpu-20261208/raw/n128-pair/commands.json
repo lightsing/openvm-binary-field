@@ -1,0 +1,57 @@
+{
+  "cwd": "/root/openvm-binary-field/bench/leanvm",
+  "proof_order": [
+    "full-gpu",
+    "hybrid"
+  ],
+  "argv": {
+    "full-gpu": [
+      "/root/build/release/leanvm-benchmark",
+      "prove",
+      "--kind",
+      "binary",
+      "--device",
+      "cuda",
+      "--binary-backend",
+      "full-gpu",
+      "--batch",
+      "128",
+      "--case",
+      "aggregate-native",
+      "--pk",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/app.pk",
+      "--vk",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/app.vk",
+      "--exe",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/guest.vmexe",
+      "--expected-exe",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/expected-exe.json",
+      "--out",
+      "/root/results/n128-pair/full-gpu"
+    ],
+    "hybrid": [
+      "/root/build/release/leanvm-benchmark",
+      "prove",
+      "--kind",
+      "binary",
+      "--device",
+      "cuda",
+      "--binary-backend",
+      "hybrid",
+      "--batch",
+      "128",
+      "--case",
+      "aggregate-native",
+      "--pk",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/app.pk",
+      "--vk",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/app.vk",
+      "--exe",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/guest.vmexe",
+      "--expected-exe",
+      "/root/openvm-binary-field/bench/leanvm/work/binary-app/expected-exe.json",
+      "--out",
+      "/root/results/n128-pair/hybrid"
+    ]
+  }
+}

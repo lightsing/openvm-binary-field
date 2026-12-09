@@ -463,5 +463,8 @@ impl<F: PrimeField32> TraceFiller<F> for BinaryFiller {
     }
 }
 
+#[cfg(feature = "cuda")]
+pub(crate) mod cuda;
+
 #[cfg(test)]
 mod tests;

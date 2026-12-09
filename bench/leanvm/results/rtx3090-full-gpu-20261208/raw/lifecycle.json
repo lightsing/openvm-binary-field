@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-09T07:19:24.321407+00:00",
+  "cleanup_verified_at_utc": "2026-12-09T08:09:17.144281+00:00",
+  "instance_destroy_command_exit_code": 0,
+  "target_instance_absent_after_destroy": true,
+  "remaining_account_instance_count": 0,
+  "quoted_instance_usd_per_hour": 0.26962962962962966,
+  "creation_to_cleanup_seconds": 2992.822874,
+  "estimated_instance_rental_usd": 0.22415381196213993,
+  "estimate_scope": "Instance rental at quoted hourly rate; excludes separately billed transfer charges and is not an invoice."
+}

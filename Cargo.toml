@@ -24,6 +24,9 @@ openvm-sdk = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6b
 openvm-sdk-config = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
 openvm-transpiler = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
 
+openvm-cuda-builder = { version = "2.0.0", git = "https://github.com/openvm-org/stark-backend.git", tag = "v2.0.0", default-features = false }
+openvm-cuda-common = { version = "2.0.0", git = "https://github.com/openvm-org/stark-backend.git", tag = "v2.0.0", default-features = false }
+
 eyre = "0.6"
 proc-macro2 = "1"
 quote = "1"

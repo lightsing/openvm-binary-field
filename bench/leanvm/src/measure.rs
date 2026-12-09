@@ -17,6 +17,9 @@ use serde_json::{Value, json};
 use crate::{Device, Kind, config::Cpu, input::Case};
 
 #[cfg(feature = "cuda")]
+use crate::BinaryBackend;
+
+#[cfg(feature = "cuda")]
 mod trace_spans;
 
 pub fn ns(start: Instant) -> u64 {
@@ -153,6 +156,51 @@ fn timed<T>(device: Device, action: impl FnOnce() -> Result<T>) -> Result<(T, u6
     Ok((value, ns(start)))
 }
 
+#[cfg(feature = "cuda")]
+fn check_gpu_samples(
+    samples: &[openvm_binary_field::GpuTraceMetrics],
+    rows: &BTreeMap<&'static str, u64>,
+    segments: &[Value],
+) -> Result<()> {
+    let mut used_rows = BTreeMap::new();
+    let mut sample_counts = vec![0; segments.len()];
+    for sample in samples {
+        let segment = usize::try_from(sample.segment_index)?;
+        let count = sample_counts
+            .get_mut(segment)
+            .ok_or_else(|| eyre::eyre!("unexpected full-GPU segment {segment}"))?;
+        ensure!(
+            sample.rows_used > 0,
+            "empty full-GPU sample for opcode {} in segment {segment}",
+            sample.opcode
+        );
+        *count += 1;
+        *used_rows.entry(sample.opcode).or_insert(0) += sample.rows_used as u64;
+    }
+    for (name, opcode) in binary_slots() {
+        let sampled = used_rows.remove(&opcode).unwrap_or_default();
+        let metered = rows[name];
+        ensure!(
+            sampled == metered,
+            "{name} full-GPU rows differ from metered rows: {sampled} sampled, {metered} metered"
+        );
+    }
+    ensure!(
+        used_rows.is_empty(),
+        "unexpected full-GPU opcodes: {:?}",
+        used_rows.keys()
+    );
+    for (index, (row, count)) in segments.iter().zip(sample_counts).enumerate() {
+        ensure!(
+            row["binary_chip_wall_intervals_ns"]
+                .as_array()
+                .is_some_and(|spans| spans.len() == count),
+            "segment {index} BinaryAir timing span count differs from its {count} full-GPU samples"
+        );
+    }
+    Ok(())
+}
+
 // Phase boundaries adapted from OpenVM v2.0.0 crates/vm/src/arch/vm.rs,
 // VmInstance::prove_continuations, revision 15a7ab6baed03d75050dbef2bbad4b4e98fb8dba.
 // The final public-values Merkle proof follows the upstream construction.
@@ -161,6 +209,7 @@ pub fn prove<E, B>(
     input: StdIn,
     device: Device,
     kind: Kind,
+    #[cfg(feature = "cuda")] binary_backend: Option<BinaryBackend>,
 ) -> Result<(ContinuationVmProof<SC>, Value)>
 where
     E: StarkEngine<SC = SC>,
@@ -185,8 +234,10 @@ where
     let mut proofs = Vec::with_capacity(segments.len());
     let mut times = Vec::with_capacity(segments.len());
     #[cfg(feature = "cuda")]
-    if device == Device::Cuda {
-        openvm_binary_field::reset_hybrid_metrics();
+    match binary_backend {
+        Some(BinaryBackend::Hybrid) => openvm_binary_field::reset_hybrid_metrics(),
+        Some(BinaryBackend::FullGpu) => openvm_binary_field::reset_gpu_metrics(),
+        None => {}
     }
     for (index, segment) in segments.iter().enumerate() {
         let from_state = state.take().expect("previous segment VM state");
@@ -217,7 +268,7 @@ where
             })
         };
         #[cfg(feature = "cuda")]
-        let ((ctx, trace_ns), hybrid_spans) = if device == Device::Cuda && kind == Kind::Binary {
+        let ((ctx, trace_ns), binary_spans) = if device == Device::Cuda && kind == Kind::Binary {
             trace_spans::record(generate)?
         } else {
             (generate()?, Vec::new())
@@ -239,8 +290,8 @@ where
         });
         #[cfg(feature = "cuda")]
         if device == Device::Cuda && kind == Kind::Binary {
-            let wall: u64 = hybrid_spans.iter().copied().sum();
-            row["binary_chip_wall_intervals_ns"] = json!(hybrid_spans);
+            let wall: u64 = binary_spans.iter().copied().sum();
+            row["binary_chip_wall_intervals_ns"] = json!(binary_spans);
             row["remaining_trace_generation_ns"] = json!(
                 trace_ns
                     .checked_sub(wall)
@@ -278,39 +329,41 @@ where
         "binary_opcode_rows": rows,
     });
     #[cfg(feature = "cuda")]
-    if device == Device::Cuda {
+    if matches!(binary_backend, Some(BinaryBackend::Hybrid)) {
         let samples = openvm_binary_field::snapshot_hybrid_metrics();
         let mut used_rows = BTreeMap::new();
         for sample in &samples {
             *used_rows.entry(sample.opcode).or_insert(0) += sample.rows_used as u64;
         }
-        if kind == Kind::Binary {
+        ensure!(
+            samples.len() == segments.len() * binary_slots().len(),
+            "missing hybrid segment/opcode timing samples"
+        );
+        for (name, opcode) in binary_slots() {
             ensure!(
-                samples.len() == segments.len() * binary_slots().len(),
-                "missing hybrid segment/opcode timing samples"
+                used_rows.get(&opcode) == rows.get(name),
+                "{name} hybrid rows differ from metered rows"
             );
-            for (name, opcode) in binary_slots() {
-                ensure!(
-                    used_rows.get(&opcode) == rows.get(name),
-                    "{name} hybrid rows differ from metered rows"
-                );
-            }
-            for (index, row) in times.iter().enumerate() {
-                let nonempty = samples
-                    .iter()
-                    .filter(|s| s.segment_index == index as u64 && s.rows_used > 0)
-                    .count();
-                ensure!(
-                    row["binary_chip_wall_intervals_ns"]
-                        .as_array()
-                        .is_some_and(|v| v.len() == nonempty),
-                    "segment {index} binary chip timing spans and backend invocation counts differ"
-                );
-            }
-        } else {
-            ensure!(samples.is_empty(), "baseline collected binary chip samples");
+        }
+        for (index, row) in times.iter().enumerate() {
+            let nonempty = samples
+                .iter()
+                .filter(|s| s.segment_index == index as u64 && s.rows_used > 0)
+                .count();
+            ensure!(
+                row["binary_chip_wall_intervals_ns"]
+                    .as_array()
+                    .is_some_and(|v| v.len() == nonempty),
+                "segment {index} binary chip timing spans and backend invocation counts differ"
+            );
         }
         report["hybrid_chip_samples"] = json!(samples);
+    } else if matches!(binary_backend, Some(BinaryBackend::FullGpu)) {
+        let samples = openvm_binary_field::snapshot_gpu_metrics();
+        check_gpu_samples(&samples, &rows, &times)?;
+        report["gpu_chip_samples"] = json!(samples);
+    } else if device == Device::Cuda && kind == Kind::Baseline {
+        report["hybrid_chip_samples"] = json!([]);
     }
     Ok((
         ContinuationVmProof {

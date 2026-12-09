@@ -1,6 +1,6 @@
 # OpenVM binary-field extension
 
-This workspace adds native characteristic-two multiplication to the OpenVM v2 CPU interpreter and BabyBear Poseidon2 prover. It supports polynomial-basis fields of degree 64 or 128 and quadratic towers over a configured degree-64 base. The default backend uses CPU proving. The optional `cuda` feature adds a hybrid backend that generates binary-field traces on the CPU, uploads them, and proves with OpenVM’s CUDA engine. AOT and tail-call dispatch are outside this implementation. Performance depends on CPU trace generation, transfer, and GPU proving costs.
+This workspace adds native characteristic-two multiplication to the OpenVM v2 CPU interpreter and BabyBear Poseidon2 prover. It supports polynomial-basis fields of degree 64 or 128 and quadratic towers over a configured degree-64 base. The default backend uses CPU proving. The optional `cuda` feature enables full CUDA and hybrid binary-field trace generation with OpenVM’s CUDA engine. The host executes the guest and prepares its execution records for both backends. AOT and tail-call dispatch are outside this implementation.
 
 The manifests pin OpenVM v2.0.0 to commit `15a7ab6baed03d75050dbef2bbad4b4e98fb8dba`. The lockfiles record transitive revisions, including stark-backend `16d60de724c21dcadfde7d8315a1db507e5832d7`. The repository builds independently of any other checkout.
 
@@ -84,7 +84,42 @@ The example compiled the real RV32 guest and confirmed the custom multiply, mixe
 
 The proof exposes these values as little-endian bytes followed by eight zero bytes, for a total of 64 authenticated bytes.
 
-## Hybrid GPU backend
+## GPU backends
+
+### Full CUDA trace generation
+
+Enable `openvm-binary-field/cuda` and use
+`GenericSdk<BabyBearPoseidon2GpuEngine, BinaryGpuBuilder>` to generate binary-field traces
+on CUDA. Metered execution and preflight run on the host. Each nonempty binary-field chip
+uploads the used bytes of its `DenseRecordArena`. The CUDA kernel writes the column-major
+device matrix directly, including memory timestamp auxiliaries, arithmetic witness columns,
+inactive adapter columns, and zero padding.
+
+Each CUDA thread processes one record, so adjacent threads write adjacent rows within a column.
+The kernel computes the convolution sums with population counts and keeps the raw product bits
+packed for the configured reduction. Rust derives the reduction masks from the same arithmetic
+plan used by the AIR and caches the device masks per chip after its first nonempty multiplication.
+This supports every polynomial tail and quadratic coefficient set accepted by `BinaryVmConfig`.
+
+Trace generation and its range-check requests run on the stream of OpenVM’s shared GPU range
+checker. That checker consumes the counts after the producer chips and clears them for reuse.
+Device allocations follow OpenVM’s stream-ordered lifetimes. Copy sources remain alive until an
+ordered host callback releases them. The callbacks only release host allocations, and the kernel
+is submitted without an explicit synchronization. CUDA can stage pageable host memory during
+upload. [CUDA runtime synchronization behavior](https://docs.nvidia.com/cuda/archive/12.9.0/cuda-runtime-api/api-sync-behavior.html)
+
+The build uses the pinned `openvm-cuda-builder` and the headers exported by `openvm-cuda-common`.
+It works from a standalone checkout with Cargo dependencies and the CUDA toolkit installed.
+
+Call `reset_gpu_metrics()` while the prover is idle to enable size sampling and clear the
+samples. `snapshot_gpu_metrics()` returns opcode, prover and segment identifiers, used rows,
+padded dimensions, record upload bytes, reduction-mask upload bytes, and resident trace bytes.
+Empty calls produce no samples and require no device allocation. These metrics describe
+submitted work and sizes. Measure elapsed device work with an explicit synchronization at
+the boundaries of the measured phase. Compare performance using measurements from the
+intended workload and device.
+
+### Hybrid GPU backend
 
 Enable `openvm-binary-field/cuda` and use
 `GenericSdk<BabyBearPoseidon2GpuEngine, BinaryHybridGpuBuilder>`.
@@ -104,8 +139,7 @@ component. The GPU example proves twice with the same prover instance to exercis
 CUDA types come through the pinned OpenVM re-exports, including
 `openvm_circuit::openvm_cuda_backend`. The lockfile records their stark-backend revision.
 Upstream dependency build scripts compile the system, RV32IM, range-checker, and prover kernels.
-This package uses those published build dependencies and requires no custom CUDA kernels or
-local header paths.
+The hybrid binary-field filler uses the CPU and OpenVM’s matrix upload helper.
 
 ### Compose an existing VM configuration
 
@@ -118,10 +152,10 @@ same order as the binary-field extension appears in the full AIR inventory.
    with an enum that contains the original executor and `BinaryExecutor`.
 2. Call `air_inventory.start_new_extension()`, then
    `fields.extend_circuit(&mut air_inventory)` through `VmCircuitExtension`.
-3. Construct the original configuration’s GPU chips, then call
-   `BinaryHybridGpuProverExt.extend_prover(&fields, &mut chip_inventory)`.
-   `BinaryHybridProverExt` is an alias. The CPU equivalent is
-   `BinaryCpuProverExt.extend_prover(&fields, &mut chip_inventory)`.
+3. Construct the original configuration’s GPU chips and call
+   `BinaryGpuProverExt.extend_prover(&fields, &mut chip_inventory)` for CUDA trace generation.
+   Use `BinaryHybridGpuProverExt` (also exported as `BinaryHybridProverExt`) for the hybrid
+   backend, or `BinaryCpuProverExt` when extending a CPU inventory.
 
 The execution extension constructor receives the actual system configuration so bounds match
 the AIR configuration. The public prover append methods are inherent methods. The composite
@@ -129,7 +163,7 @@ configuration must also append `BinaryTranspiler(fields.clone())` and include bi
 initialization in its `InitFileGenerator` output. A configuration wrapping `BinaryVmConfig`
 can delegate these steps to it, then append Keccak or other extensions.
 
-### Timing API
+### Hybrid timing API
 
 `reset_hybrid_metrics()` clears the process-wide sample list.
 `snapshot_hybrid_metrics()` returns a clone of completed `HybridTraceMetrics` samples and supports
@@ -171,10 +205,47 @@ measurement the external runner must synchronize the engine stream immediately b
 
 ### CUDA validation
 
-A Linux CUDA toolkit and compatible NVIDIA driver are required. Use `nightly-2026-01-18`
-for the CUDA host build and guest build. The locked CPU workspace also passed all-targets checking
-with this host toolchain (`rustc 1.94.0-nightly`, commit `fe98ddcfc`). The following release-mode
-CUDA tests passed on the remote Linux host; run them from the repository root:
+A Linux CUDA toolkit and compatible NVIDIA driver are required. The CUDA host and RV32 guest
+builds below use `nightly-2026-01-18`. The locked CPU workspace also passed all-targets checking
+with this host toolchain (`rustc 1.94.0-nightly`, commit `fe98ddcfc`).
+
+#### Full CUDA backend
+
+Validation passed on an AMD EPYC 7742 host with an NVIDIA RTX 3090, NVIDIA driver 615.71.09,
+CUDA 12.9.1, and `nightly-2026-01-18`. The backend ran metered execution and preflight on the CPU
+and generated the binary-field traces on the GPU.
+
+- **Trace parity.** Every CPU and CUDA trace cell and every raw GPU range-count bin matched
+  across setup and multiplication, including dense fields, a tower with nontrivial coefficients,
+  overlapping operands, boundary addresses and timestamps, and padded heights. The test also
+  verified counter isolation and reuse with both pure GPU and hybrid range checkers.
+- **Compute Sanitizer.** The same parity test passed under `compute-sanitizer --tool memcheck`
+  with zero reported errors.
+- **Application proofs.** The real RV32 guest ran every binary-field operation. Two proofs from
+  the same GPU prover verified on the CPU under the intended verification key and executable
+  commitment, with independently specified public values. Verification rejected a changed
+  executable commitment and a reordered field configuration. The example emitted 14 trace samples.
+
+Run the trace and proof tests from the repository root.
+
+```sh
+RAYON_NUM_THREADS=6 RUST_TEST_THREADS=1 cargo +nightly-2026-01-18 test --release --locked -j6 \
+  -p openvm-binary-field --features cuda --lib \
+  full_gpu_traces_match_cpu_and_reset_range_counts -- --nocapture
+RAYON_NUM_THREADS=6 RUST_TEST_THREADS=1 cargo +nightly-2026-01-18 test --release --locked -j6 \
+  -p openvm-binary-field --features cuda --example prove_full_gpu -- --nocapture
+```
+
+The validation archive contains the
+[trace parity log](bench/leanvm/results/rtx3090-full-gpu-20261208/raw/cuda-parity.log),
+[Compute Sanitizer log](bench/leanvm/results/rtx3090-full-gpu-20261208/raw/cuda-memcheck.log), and
+[application proof log](bench/leanvm/results/rtx3090-full-gpu-20261208/raw/cuda-proof.log).
+The N128 comparison is documented in the
+[full CUDA report](bench/leanvm/results/rtx3090-full-gpu-20261208/REPORT.md).
+
+#### Historical hybrid backend
+
+The following release-mode tests validated the hybrid backend. Run them from the repository root.
 
 ```sh
 RAYON_NUM_THREADS=6 RUST_TEST_THREADS=1 cargo +nightly-2026-01-18 test --release --locked -j6 \
@@ -210,6 +281,6 @@ are archived with the benchmark results.
 
 The standalone [LeanVM benchmark](bench/leanvm/README.md) documents composition with the original
 SDK extensions and the comparison procedure. Its [local validation report](bench/leanvm/LOCAL-RESULTS.md)
-records preflight and CPU metering results. The [RTX 3090 GPU comparison report](bench/leanvm/results/rtx3090-20261208/REPORT.md)
+records preflight and CPU metering results. The [historical hybrid RTX 3090 comparison report](bench/leanvm/results/rtx3090-20261208/REPORT.md)
 records three verified N128 comparison pairs, direct leanSPHINCS and ECDSA controls, and the
 CPU trace-generation, upload, memory-commitment, and GPU proof-phase measurements.

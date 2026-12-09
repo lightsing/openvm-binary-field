@@ -42,9 +42,15 @@ use stark::{p3_field::PrimeField32, EngineDeviceCtx, StarkProtocolConfig, Val};
 mod air;
 mod execution;
 #[cfg(feature = "cuda")]
+mod gpu;
+#[cfg(feature = "cuda")]
 mod hybrid;
 #[cfg(any(test, feature = "cuda"))]
 mod records;
+#[cfg(feature = "cuda")]
+pub use gpu::{
+    reset_gpu_metrics, snapshot_gpu_metrics, BinaryGpuBuilder, BinaryGpuProverExt, GpuTraceMetrics,
+};
 #[cfg(feature = "cuda")]
 pub use hybrid::BinaryHybridGpuProverExt as BinaryHybridProverExt;
 #[cfg(feature = "cuda")]

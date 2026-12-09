@@ -1,0 +1,23 @@
+{
+  "source_sha256": {
+    "Cargo.lock": "571a1b597ff914016eddb9786c79de8643deb0a701814e53581eb19bf1a82b21",
+    "Cargo.toml": "2ce1b3ca00afe38b8370adaf6587ef2f47d97a2465ee19e426fafd49ddfabc50",
+    "extension/Cargo.toml": "0189b3cb4b5bcc229b848d33ff6eab815eabc2fd820dba338f32a2539a926507",
+    "extension/build.rs": "40ee5a3892b3d4884235baeecd20b6f094506d1f341202b60ace47c19c69a9a3",
+    "extension/cuda/tracegen.cu": "1df1abd832bcc33e9bfcda43a1015e133de9de2f80a5673b7fd1b483d12b1b11",
+    "extension/examples/prove_full_gpu.rs": "509d92c4e0420ea8e0971e5972f970278781bdd98a1430b8a3ed237f34685359",
+    "extension/src/air/cuda.rs": "0cfce8b83212d8621f796297ce159e78eff08dfa044af2f6d65964642f66d78f",
+    "extension/src/air/tests/gpu.rs": "2b2b78654aadc2d65b959bb20720f0ef5b7b0cfcc1ddf745025daf6012c086da",
+    "extension/src/air/tests.rs": "e82fd15f4fd0a7af149af8a35c09b963246daa4b62a690fa399c31de1fcb1788",
+    "extension/src/air.rs": "c18f306875651c6ba399044a70d59248dbca4a2b25ef266114f2b19d633c192d",
+    "extension/src/execution.rs": "f80ba178ac7fc4a47791f163df54f36c71561d8d863b6e95d6d6a6e91af4e0e5",
+    "extension/src/gpu.rs": "2e6fd4040284de29005ec5f562d8d7d5eb36ca1fe26a46e89ce923c32220e482",
+    "extension/src/hybrid.rs": "73276653084d8ccf7b0eb72e1d0d8a20ddd7e02557e3cb527d4b875ceaeae955",
+    "extension/src/lib.rs": "a24dfaac9c9f6a443a6933bc63225034b2cdb78c73d5207b186276a7ec26d634",
+    "extension/src/records.rs": "e957b0290d064a43a90e8fbe63c307ff908ebd3195c4310691adb95448764564"
+  },
+  "cuda_arch": "86",
+  "threads": 6,
+  "rustc": "rustc 1.94.0-nightly (fe98ddcfc 2026-01-17)\nbinary: rustc\ncommit-hash: fe98ddcfcfb6f185dbf4adeaf439d8a756da0273\ncommit-date: 2026-01-17\nhost: x86_64-unknown-linux-gnu\nrelease: 1.94.0-nightly\nLLVM version: 21.1.8\n",
+  "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_May_27_02:21:03_PDT_2025\nCuda compilation tools, release 12.9, V12.9.86\nBuild cuda_12.9.r12.9/compiler.36037853_0\n"
+}

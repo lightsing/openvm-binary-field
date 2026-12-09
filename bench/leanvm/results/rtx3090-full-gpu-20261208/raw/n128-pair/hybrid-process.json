@@ -1,0 +1,45 @@
+{
+  "argv": [
+    "/root/build/release/leanvm-benchmark",
+    "prove",
+    "--kind",
+    "binary",
+    "--device",
+    "cuda",
+    "--binary-backend",
+    "hybrid",
+    "--batch",
+    "128",
+    "--case",
+    "aggregate-native",
+    "--pk",
+    "/root/openvm-binary-field/bench/leanvm/work/binary-app/app.pk",
+    "--vk",
+    "/root/openvm-binary-field/bench/leanvm/work/binary-app/app.vk",
+    "--exe",
+    "/root/openvm-binary-field/bench/leanvm/work/binary-app/guest.vmexe",
+    "--expected-exe",
+    "/root/openvm-binary-field/bench/leanvm/work/binary-app/expected-exe.json",
+    "--out",
+    "/root/results/n128-pair/hybrid"
+  ],
+  "returncode": 0,
+  "failure": null,
+  "process_wall_ns": 107660113460,
+  "timeout_s": 1800,
+  "gpu_memory": {
+    "valid_sample_rows": 108,
+    "peak_by_gpu_uuid_mib": {
+      "GPU-5ac34b2e-8ede-3d3d-074d-80da5d8240dc": 5174
+    },
+    "argv": [
+      "nvidia-smi",
+      "--query-gpu=timestamp,index,uuid,memory.used",
+      "--format=csv,noheader,nounits"
+    ],
+    "sample_interval_s": 1,
+    "csv": "hybrid-gpu-memory.csv",
+    "stderr_log": "hybrid-gpu-memory-stderr.log",
+    "errors": []
+  }
+}

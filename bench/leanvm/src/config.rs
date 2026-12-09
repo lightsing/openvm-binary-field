@@ -125,11 +125,11 @@ impl VmBuilder<Cpu> for LeanCpuBuilder {
 }
 
 #[cfg(feature = "cuda")]
-pub use gpu::{Gpu, LeanGpuBuilder};
+pub use gpu::{Gpu, LeanFullGpuBuilder, LeanGpuBuilder};
 
 #[cfg(feature = "cuda")]
 mod gpu {
-    use openvm_binary_field::BinaryHybridGpuProverExt;
+    use openvm_binary_field::{BinaryGpuProverExt, BinaryHybridGpuProverExt};
     use openvm_circuit::{arch::DenseRecordArena, system::cuda::SystemChipInventoryGPU};
     use openvm_cuda_backend::{BabyBearPoseidon2GpuEngine, GpuBackend};
     use openvm_sdk_config::SdkVmGpuBuilder;
@@ -162,6 +162,34 @@ mod gpu {
                 device,
             )?;
             BinaryHybridGpuProverExt.extend_prover(&config.binary, &mut complex.inventory)?;
+            Ok(complex)
+        }
+    }
+
+    #[derive(Clone, Copy)]
+    pub struct LeanFullGpuBuilder;
+
+    impl VmBuilder<Gpu> for LeanFullGpuBuilder {
+        type VmConfig = LeanVmConfig;
+        type RecordArena = DenseRecordArena;
+        type SystemChipInventory = SystemChipInventoryGPU;
+
+        fn create_chip_complex(
+            &self,
+            config: &LeanVmConfig,
+            circuit: AirInventory<SC>,
+            device: &EngineDeviceCtx<Gpu>,
+        ) -> Result<
+            VmChipComplex<SC, DenseRecordArena, GpuBackend, SystemChipInventoryGPU>,
+            ChipInventoryError,
+        > {
+            let mut complex = VmBuilder::<Gpu>::create_chip_complex(
+                &SdkVmGpuBuilder,
+                &config.sdk,
+                circuit,
+                device,
+            )?;
+            BinaryGpuProverExt.extend_prover(&config.binary, &mut complex.inventory)?;
             Ok(complex)
         }
     }

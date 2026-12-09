@@ -409,3 +409,6 @@ fn dense_records_match_matrix_trace_and_range_counts() {
         }
     }
 }
+
+#[cfg(feature = "cuda")]
+mod gpu;
